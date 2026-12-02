@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling==1.29.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "spectral-simplicial-decomposition"
+version = "0.1.0"
+description = "Reproducible spectral simplicial decomposition for many-objective optimization"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.4.4",
+  "scipy==1.17.1",
+  "pymoo==0.6.2",
+  "moocore==0.3.2",
+  "matplotlib==3.10.8",
+  "PyYAML==6.0.3",
+  "cloudpickle==3.1.2",
+]
+
+[dependency-groups]
+dev = ["pytest==9.0.2", "pytest-cov==7.0.0", "ruff==0.15.6"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dse"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = ["local_data: requires recovered industrial data kept outside Git"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["archive", "src/dse/_legacy", ".cache", "tools", "tests/recovered"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/run_experiments.py" = ["E402"]
+"scripts/run_smoke_test.py" = ["E402"]

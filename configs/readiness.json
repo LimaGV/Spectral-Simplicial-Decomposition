@@ -1,0 +1,14 @@
+{
+  "ready": false,
+  "blockers": [
+    "independent MaF6/8/9/13 numerical validation and MaF9 invalid-domain agreement",
+    "certified/robust payoff anchors for WFG3, MaF9 and MaF13",
+    "fixed independent reference sets and common normalization for every instance",
+    "NBI solver coverage, degeneracy, high-dimensional equality feasibility and comparable budget policy"
+  ],
+  "not_a_blocker": [
+    "MOLA is conditional and excluded",
+    "license selection affects redistribution only",
+    "industrial data are available locally; distribution clearance affects remote reproduction only"
+  ]
+}

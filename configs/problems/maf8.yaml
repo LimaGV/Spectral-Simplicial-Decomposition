@@ -1,0 +1,21 @@
+name: maf8
+n_objectives: 8
+n_variables: 2
+lower_bounds:
+- -10000.0
+- -10000.0
+upper_bounds:
+- 10000.0
+- 10000.0
+directions:
+- min
+- min
+- min
+- min
+- min
+- min
+- min
+- min
+constraints: none
+reference_file: data/references/maf8.npz
+reference_status: not_frozen_for_final_campaign

@@ -1,0 +1,52 @@
+schema: 1
+campaign_enabled: false
+n_objectives: 8
+budget_total: 50000
+unit: one complete eight-objective vector query
+new_seeds:
+- 254612928
+- 756494647
+- 1428907982
+- 320137247
+- 1826063256
+- 153802489
+- 1019984784
+- 1631309663
+- 325744433
+- 737856564
+- 1793951374
+- 915602057
+- 1369124334
+- 7498951
+- 1707037312
+- 1460683723
+- 563622392
+- 1069810311
+- 347379251
+- 955938510
+- 1147424852
+- 908493468
+- 1299407145
+- 1544022862
+- 101460184
+- 1853547980
+- 1862399233
+- 693755372
+- 196805556
+- 1739063509
+seed_generation: numpy.default_rng(20261202), integers [1000000,2000000000)
+seed_audit: all seed-named CSV columns and historical configuration
+historical_seed_count: 36
+conditions:
+- Full
+- DSE
+algorithms:
+- NSGA-II
+- NSGA-III
+- MOEA/D
+- NBI
+ablations: false
+workers_default: 1
+workers_maximum: 2
+fresh_decomposition_per_run: true
+references_outside_run_budget: true

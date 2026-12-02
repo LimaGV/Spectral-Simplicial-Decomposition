@@ -1,0 +1,53 @@
+# Closed initial scientific protocol
+
+**Não haverá ablações na campanha inicial.** No scientific campaign was launched during environment preparation.
+
+The campaign is disabled in `configs/experiment.yaml` and `configs/readiness.json`. The CLI additionally requires `--allow-campaign`; this flag alone cannot bypass unresolved readiness blockers. Smoke mode is capped at 1,000 queries and cannot write to a `final` directory.
+
+## Instances
+
+| Problem | Objectives | Decision variables | Domain |
+|---|---:|---:|---|
+| DTLZ2 | 8 | 17 | [0,1]^17; k=10 |
+| DTLZ5 | 8 | 17 | [0,1]^17; k=10 |
+| DTLZ6 | 8 | 17 | [0,1]^17; k=10 |
+| WFG3 | 8 | 24 | x_i in [0,2i]; k=14, l=10 |
+| MaF6 | 8 | 17 | [0,1]^17 |
+| MaF8 | 8 | 2 | [-10000,10000]^2 |
+| MaF9 | 8 | 2 | same box; original excluded polygon regions |
+| MaF13 | 8 | 5 | first two in [0,1]; remaining three in [-2,2] |
+| Turning RSM | 8 | 3 | coded ball of radius 2^(3/4) |
+
+Dimensions not specified in the task were made explicit using historical DTLZ k=10 and upstream MaF defaults; WFG uses k=2(m-1), l=10. They are preparation defaults, not claimed historical values for newly introduced benchmarks. Review and freeze these instance definitions before the campaign. Each independent YAML records bounds, constraints, directions and reference status.
+
+Turning responses are T, MTTF, WR, Ra, Rt, Kp, ROI and OEE. T, MTTF, ROI and OEE are maximized; the others are minimized. OLS is fitted to the preserved 19-run coded CCD using the original ten quadratic features. The response definitions and coded ball are unchanged. No industrial observations are included in Git.
+
+## Algorithms and conditions
+
+Required: NSGA-II, NSGA-III, MOEA/D-Tchebycheff and NBI, each in Full and DSE. Both MOEA/D conditions use the same `Tchebicheff` implementation. This internal scalarization never constructs DSE groups. Full optimizes eight original objectives. DSE uses only the effective-rank ceiling dimension and the historical lexicographic minimum-overlap rule.
+
+MOLA is conditional, disabled and not implemented in the active Python package. The author-maintained MATLAB distribution and original publication were located, but source/publication correspondence, license terms and independent numerical tests are not yet established for a reusable Python adapter.
+
+The prepared local campaign plan contains 1,638 **disabled** jobs: 1,620 stochastic jobs (9 instances x 3 algorithms x 2 conditions x 30 seeds) and 18 deterministic NBI jobs. A seed is retained as provenance for each deterministic NBI job; it does not create stochastic replications. `configs/campaign_template.yaml` is a non-runnable-by-default example behind all readiness gates. Generating the matrix performs no objective evaluations.
+
+For stochastic methods use exactly 30 newly generated seeds in `configs/experiment.yaml`, paired across conditions. The preparatory generator's fixed seed is 20261202. It checks disjointness against every historical CSV field with `seed` in its name and the historical pilot/final configuration. The local seed audit records the scanned values. Auxiliary direction/reference seeds are distinct roles, not extra campaign replicates. NBI is deterministic for a fixed lattice and initialization; duplicating it over 30 seeds must not be presented as independent stochastic evidence.
+
+## Budget and timing
+
+Each Full/DSE run has a ceiling of **50,000 complete eight-objective vector queries**. Payoff construction, anchor solver iterations, finite differences, optimizer queries and any necessary re-evaluation belong to that ledger. Matrix operations and SVD consume time, not function queries. Individual functions computed, gradient/Jacobian calls, solver invocations and model CPU time have independent counters.
+
+The current implementation always computes the complete objective vector; it therefore charges eight individual function calculations per query, even for small groups. Cached full vectors avoid additional output re-evaluations. Preparation and evolution share one ledger. Remaining queries are split among groups using quotient/remainder so allocations sum exactly. Evolutionary adapters truncate the final batch before evaluation; ordinary pymoo generation-based termination is not relied on to prevent overshoot.
+
+Preparation CPU/wall, cumulative execution CPU/wall (including checkpoints and metrics), model CPU, phases and actual counts are recorded. Every new run prepares its own decomposition. Reuse is not yet exposed by the active runner. Independent reference preparation is outside individual optimizer budgets, with separate provenance; it must not use final-run populations to set its normalization.
+
+NBI's finite lattice can finish below the ceiling; this is visible in the result. A common exactly consumed 50,000-query policy across all NBI cases is **not validated**. Numerical degeneracy is never hidden by another algorithm. The campaign cannot be released while that incompatibility remains unresolved.
+
+## Indicators and inference
+
+Primary indicators: IGD+ and HV on a fixed common normalization per instance. The active metric implementation uses **exact moocore HV** and records its estimator/reference vector. Large exact eight-dimensional HV calculations may be costly; no unlabelled approximation is substituted. Reference sets and normalization for all nine instances are not yet frozen. Existing smoke references are explicitly marked smoke-only.
+
+Diagnostics: Manhattan nearest-neighbor spacing (sample standard deviation; undefined for fewer than two points) and normalized Shannon entropy of objective gains. Gain G_j = clip((y_j-FN_j)/(FU_j-FN_j),0,1); p_j=G_j/sum G. Entropy is -sum(p log p)/log(m). Zero total gain gives zero. Coincident extremes contribute zero gain while retaining m in the denominator. Entropy measures balance of gains across responses, not spatial frontier diversity.
+
+TOPSIS is exclusive to turning, initially with equal weights and fixed utopia/nadir range normalization. It must not rank algorithms across benchmarks. Current implementation exposes the metric; an applied decision table requires frozen physical references and is not yet produced.
+
+Report counts, convergence/degeneracy, feasible/non-dominated solutions and missing indicators openly. Historical Wilcoxon/Holm analyses remain in the archive; they do not constitute a new analysis plan or new evidence under this protocol. A confirmatory inference plan should be frozen with final references before executing or inspecting the new campaign.

@@ -1,0 +1,13 @@
+instances:
+- dtlz2
+- dtlz5
+- dtlz6
+- wfg3
+- maf6
+- maf8
+- maf9
+- maf13
+- turning
+objectives: 8
+other_problems_allowed: false
+dimensions_status: explicit preparation defaults; see per-instance files

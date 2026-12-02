@@ -1,0 +1,34 @@
+primary:
+- igd_plus
+- hypervolume
+diagnostics:
+- spacing
+- gain_entropy
+normalization: fixed ideal/nadir per instance, shared by all runs
+hypervolume:
+  estimator: exact:moocore
+  reference:
+  - 1.1
+  - 1.1
+  - 1.1
+  - 1.1
+  - 1.1
+  - 1.1
+  - 1.1
+  - 1.1
+gain_entropy:
+  zero_total_gain: 0
+  coincident_extremes_gain: 0
+topsis:
+  problems:
+  - turning
+  weights:
+  - 0.125
+  - 0.125
+  - 0.125
+  - 0.125
+  - 0.125
+  - 0.125
+  - 0.125
+  - 0.125
+  normalization: fixed utopia/nadir range; no run-dependent vector norm

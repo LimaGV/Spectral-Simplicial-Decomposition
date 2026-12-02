@@ -1,0 +1,27 @@
+name: maf13
+n_objectives: 8
+n_variables: 5
+lower_bounds:
+- 0.0
+- 0.0
+- -2.0
+- -2.0
+- -2.0
+upper_bounds:
+- 1.0
+- 1.0
+- 2.0
+- 2.0
+- 2.0
+directions:
+- min
+- min
+- min
+- min
+- min
+- min
+- min
+- min
+constraints: none
+reference_file: data/references/maf13.npz
+reference_status: not_frozen_for_final_campaign

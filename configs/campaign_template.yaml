@@ -1,0 +1,8 @@
+schema: 1
+mode: campaign
+problem: dtlz2
+algorithm: NSGA-II
+condition: Full
+seed: 254612928
+budget: 50000
+population: 48

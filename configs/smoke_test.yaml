@@ -1,0 +1,8 @@
+schema: 1
+mode: smoke
+problem: dtlz2
+algorithm: NSGA-II
+condition: Full
+seed: 2026120201
+budget: 96
+population: 12

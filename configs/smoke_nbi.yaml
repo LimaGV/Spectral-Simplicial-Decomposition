@@ -1,0 +1,10 @@
+schema: 1
+mode: smoke
+problem: dtlz2
+algorithm: NBI
+condition: Full
+seed: 2026120201
+budget: 500
+population: 12
+nbi_partitions: 1
+nbi_maxiter: 8

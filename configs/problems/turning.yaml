@@ -1,0 +1,35 @@
+name: turning
+n_objectives: 8
+n_variables: 3
+lower_bounds:
+- -1.681792830507429
+- -1.681792830507429
+- -1.681792830507429
+upper_bounds:
+- 1.681792830507429
+- 1.681792830507429
+- 1.681792830507429
+directions:
+- max
+- max
+- min
+- min
+- min
+- min
+- max
+- max
+constraints: sum(coded_x**2) <= 2**1.5
+reference_file: data/references/turning.npz
+reference_status: not_frozen_for_final_campaign
+labels:
+- T
+- MTTF
+- WR
+- Ra
+- Rt
+- Kp
+- ROI
+- OEE
+data_file: data/raw/turning_ccd.csv
+model: historical quadratic OLS, 19 CCD observations
+distribution_status: local_only_not_cleared

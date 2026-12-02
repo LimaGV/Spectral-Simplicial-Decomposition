@@ -1,0 +1,8 @@
+schema: 1
+mode: smoke
+problem: dtlz2
+algorithm: MOEA/D
+condition: Full
+seed: 2026120201
+budget: 95
+population: 12

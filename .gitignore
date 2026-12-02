@@ -1,0 +1,36 @@
+# Python and tooling
+.venv/
+.cache/
+tools/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+dist/
+build/
+# Windows and editors
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.vscode/
+.idea/
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Local historical evidence, original personal documents and industrial data
+archive/**
+!archive/README.md
+data/**
+!data/README.md
+results/**
+!results/README.md
+reports/local/**
+manuscript/figures/**
+manuscript/tables/**
+*.log

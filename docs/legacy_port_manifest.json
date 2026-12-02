@@ -1,0 +1,65 @@
+[
+  {
+    "source": "simplexo_espectral/spectral.py",
+    "source_sha256": "259e92010fff43b16fb2f63439e0ecb02b812710f2f2e922051b656ef62fad6f",
+    "port": "src/dse/_legacy/spectral.py",
+    "port_sha256": "259e92010fff43b16fb2f63439e0ecb02b812710f2f2e922051b656ef62fad6f",
+    "changes": "relative imports; local-only turning data path"
+  },
+  {
+    "source": "simplexo_espectral/desc.py",
+    "source_sha256": "e053b52716a315170b7c1661cf0460b7dd354b871f31c337ee4b1951c28d0cae",
+    "port": "src/dse/_legacy/desc.py",
+    "port_sha256": "af7b5bf9049959746ddea7a950f2de5699e252b9eadf7768c06f21a55149d386",
+    "changes": "relative imports; local-only turning data path"
+  },
+  {
+    "source": "simplexo_espectral/problems.py",
+    "source_sha256": "15acd69b5f9004a56e86cf84332f48f35ac9d063c55164b2acfada66b60b1c87",
+    "port": "src/dse/_legacy/problems.py",
+    "port_sha256": "15acd69b5f9004a56e86cf84332f48f35ac9d063c55164b2acfada66b60b1c87",
+    "changes": "relative imports; local-only turning data path"
+  },
+  {
+    "source": "simplexo_espectral/turning.py",
+    "source_sha256": "9e3d70151777999f852d0aee412f826bebd2ba58b606eb85a1a25888788a16bc",
+    "port": "src/dse/_legacy/turning.py",
+    "port_sha256": "4033033ea504940431f44780f5569996ccd289fa796eeb3050e2b83d97404d54",
+    "changes": "relative imports; local-only turning data path"
+  },
+  {
+    "source": "simplexo_espectral/experiment.py",
+    "source_sha256": "5ef4f69a2d13e55366d9417c81acc8a4622431809e2d346921e5eb598f19e7f8",
+    "port": "src/dse/_legacy/experiment.py",
+    "port_sha256": "37321944303a796fe3e6c492bd2e080690b77285684b93dd13326ea245f4f232",
+    "changes": "relative imports; local-only turning data path"
+  },
+  {
+    "source": "simplexo_espectral/desc_experiment.py",
+    "source_sha256": "008019bd0564880cd011c259f0c572e2122ae9676872d114f14ebcb2fed6cf8f",
+    "port": "src/dse/_legacy/desc_experiment.py",
+    "port_sha256": "c21a89cdeae263eb80bfb35a97d28ba4d140a71115a838c70aeb3742c9ce091c",
+    "changes": "relative imports; local-only turning data path"
+  },
+  {
+    "source": "simplexo_espectral/analysis.py",
+    "source_sha256": "cfa155c0a048c9a790d6434582ce774fcd1a71c350627ae0a0dfc32f67710925",
+    "port": "src/dse/_legacy/analysis.py",
+    "port_sha256": "83790a13e4dbe8e14da12168402a035d29ba6141663792a46e8f4651f315795d",
+    "changes": "relative imports; local-only turning data path"
+  },
+  {
+    "source": "simplexo_espectral/desc_analysis.py",
+    "source_sha256": "602612bcaf25af7c3cf8c448377c1579d28cf8944f085bfd7d51e109d89ff436",
+    "port": "src/dse/_legacy/desc_analysis.py",
+    "port_sha256": "e81c2d79849c4d8d926a0dbe6903e8df8a0e3a0bf522fa93cba7810269b6343d",
+    "changes": "relative imports; local-only turning data path"
+  },
+  {
+    "source": "simplexo_espectral/minimize_overlap.py",
+    "source_sha256": "32557b1b78a9d10681346244c4150518c65529e97077195e5c9caa1c2656ee64",
+    "port": "src/dse/_legacy/minimize_overlap.py",
+    "port_sha256": "f77687ff00c34111f643e456bca02008c4827a09dbd756b002ab16f2f0f7467a",
+    "changes": "relative imports; local-only turning data path"
+  }
+]

@@ -1,0 +1,20 @@
+# Verified external sources and limitations
+
+Library APIs were checked through Context7 for pymoo 0.6.2, SciPy 1.17.1 and uv. The installed source was used to confirm `ParallelMOEAD`, `Tchebicheff` and the ask/tell interfaces. Standard pickle failed on decorated local functions; [cloudpickle documentation](https://github.com/cloudpipe/cloudpickle) confirms local-function support, exact-Python-version requirements and trusted-input limitations. Context7 had no cloudpickle entry, so its official source documentation was used.
+
+NBI: [Das and Dennis (1998), DOI 10.1137/S1052623496307510](https://doi.org/10.1137/S1052623496307510), with the [author report TR96-19](https://repository.rice.edu/bitstream/1911/101880/1/TR96-19.pdf). The quasi-normal variant is identified explicitly. No claim is made that CHIM degeneracy or overdetermined industrial systems have been resolved.
+
+MaF definitions were checked against the original benchmark authors' [PlatEMO repository](https://github.com/BIMK/PlatEMO), in `PlatEMO/Problems/Multi-objective optimization/MaF/`:
+
+- [MaF6.m](https://github.com/BIMK/PlatEMO/blob/master/PlatEMO/Problems/Multi-objective%20optimization/MaF/MaF6.m): DTLZ5IM, including the factor 100 in radial scaling.
+- [MaF8.m](https://github.com/BIMK/PlatEMO/blob/master/PlatEMO/Problems/Multi-objective%20optimization/MaF/MaF8.m): distances to regular polygon vertices.
+- [MaF9.m](https://github.com/BIMK/PlatEMO/blob/master/PlatEMO/Problems/Multi-objective%20optimization/MaF/MaF9.m): distances to supporting lines plus excluded external polygon regions and rejection/resampling of invalid decisions.
+- [MaF13.m](https://github.com/BIMK/PlatEMO/blob/master/PlatEMO/Problems/Multi-objective%20optimization/MaF/MaF13.m): five-variable default, grouped sinusoidal residuals and repeated extra objectives.
+
+Attribution: R. Cheng et al., *A benchmark test suite for evolutionary many-objective optimization*, Complex & Intelligent Systems 3(1), 67-81 (2017). The upstream code headers permit research use and request acknowledgement of Y. Tian et al., *PlatEMO: A MATLAB platform for evolutionary multi-objective optimization*, IEEE Computational Intelligence Magazine 12(4), 73-87 (2017). Those headers do not amount to a project-wide redistribution license. Upstream copies and hashes are kept in the local archive for audit. No license has been assigned to the new project.
+
+The Python MaF module expresses these mathematical definitions; hand-checkable special cases test centers, vertices, radial norms and repeated objectives. It has **not** been certified against an independent MATLAB execution. MaF9 adds an explicit invalid-region inequality representation (G=+1 invalid, G=-1 valid) to expose the original repaired domain to generic solvers. Its boundary convention uses a 1e-10 geometric distance tolerance. This representation is discontinuous and its numerical treatment by NBI remains unvalidated. A future cross-language audit must resolve any boundary/repair differences before campaign readiness.
+
+The archived upstream files are pinned to PlatEMO commit `e2d58cb4850acf1af5c48dffb669e86e9a89da9e`, with individual SHA-256 in `archive/legacy/upstream/manifest.json`. They were downloaded for audit and never executed. The MOLA author ZIP download was attempted but the server rejected it; only the verified distribution page/publication are available for inspection in this preparation.
+
+MOLA: [author MATLAB distribution](https://www.mathworks.com/matlabcentral/fileexchange/99689-multi-objective-lichtenberg-algorithm-mola), version 5.0.0 dated 2024-11-20, cites J. L. J. Pereira et al., *Multi-objective Lichtenberg Algorithm: A Hybrid Physics-based Meta-heuristic for solving Engineering Problems*, Expert Systems with Applications (2021), [DOI 10.1016/j.eswa.2021.115939](https://doi.org/10.1016/j.eswa.2021.115939). A verifiable publication/source candidate was located, but no active Python MOLA implementation or numerical validation is claimed. It is excluded from every runnable algorithm choice.

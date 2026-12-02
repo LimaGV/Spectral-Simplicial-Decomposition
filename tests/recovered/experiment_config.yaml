@@ -1,0 +1,32 @@
+population: 48
+direction_seed: 50419
+reference_seed: 73851
+reference_power: 11
+dtlz5_candidates_power: 17
+hv_reference: 1.1
+hv_samples_8d: 4096
+main_budget: 42624
+budget_factors: [0.25, 0.5, 1, 2]
+fixed_dimensions: [1, 2, 3]
+max_simplexes: 4
+pilot_seeds: [4101, 4102, 4103]
+final_seeds: [801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820]
+algorithms: [NSGA-II, NSGA-III, MOEA/D]
+dtlz:
+  dtlz1: 5
+  dtlz2: 10
+  dtlz3: 10
+  dtlz4: 10
+  dtlz5: 10
+  dtlz7: 20
+objectives: [5, 8]
+pilot_problems: [dtlz2-m8, dtlz5-m8]
+desc_alternative_ablation_problems: [dtlz2-m5, dtlz2-m8, dtlz7-m8]
+statistics:
+  alpha: 0.05
+  bootstrap_resamples: 4000
+  bootstrap_seed: 15641
+  margins:
+    igd_plus: 0.01
+    hv_fraction: 0.01
+  family: problem_algorithm_budget
