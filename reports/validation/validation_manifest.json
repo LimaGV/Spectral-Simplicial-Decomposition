@@ -1,5 +1,5 @@
 {
-  "run_id": "20261212T214933127612Z",
+  "run_id": "20261212T221133803184Z",
   "baseline_commit": "b90af54faae42ffd77f2f65c9a00579903aa6be9",
   "environment": {
     "python": "3.12.15",
@@ -61,7 +61,7 @@
       "tzdata": "2026.6",
       "wrapt": "2.5.2"
     },
-    "git_commit": "b90af54faae42ffd77f2f65c9a00579903aa6be9",
+    "git_commit": "94634a78a83bcf5856479b8681c7d36a4e7337d0",
     "git_dirty": true,
     "threads": {
       "OMP_NUM_THREADS": "1",
@@ -69,6 +69,7 @@
       "MKL_NUM_THREADS": "1"
     }
   },
+  "interpreter_location": ".venv (exact local path retained in ignored raw environment.json)",
   "datasets": {
     "maf6": {
       "n_points": 1138,
@@ -78,13 +79,13 @@
       },
       "MOEA": {
         "vector_evaluations": 1138,
-        "wall_time": 0.20478969999749097,
-        "parent_cpu_time": 0.0,
-        "child_cpu_time": null,
-        "child_cpu_note": "not inferred from parent CPU"
+        "wall_time": 0.21042149999993853,
+        "parent_cpu_time": 0.015625,
+        "child_cpu_time": 0.375,
+        "child_cpu_note": "measured kernel+user time of reference JVM"
       },
-      "cpu_time": 0.046875,
-      "wall_time": 0.2726225999977032,
+      "cpu_time": 0.09375,
+      "wall_time": 0.2819683999987319,
       "validity": "whole box, local Sobol, faces, vertices, lines, Pareto witnesses and forbidden-region boundaries"
     },
     "maf8": {
@@ -95,13 +96,13 @@
       },
       "MOEA": {
         "vector_evaluations": 3163,
-        "wall_time": 0.202293299997109,
-        "parent_cpu_time": 0.015625,
-        "child_cpu_time": null,
-        "child_cpu_note": "not inferred from parent CPU"
+        "wall_time": 0.21362959999532904,
+        "parent_cpu_time": 0.0,
+        "child_cpu_time": 0.34375,
+        "child_cpu_note": "measured kernel+user time of reference JVM"
       },
-      "cpu_time": 0.09375,
-      "wall_time": 0.2764147000016237,
+      "cpu_time": 0.0625,
+      "wall_time": 0.2884928999992553,
       "validity": "whole box, local Sobol, faces, vertices, lines, Pareto witnesses and forbidden-region boundaries"
     },
     "maf9": {
@@ -112,13 +113,13 @@
       },
       "MOEA": {
         "vector_evaluations": 3787,
-        "wall_time": 0.23876430000018445,
+        "wall_time": 0.23982509999768808,
         "parent_cpu_time": 0.0,
-        "child_cpu_time": null,
-        "child_cpu_note": "not inferred from parent CPU"
+        "child_cpu_time": 0.453125,
+        "child_cpu_note": "measured kernel+user time of reference JVM"
       },
-      "cpu_time": 0.140625,
-      "wall_time": 0.3955002999973658,
+      "cpu_time": 0.15625,
+      "wall_time": 0.38985999999567866,
       "validity": "whole box, local Sobol, faces, vertices, lines, Pareto witnesses and forbidden-region boundaries"
     },
     "maf13": {
@@ -129,17 +130,17 @@
       },
       "MOEA": {
         "vector_evaluations": 1335,
-        "wall_time": 0.1723297000025923,
-        "parent_cpu_time": 0.015625,
-        "child_cpu_time": null,
-        "child_cpu_note": "not inferred from parent CPU"
+        "wall_time": 0.19383820000075502,
+        "parent_cpu_time": 0.0,
+        "child_cpu_time": 0.34375,
+        "child_cpu_note": "measured kernel+user time of reference JVM"
       },
-      "cpu_time": 0.046875,
-      "wall_time": 0.19955649999974412,
+      "cpu_time": 0.03125,
+      "wall_time": 0.2244938000003458,
       "validity": "whole box, local Sobol, faces, vertices, lines, Pareto witnesses and forbidden-region boundaries"
     }
   },
-  "raw_directory": "reports/validation/raw/20261212T214933127612Z",
+  "raw_directory": "reports/validation/raw/20261212T221133803184Z",
   "anchor_policy": "analytic-pareto-witness-v1",
   "atol": 5e-12,
   "rtol": 5e-13,
@@ -157,7 +158,7 @@
   },
   "solver_trials": 120,
   "solver_full_vector_queries": 632563,
-  "solver_cpu_seconds": 100.484375,
+  "solver_cpu_seconds": 107.109375,
   "final_campaign_executed": false,
   "final_directory_empty": true,
   "independence": "equation oracle written from article; MOEA explicitly references PlatEMO and is not counted as a second independent mathematical definition",
@@ -167,9 +168,9 @@
       "kind": "new_reference_timing_and_determinism_probe",
       "bitwise_identical_to_audit": true,
       "vector_evaluations": 1138,
-      "wall_time": 0.19860909999988507,
+      "wall_time": 0.20676880000246456,
       "parent_cpu_time": 0.0,
-      "child_cpu_time": 0.34375,
+      "child_cpu_time": 0.359375,
       "child_cpu_note": "measured kernel+user time of reference JVM"
     },
     {
@@ -177,9 +178,9 @@
       "kind": "new_reference_timing_and_determinism_probe",
       "bitwise_identical_to_audit": true,
       "vector_evaluations": 3163,
-      "wall_time": 0.20891480000136653,
+      "wall_time": 0.2230762999970466,
       "parent_cpu_time": 0.0,
-      "child_cpu_time": 0.3125,
+      "child_cpu_time": 0.359375,
       "child_cpu_note": "measured kernel+user time of reference JVM"
     },
     {
@@ -187,9 +188,9 @@
       "kind": "new_reference_timing_and_determinism_probe",
       "bitwise_identical_to_audit": true,
       "vector_evaluations": 3787,
-      "wall_time": 0.23882909999520052,
-      "parent_cpu_time": 0.015625,
-      "child_cpu_time": 0.390625,
+      "wall_time": 0.24891829999978654,
+      "parent_cpu_time": 0.0,
+      "child_cpu_time": 0.453125,
       "child_cpu_note": "measured kernel+user time of reference JVM"
     },
     {
@@ -197,16 +198,16 @@
       "kind": "new_reference_timing_and_determinism_probe",
       "bitwise_identical_to_audit": true,
       "vector_evaluations": 1335,
-      "wall_time": 0.19185160000051837,
-      "parent_cpu_time": 0.015625,
-      "child_cpu_time": 0.265625,
+      "wall_time": 0.19981130000087433,
+      "parent_cpu_time": 0.0,
+      "child_cpu_time": 0.25,
       "child_cpu_note": "measured kernel+user time of reference JVM"
     }
   ],
   "high_precision_checks": 128,
   "supplemental_model_queries": 3,
   "test_counts": {
-    "tests": 71,
+    "tests": 72,
     "failures": 0,
     "errors": 0,
     "skipped": 0
@@ -217,7 +218,7 @@
     "src/dse/checkpoint.py": "cb388a7e98d3e27cd29310ee2da122a5c8d4a929401db1cb23f084875625d09b",
     "src/dse/environment.py": "e6c765db7482f651b116c313b88d0bd565aaa3f85c8bbeeb7607f45ba5412e7a",
     "src/dse/geometry.py": "f018d60d593e0bb93f3fb9432b20da1846cc7ff40dd8738f66f8eefbecccad6d",
-    "src/dse/maf.py": "d0d8d5240c061bc6aa0e17447d21494e066d77dfebdfab7775a3f02bf034745d",
+    "src/dse/maf.py": "72ea69ad581c85890b596785befeb8f41c33a8df081555a8cfef46f4641c21a2",
     "src/dse/metrics.py": "ab0d0279c3f3493863303150987eab34351954dbe8557a208f286b589fcb8b86",
     "src/dse/nbi.py": "afd81a6bd13aa1d29b7358968d77bdebd78a804bbd909d7f0ab1177832ea944c",
     "src/dse/optimizers.py": "67484a73637eb672b859b179b6aa555475cf76460bb715c4f8a5fbb417fc6adf",
@@ -240,7 +241,7 @@
     "src/dse/_legacy/__init__.py": "4d9216f7d8a3d371ae8ce378b3e03ba54dcaa13198e0a511002f60ea195cd042",
     "scripts/analyze_results.py": "baf0f1896365e8c4ee7bd38c8c9cb83ef6b4e3074a5f8a2f08160416666741fe",
     "scripts/audit_recovery.py": "588e8c98afe9ca198ef5f940642db6322fc10ffec1146f89d049e1f7668809ef",
-    "scripts/build_validation_reports.py": "0234c431a412db687abbfc8d7ce5460ff6120f049d5ebe2c8348efc70a9435de",
+    "scripts/build_validation_reports.py": "8d2c96b5e293ccea20288f2533ff4a47143069c711b2b0f2666f1b3490b9287c",
     "scripts/fetch_reference_sources.py": "c49ba988b5964b0be88908cb4f4f9addf8d20884f92a83540cde53b7eb72a101",
     "scripts/github_remote.py": "247994b462fe610b29650b05da8907c97b8b15942c43652da0655205cff408e2",
     "scripts/inspect_geometry.py": "b97fed7e25561aea78c7aaf2adff0fe070a8214a8a35374988adc7198042623b",
@@ -262,7 +263,7 @@
     "tests/regression/test_historical.py": "9f21d4767f4f2a15b0a039cbc897a676bf37ca349cb6306387b02dffdf380fea",
     "tests/regression/test_maf_anchor_sensitivity.py": "614d6e607d543f1096dfcc27a4213fafa6d5beed90fd211cdf646dcb9c9ccf1e",
     "tests/unit/test_maf.py": "c5fbdec5cbfcb49f310d1b19d6003fbadb8a00d90020bb01bf39c08890473f7a",
-    "tests/unit/test_maf_independent.py": "6d6b6d200c923ec7997f9ae40d6c517703c237ab022f86b8fa6e756c3ab029c8",
+    "tests/unit/test_maf_independent.py": "e4aa95acbee0dbb97526e160245dad541e3b0bde6bbf02094c313c4f9f32fd93",
     "tests/unit/test_science.py": "d560820952fb54fd8ddc25cd7941a22406e1494b654f9811f537e49b9e637b3e",
     "configs/algorithms.yaml": "e1199151308ff665d94c3054b688deba3403b53e0cdc48294d06c40e9317895f",
     "configs/benchmarks.yaml": "9f538eec37bced1a034b028d4ffa2cd47723a82681dd60c6e641bb4ea6b68c70",
@@ -288,7 +289,7 @@
   },
   "report_hashes": {
     "anchors_summary.csv": "ba2e0578827da0e54145523f8bb048f35aa9ea977d1d9d0c9e3b49305167399a",
-    "anchors_validation_report.md": "c7df15d0b3a983acc766e66a9fb9c70d5af4607179fde898541dba1d01eaa5be",
+    "anchors_validation_report.md": "54ae521dca5c10006b6fde099c5ad4ddd6538c85d8203a59f06abb740c65d2e3",
     "baseline_manifest.json": "b55f0998825a4c476f7e1b83ead73e5d1a1c22d41d1fd5d8e6558ecbe755c78e",
     "examined_instance_configs.json": "05ff1d4df29041bf544b97d668b9ff2903964a88ab323afdf2af3bd487b37e36",
     "front_geometry_counterexamples.json": "bed0c43f047869e14f9bfe957a161c0d1fc8a9638210e6e6f8c25c24c85f61d4",
@@ -296,14 +297,14 @@
     "maf9_high_precision_checks.csv": "2e9cd847efd9cb200977715c9e321abbd0fd4103cf644b9ee71f8bf73926a5a3",
     "maf_numerical_discrepancies.csv": "2b57647e6f8264855b671fde106eff88c57e73402310d054c230364f55f09e53",
     "maf_reference_comparison.csv": "910f28208cab147ff3aab77521f17a4a0f31dc617c0c80d3d197f807a11a4340",
-    "maf_validation_report.md": "dcefdfb44f56b43f74b74b86c5baad7f035d6dabc887bed829eff111f6aee75a",
+    "maf_validation_report.md": "63b365bd32c9b8ca59f653db25d3b17141a19f220e65092934d046d7d21b5fae",
     "payoff_matrices.npz": "b2d83fc7a3ed6878f01b3bc20e23d6af1fa55b01d0ab750add13019ac6462b66",
     "preservation_checks.json": "6f84decb9111523f2fb5bc89014a1cd44542b1a241c1e7a77433a193ee4bf941",
-    "reference_cpu_and_determinism.csv": "6cc2e9b5eba51baf37e4a5860c45366d3e441c3fbbf1cbe96d6ea4b7e4506144",
+    "reference_cpu_and_determinism.csv": "3ef18edf3af9c0fd4712bebb7364368c49a1026852112bfce56ba7ddab889c5b",
     "reference_sources.json": "e19403fa09c126659253be42fbe81df34c2f6014fd43c776d26b4b561ba27ca1",
-    "solver_validation_summary.csv": "86eceb405b5a62491ed38dbc9e49f810b8d72cba9ec5f364f31119213019a0b0",
+    "solver_validation_summary.csv": "b1104abf82795c981df86b7aa39b4ff6d2bb8d1e894514a164cb552321c2bdc8",
     "spectral_details.json": "2913a35e5324a1cce265a2edd39dc496fe5a136901ac10499ef400307d5ff7bc",
-    "spectral_geometry_summary.csv": "1f7bbdc85fd6b13bc0ab9bfe4f051a178b698ec07ff76127db12cee24fb35548",
-    "test_results.json": "6d894fd4277d7a6931e52ef97d074eef1b74b0a0f32104a64b6191ef3b0ef874"
+    "spectral_geometry_summary.csv": "543a0d2dfccd305c25b64c6b253519e0aad4a4e2260cf684d853b8f75610eb1a",
+    "test_results.json": "fa2305cc46f33893e211d4d4820d3eb42a9e455c60f611206c5a95b37b91c818"
   }
 }

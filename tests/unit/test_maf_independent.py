@@ -85,7 +85,7 @@ def test_maf9_open_regions_concavity_parallel_lines_and_line_not_segment():
         for a, b in zip(polygon, np.roll(polygon, -1, axis=0), strict=True):
             z = (a + b) / 2
             if not paper_invalid(z)[0] and np.linalg.norm(z) > 1:
-                assert not p.invalid_mask(z)[0]
+                assert not p.invalid_mask(z)[0], f"Forbidden-region boundary {z.tolist()}"
                 witnessed = True
     assert witnessed
 
@@ -141,3 +141,12 @@ def test_maf9_objective_distances_inside_octagon_are_twice_decision_distances():
     assert not p.invalid_mask(x).any()
     np.testing.assert_allclose(np.linalg.norm(f - f[0], axis=1),
                                2 * np.linalg.norm(x - x[0], axis=1), atol=2e-15)
+
+
+def test_maf9_nearly_horizontal_edges_preserve_ray_crossing_parity():
+    p = MaF(9)
+    tiny = np.finfo(float).eps
+    # An exterior point's ray crosses the left and almost-horizontal bottom
+    # edges. Discarding a rise below 1e-15 loses one crossing, making it invalid.
+    p.polygons = [np.array([[2., 0.], [4., tiny], [4., 1.], [2., 1.]])]
+    np.testing.assert_equal(p.invalid_mask([[-3., tiny / 2], [3., .5]]), [False, True])

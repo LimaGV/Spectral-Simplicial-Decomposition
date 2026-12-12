@@ -189,6 +189,11 @@ def main():
               "The Python evaluation deterministically returns raw F and G=+1/-1; the original evolutionary domain repair resamples invalid decisions. "
               "MOEA evaluates invalid input by changing its decisions randomly, so the audit adapter deliberately inspects raw line distances and isInvalid before repair. "
               "Comparison of valid evaluations invokes the unmodified MOEA evaluate method.", "",
+              "The first Ubuntu CI run also exposed a ray-casting parity defect: skipping edges with vertical rise <=1e-15 could omit one real crossing. "
+              "This could classify a distant exterior point as inside, with platform-dependent results for nearly horizontal reflected edges. "
+              "A deterministic regression reproduces it with a quadrilateral bottom rise of binary64 epsilon: the old routine marks (-3,epsilon/2) invalid, though it is outside the x in [2,4] polygon. "
+              "The corrected routine discards only exactly horizontal edges. The original regions, strict-boundary convention and 1e-10 geometric tolerance are retained. "
+              "The full comparison, solvers and test suite were repeated after this correction.", "",
               "Constructor checks now reject M<3, MaF6 without a distance variable, noncanonical MaF13 D!=5, and nonfinite/malformed decisions. The nine configured instances and optimizer algorithms are unchanged.", "",
               "## Geometric properties and limits of front claims", "",
               "MaF8's Pareto decision set is the regular polygon: projection onto its convex hull improves all vertex distances for an exterior point; an interior convex combination of vertices rules out domination by a distinct point via the squared-distance identity. "

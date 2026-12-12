@@ -59,7 +59,9 @@ class MaF(Problem):
                 norm2 = edge @ edge
                 t = np.clip((x - a) @ edge / norm2, 0, 1)
                 boundary |= np.linalg.norm(x - (a + t[:, None] * edge), axis=1) <= 1e-10
-                if abs(edge[1]) > 1e-15:
+                # Discard only exactly horizontal edges. Skipping a tiny nonzero
+                # rise can drop one crossing and invert parity far from the edge.
+                if edge[1] != 0:
                     crossing = ((a[1] > x[:, 1]) != (b[1] > x[:, 1]))
                     membership ^= crossing & (x[:, 0] < a[0] + edge[0] * (x[:, 1] - a[1]) / edge[1])
             return membership & ~boundary if strict else membership | boundary
