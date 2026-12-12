@@ -4,7 +4,7 @@ The principal rule is the historical **minimum-overlap** variant in `minimize_ov
 
 ## Payoff and orientation
 
-All internal objectives are minimized. A physical maximization response receives sign -1. For each objective i select an individual minimizer x_i and construct P_ij = f_j(x_i). Nonunique minimizers are resolved by the recovered canonical anchor convention. This choice affects the spectrum and is part of the instance definition.
+All internal objectives are minimized. A physical maximization response receives sign -1. For each objective i select an individual minimizer x_i and construct P_ij = f_j(x_i). Historical anchor conventions remain in the archived implementation. The current WFG3/MaF6/MaF8/MaF9/MaF13 adapter uses certified analytic witnesses with deterministic policy `analytic-pareto-witness-v1`, documented and tested in the [anchor audit](../reports/validation/anchors_validation_report.md). Other recovered instances keep their existing conventions. Anchor nonuniqueness affects the spectrum and is part of the instance definition; equivalent minima do not imply equivalent decompositions.
 
 For column j, z_ij = (P_ij - mean(P_:j)) / std(P_:j), with population standard deviation (`ddof=0`). A column is constant when its standard deviation is at most 1e-10 times max(1, max_i |P_ij|); it is replaced by zero. Columns are centered once more after division.
 

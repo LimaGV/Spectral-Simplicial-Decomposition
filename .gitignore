@@ -34,3 +34,6 @@ reports/local/**
 manuscript/figures/**
 manuscript/tables/**
 *.log
+
+# Full audit arrays/solver traces stay local; small reports and reference fixtures are versioned.
+reports/validation/raw/

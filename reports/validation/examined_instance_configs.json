@@ -1,0 +1,164 @@
+[
+  {
+    "instance": "dtlz2",
+    "objectives": 8,
+    "variables": 17,
+    "directions": [
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min"
+    ],
+    "constraints": "none",
+    "config_sha256": "49c58a773cedfd766061f8c12a11f139afa2d7e3259c1ccdd59043f0e04837de",
+    "audited_here": false
+  },
+  {
+    "instance": "dtlz5",
+    "objectives": 8,
+    "variables": 17,
+    "directions": [
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min"
+    ],
+    "constraints": "none",
+    "config_sha256": "e676975903329516eb701f1b18103dcf56b9de960e6b748a3177454eeadc9f5f",
+    "audited_here": false
+  },
+  {
+    "instance": "dtlz6",
+    "objectives": 8,
+    "variables": 17,
+    "directions": [
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min"
+    ],
+    "constraints": "none",
+    "config_sha256": "87bda4f1734048cf9947dc6a60a2397f55957b6cbe0e00a8275ba50684f0094b",
+    "audited_here": false
+  },
+  {
+    "instance": "maf13",
+    "objectives": 8,
+    "variables": 5,
+    "directions": [
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min"
+    ],
+    "constraints": "none",
+    "config_sha256": "1bdaf92870128a2dc8cc54b50cac11d9d82ea10307149a7372fa08be68810aaf",
+    "audited_here": true
+  },
+  {
+    "instance": "maf6",
+    "objectives": 8,
+    "variables": 17,
+    "directions": [
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min"
+    ],
+    "constraints": "none",
+    "config_sha256": "f1cd43d790fa77f2d3bfb9778da2839bf78247be7f740614d6ed377e5e4fbe48",
+    "audited_here": true
+  },
+  {
+    "instance": "maf8",
+    "objectives": 8,
+    "variables": 2,
+    "directions": [
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min"
+    ],
+    "constraints": "none",
+    "config_sha256": "d7590bd47bdadbbfb0f0888b9fa344e992dda7d71ac771ec85dd494a31ff89c8",
+    "audited_here": true
+  },
+  {
+    "instance": "maf9",
+    "objectives": 8,
+    "variables": 2,
+    "directions": [
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min"
+    ],
+    "constraints": "exclude original MaF9 invalid polygons outside the regular polygon",
+    "config_sha256": "0adc6c548e3c1ea95a400735e5f5ed84a4d23198a4f8125de36fa7ca8e30a263",
+    "audited_here": true
+  },
+  {
+    "instance": "turning",
+    "objectives": 8,
+    "variables": 3,
+    "directions": [
+      "max",
+      "max",
+      "min",
+      "min",
+      "min",
+      "min",
+      "max",
+      "max"
+    ],
+    "constraints": "sum(coded_x**2) <= 2**1.5",
+    "config_sha256": "4d31c3c409b3bdb8ed3c16f613a2cf2e72b39278e1e240c6cf2b133125b601dd",
+    "audited_here": false
+  },
+  {
+    "instance": "wfg3",
+    "objectives": 8,
+    "variables": 24,
+    "directions": [
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min",
+      "min"
+    ],
+    "constraints": "none",
+    "config_sha256": "bec0fc4c1eda6c1cb6514d7e9e0217e0eb58b0730d326b325cfb5fecf117566c",
+    "audited_here": true
+  }
+]

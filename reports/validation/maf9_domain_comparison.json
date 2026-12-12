@@ -1,0 +1,10 @@
+{
+  "n_points": 3787,
+  "before_vs_paper_mismatches": 120,
+  "after_vs_paper_mismatches": 0,
+  "outside_5e-10_band_mismatches": 0,
+  "MOEA_mask_mismatches": 80,
+  "MOEA_outside_2e-5_band_mismatches": 0,
+  "invalid_count": 1879,
+  "forbidden_polygons": 16
+}

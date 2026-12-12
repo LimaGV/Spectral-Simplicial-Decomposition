@@ -1,0 +1,20 @@
+{
+  "baseline_commit": "b90af54faae42ffd77f2f65c9a00579903aa6be9",
+  "baseline_tracked_files": 82,
+  "permitted_changed_files": [
+    ".gitignore",
+    "configs/readiness.json",
+    "docs/methodology.md",
+    "docs/third_party.md",
+    "src/dse/maf.py",
+    "src/dse/problems.py"
+  ],
+  "unintended_tracked_changes": [],
+  "archived_historical_files": 2877,
+  "archived_historical_hash_mismatches": 0,
+  "original_historical_hash_mismatches": 0,
+  "original_historical_files_unavailable": 0,
+  "historical_bytes": 205339651,
+  "final_directory_empty": true,
+  "private_data_and_results_ignored": true
+}

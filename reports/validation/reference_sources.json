@@ -1,0 +1,96 @@
+{
+  "MOEAFramework": {
+    "version": "5.1",
+    "commit": "59158b88e774dc854937db4360959fb14a6b85b6"
+  },
+  "PlatEMO": {
+    "commit": "d0427d9f294ab40aef3860ff89ac1a255405636f"
+  },
+  "jdk": "Temurin 21.0.13.1+2, SHA-256 verified",
+  "downloads": [
+    {
+      "url": "https://raw.githubusercontent.com/MOEAFramework/MOEAFramework/59158b88e774dc854937db4360959fb14a6b85b6/src/org/moeaframework/problem/MaF/MaF6.java",
+      "file": "moea/MaF6.java",
+      "sha256": "123caf7a75ca650639abfac5dc791ce34dff0e2f6aad5acd34312d3cfb1f7936",
+      "bytes": 2329
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MOEAFramework/MOEAFramework/59158b88e774dc854937db4360959fb14a6b85b6/src/org/moeaframework/problem/MaF/MaF8.java",
+      "file": "moea/MaF8.java",
+      "sha256": "03babc09df3dcafc47e06dffeedb7d8b1ecdf99468ca084b513fba08cf029d3c",
+      "bytes": 2719
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MOEAFramework/MOEAFramework/59158b88e774dc854937db4360959fb14a6b85b6/src/org/moeaframework/problem/MaF/MaF9.java",
+      "file": "moea/MaF9.java",
+      "sha256": "40eeb7c4690b3ed69a8a3eff3587384bc30cd13b291c4e12dc01869ec604bb5b",
+      "bytes": 5037
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MOEAFramework/MOEAFramework/59158b88e774dc854937db4360959fb14a6b85b6/src/org/moeaframework/problem/MaF/MaF13.java",
+      "file": "moea/MaF13.java",
+      "sha256": "3a7fcfa3cbc047c9247c15b425145e28a02a49da612ebe6602dc47a1b1c70797",
+      "bytes": 3783
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MOEAFramework/MOEAFramework/59158b88e774dc854937db4360959fb14a6b85b6/src/org/moeaframework/problem/MaF/Polygon.java",
+      "file": "moea/Polygon.java",
+      "sha256": "de80ef7490475351cc81f028b117fddc7e9e3007b6d59d6e9f418ab9725bf2a7",
+      "bytes": 4821
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MOEAFramework/MOEAFramework/59158b88e774dc854937db4360959fb14a6b85b6/src/org/moeaframework/problem/MaF/package-info.java",
+      "file": "moea/package-info.java",
+      "sha256": "63c442d010cc4d648ff5d7901d70660de6999fbe71c19dcacfe2873d6697fe73",
+      "bytes": 1951
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BIMK/PlatEMO/d0427d9f294ab40aef3860ff89ac1a255405636f/PlatEMO/Problems/Multi-objective%20optimization/MaF/MaF6.m",
+      "file": "platemo/MaF6.m",
+      "sha256": "1a3aa42dc476e13c514d1df8b884e49c0e56ae3492dfdb5dcdeece8884a131a9",
+      "bytes": 2333
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BIMK/PlatEMO/d0427d9f294ab40aef3860ff89ac1a255405636f/PlatEMO/Problems/Multi-objective%20optimization/MaF/MaF8.m",
+      "file": "platemo/MaF8.m",
+      "sha256": "e1970fea5c3bcc7f417de93a665901bd56e2037e48ccc50047599f9a81342387",
+      "bytes": 2897
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BIMK/PlatEMO/d0427d9f294ab40aef3860ff89ac1a255405636f/PlatEMO/Problems/Multi-objective%20optimization/MaF/MaF9.m",
+      "file": "platemo/MaF9.m",
+      "sha256": "9cfc64eaa6fe3fef6d5d6672291bb6cc1106321f0ece67b9d5ccbe114aaed961",
+      "bytes": 5020
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BIMK/PlatEMO/d0427d9f294ab40aef3860ff89ac1a255405636f/PlatEMO/Problems/Multi-objective%20optimization/MaF/MaF13.m",
+      "file": "platemo/MaF13.m",
+      "sha256": "3f2abcb284339b8c2ac7a5be0feea9ff844a83ddcf0268ce80e60c433aa513b4",
+      "bytes": 2515
+    },
+    {
+      "url": "https://github.com/MOEAFramework/MOEAFramework/releases/download/v5.1/MOEAFramework-5.1.tar.gz",
+      "file": "moea-binary.tar.gz",
+      "sha256": "a873bbca4f1f45e98ee7e26ab145d1b5cb463a3079a24d59d59b31baa657afba",
+      "bytes": 15120164
+    },
+    {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_windows_hotspot_21.0.13.1_2.zip",
+      "file": "jdk.zip",
+      "sha256": "bbebea1469996b276683c9299c227b294f85c847039c82633218186a4ad4fbf2",
+      "bytes": 205447663
+    },
+    {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_windows_hotspot_21.0.13.1_2.zip.sha256.txt",
+      "file": "jdk.sha256.txt",
+      "sha256": "cc5cd3e616c1c07f3eabf1391b5076dcdcd012e52ff7aa05c909950f76f726b9",
+      "bytes": 117
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s40747-017-0039-7",
+      "file": "cheng2017.html",
+      "sha256": "4f93e0d7c0de1132aa9f40c2c032affed962a7cb553bcbd73bc713f8c8aa84af",
+      "bytes": 403248
+    }
+  ]
+}

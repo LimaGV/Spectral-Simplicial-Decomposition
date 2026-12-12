@@ -1,0 +1,26 @@
+problem,kind,max_absolute_difference,status,row,x,before_invalid,after_invalid,paper_invalid
+maf6,article_1_vs_canonical_pi,124.66179096534769,documented formulation discrepancy; canonical pi retained,,,,,
+maf9,corrected_open_boundary,,,529,"[-4.121320343559644, 0.7071067811865474]",True,False,False
+maf9,corrected_open_boundary,,,530,"[-4.121320343559643, -0.7071067811865477]",True,False,False
+maf9,corrected_open_boundary,,,537,"[-3.974873734162156, 0.3535533905894468]",True,False,False
+maf9,corrected_open_boundary,,,538,"[-3.9748737341621556, -0.35355339058944707]",True,False,False
+maf9,corrected_open_boundary,,,539,"[-3.9748737341529172, 0.3535533905932736]",True,False,False
+maf9,corrected_open_boundary,,,540,"[-3.974873734152917, -0.3535533905932739]",True,False,False
+maf9,corrected_open_boundary,,,541,"[-3.9748737341436784, 0.35355339059710045]",True,False,False
+maf9,corrected_open_boundary,,,542,"[-3.974873734143678, -0.3535533905971007]",True,False,False
+maf9,corrected_open_boundary,,,549,"[-3.8284271247461907, -9.957992501029599e-17]",True,False,False
+maf9,corrected_open_boundary,,,550,"[-3.414213562373095, 2.414213562373094]",True,False,False
+maf9,corrected_open_boundary,,,551,"[-3.414213562373094, -2.4142135623730945]",True,False,False
+maf9,corrected_open_boundary,,,560,"[-3.0606601717836477, 2.560660171789059]",True,False,False
+maf9,corrected_open_boundary,,,561,"[-3.060660171783647, -2.56066017178906]",True,False,False
+maf9,corrected_open_boundary,,,562,"[-3.060660171779821, 2.56066017177982]",True,False,False
+maf9,corrected_open_boundary,,,563,"[-3.06066017177982, -2.560660171779821]",True,False,False
+maf9,corrected_open_boundary,,,564,"[-3.0606601717759943, 2.5606601717705813]",True,False,False
+maf9,corrected_open_boundary,,,565,"[-3.0606601717759934, -2.560660171770582]",True,False,False
+maf9,corrected_open_boundary,,,674,"[-2.707106781186547, 2.7071067811865466]",True,False,False
+maf9,corrected_open_boundary,,,675,"[-2.7071067811865466, -2.707106781186547]",True,False,False
+maf9,corrected_open_boundary,,,732,"[-2.56066017178906, 3.060660171783647]",True,False,False
+maf9,corrected_open_boundary,,,733,"[-2.560660171789059, -3.0606601717836477]",True,False,False
+maf9,corrected_open_boundary,,,734,"[-2.560660171779821, 3.06066017177982]",True,False,False
+maf9,corrected_open_boundary,,,735,"[-2.56066017177982, -3.060660171779821]",True,False,False
+maf9,corrected_open_boundary,,,736,"[-2.560660171770582, 3.0606601717759934]",True,False,False

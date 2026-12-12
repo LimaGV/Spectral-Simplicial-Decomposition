@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-12",
+  "benchmark_status": {
+    "maf6": "VALIDADO COM RESSALVAS",
+    "maf8": "VALIDADO",
+    "maf9": "VALIDADO COM RESSALVAS",
+    "maf13": "VALIDADO COM RESSALVAS"
+  },
+  "anchor_status": {
+    "wfg3": "Validada analiticamente",
+    "maf6": "Validada analiticamente",
+    "maf8": "Validada analiticamente",
+    "maf9": "Validada analiticamente",
+    "maf13": "Validada analiticamente"
+  },
+  "anchor_policy": "analytic-pareto-witness-v1",
+  "ready_for_campaign": false
+}

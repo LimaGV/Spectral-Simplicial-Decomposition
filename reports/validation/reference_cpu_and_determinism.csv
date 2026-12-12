@@ -1,0 +1,5 @@
+problem,kind,bitwise_identical_to_audit,vector_evaluations,wall_time,parent_cpu_time,child_cpu_time,child_cpu_note
+maf6,new_reference_timing_and_determinism_probe,True,1138,0.19860909999988507,0.0,0.34375,measured kernel+user time of reference JVM
+maf8,new_reference_timing_and_determinism_probe,True,3163,0.20891480000136653,0.0,0.3125,measured kernel+user time of reference JVM
+maf9,new_reference_timing_and_determinism_probe,True,3787,0.23882909999520052,0.015625,0.390625,measured kernel+user time of reference JVM
+maf13,new_reference_timing_and_determinism_probe,True,1335,0.19185160000051837,0.015625,0.265625,measured kernel+user time of reference JVM

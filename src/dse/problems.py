@@ -5,6 +5,7 @@ from pymoo.problems import get_problem
 from scipy.optimize import minimize
 
 from ._legacy.problems import axis_decisions
+from .anchors import analytic_anchors, verify_anchors
 from ._legacy.turning import SIGN, Turning, quadratic_anchor
 
 NAMES = ("dtlz2", "dtlz5", "dtlz6", "wfg3", "maf6", "maf8", "maf9", "maf13", "turning")
@@ -34,6 +35,14 @@ def anchor_decisions(name, problem, ledger, *, maxiter=150):
     """Canonical historical anchors where available; numerical anchors remain provisional."""
     m = problem.n_obj
     diagnostics = []
+    if name in {"wfg3", "maf6", "maf8", "maf9", "maf13"}:
+        x, lower, diagnostics = analytic_anchors(name, problem)
+        payoff, g, h = ledger.evaluate(problem, x, "payoff")
+        residual = verify_anchors(problem, x, payoff, lower, g, h)
+        for row, error in zip(diagnostics, residual, strict=True):
+            row["lower_bound_residual"] = float(error)
+            row["feasible"] = True
+        return x, payoff, diagnostics
     if name == "dtlz2":
         x = axis_decisions(problem, False)[np.roll(np.arange(m), -1)]
     elif name in {"dtlz5", "dtlz6", "maf6"}:

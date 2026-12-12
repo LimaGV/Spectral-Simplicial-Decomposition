@@ -1,0 +1,88 @@
+{
+  "maf6": {
+    "arc_X": [
+      0.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "arc_F": [
+      0.12500000000000003,
+      0.12500000000000003,
+      0.17677669529663692,
+      0.25000000000000006,
+      0.35355339059327384,
+      0.5000000000000001,
+      0.7071067811865476,
+      0.0
+    ],
+    "off_arc_X": [
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "off_arc_F": [
+      0.03047186011280539,
+      0.13350594225847634,
+      0.5999702584597563,
+      2.6962418671923385,
+      12.116800964540566,
+      54.45240925925355,
+      244.70690595763773,
+      0.0
+    ],
+    "g": 2.5,
+    "claim": "No point on the whole g=0 arc dominates this valid witness: f8<=0 fixes x1=0, but arc f1=1/8 exceeds witness f1.",
+    "implication": "The g=0 arc alone cannot be a complete Pareto reference for this M=8,D=17 formulation."
+  },
+  "maf13": {
+    "X": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "F": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "full_vector_norm": 2.449489742783178,
+    "first_three_norm": 1.0,
+    "claim": "Only the first three residual-zero objectives are on the unit sphere; the full eight-vector is not."
+  },
+  "additional_full_vector_queries": 3
+}

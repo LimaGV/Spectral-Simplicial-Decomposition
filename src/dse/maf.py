@@ -14,6 +14,8 @@ class MaF(Problem):
     def __init__(self, number, n_obj=8, n_var=None):
         if number not in {6, 8, 9, 13}:
             raise ValueError("Unsupported MaF number")
+        if not isinstance(n_obj, (int, np.integer)) or n_obj < 3:
+            raise ValueError("MaF requires at least three objectives")
         self.number = number
         if number in {8, 9}:
             if n_var not in {None, 2}:
@@ -34,18 +36,22 @@ class MaF(Problem):
                         self.polygons.append(np.vstack((points, 2 * intersect - points)))
         elif number == 6:
             n_var = n_obj + 9 if n_var is None else n_var
+            if n_var < n_obj:
+                raise ValueError("MaF6 requires at least one distance variable")
             lower, upper = np.zeros(n_var), np.ones(n_var)
         else:
             n_var = 5 if n_var is None else n_var
-            if n_var < 5:
-                raise ValueError("MaF13 requires at least five variables")
+            if n_var != 5:
+                raise ValueError("Canonical MaF13 requires exactly five variables")
             lower, upper = np.r_[0., 0., np.full(n_var - 2, -2.)], np.r_[1., 1., np.full(n_var - 2, 2.)]
         super().__init__(n_var=n_var, n_obj=n_obj, n_ieq_constr=int(number == 9),
                          xl=lower, xu=upper)
 
     def invalid_mask(self, x):
-        x = np.atleast_2d(x)
-        def inside(vertices):
+        x = np.atleast_2d(np.asarray(x, dtype=float))
+        if x.shape[1] != 2 or not np.isfinite(x).all():
+            raise ValueError("Expected finite two-dimensional decisions")
+        def inside(vertices, strict=False):
             membership = np.zeros(len(x), dtype=bool)
             boundary = np.zeros(len(x), dtype=bool)
             for a, b in zip(vertices, np.roll(vertices, -1, axis=0), strict=True):
@@ -56,14 +62,16 @@ class MaF(Problem):
                 if abs(edge[1]) > 1e-15:
                     crossing = ((a[1] > x[:, 1]) != (b[1] > x[:, 1]))
                     membership ^= crossing & (x[:, 0] < a[0] + edge[0] * (x[:, 1] - a[1]) / edge[1])
-            return membership | boundary
+            return membership & ~boundary if strict else membership | boundary
         bad = np.zeros(len(x), dtype=bool)
         for polygon in self.polygons:
-            bad |= inside(polygon)
+            bad |= inside(polygon, strict=True)
         return bad & ~inside(self.vertices)
 
     def _evaluate(self, x, out, *args, **kwargs):
         x = np.asarray(x, dtype=float)
+        if x.ndim != 2 or x.shape[1] != self.n_var or not np.isfinite(x).all():
+            raise ValueError("Invalid or nonfinite decision matrix")
         m = self.n_obj
         if self.number == 6:
             g = np.sum((x[:, m - 1:] - .5)**2, axis=1)
