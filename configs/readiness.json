@@ -1,6 +1,7 @@
 {
   "ready": false,
   "blockers": [
+    "reviewed allocation of shared geometric payoff preparation inside each 50000-query campaign budget",
     "fixed independent reference sets/common normalization, including MaF6 off-arc and MaF13 full embedding",
     "NBI solver coverage, degeneracy, high-dimensional equality feasibility and comparable budget policy"
   ],

@@ -48,5 +48,8 @@ algorithms:
 ablations: false
 workers_default: 1
 workers_maximum: 2
-fresh_decomposition_per_run: true
+fresh_decomposition_per_run: false
+payoff_policy: geometric-payoff-selection-v1
+frozen_payoff_store: data/payoffs/geometric-payoff-selection-v1
+shared_preparation_accounting: instrumented_unallocated_campaign_blocked
 references_outside_run_budget: true

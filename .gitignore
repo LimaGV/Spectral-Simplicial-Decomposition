@@ -38,3 +38,4 @@ manuscript/tables/**
 # Full audit arrays/solver traces stay local; small reports and reference fixtures are versioned.
 reports/validation/raw/
 reports/validation/geometry_robustness/raw/
+reports/validation/payoff_selection/raw/

@@ -1,0 +1,11 @@
+schema: 1
+mode: smoke
+problem: dtlz5
+algorithm: NSGA-II
+condition: DSE
+seed: 197313
+budget: 64
+population: 8
+payoff_policy: geometric-payoff-selection-v1
+payoff_store: data/payoffs/geometric-payoff-selection-v1
+compute_metrics: false

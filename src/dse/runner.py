@@ -18,6 +18,8 @@ from .geometry import select_cover
 from .metrics import indicators, nondominated
 from .nbi import solve
 from .optimizers import evolve, make_optimizer
+from .payoff_candidates import HISTORICAL_POLICY, POLICY
+from .payoff_store import DEFAULT_STORE, load_selected, restore_for_run
 from .problems import anchor_decisions, make_problem
 from .spectral import decompose
 
@@ -41,12 +43,21 @@ def read_config(path, overrides=None):
     spec = yaml.safe_load(spec_path.read_text(encoding="utf-8"))
     if spec["name"] != config["problem"]:
         raise ValueError("Problem metadata mismatch")
+    config.setdefault("payoff_policy", POLICY)
+    if config["payoff_policy"] not in {HISTORICAL_POLICY, POLICY}:
+        raise ValueError("Unknown payoff policy")
+    if config["payoff_policy"] == POLICY:
+        config.setdefault("payoff_store", DEFAULT_STORE)
+        if config["budget"] < 8:
+            raise ValueError("Frozen payoff verification requires eight queries")
     return config, spec
 
 
 def campaign_gate(config, allow_campaign=False):
     if config["mode"] != "campaign":
         return
+    if config.get("payoff_policy") == POLICY:
+        raise RuntimeError("Final campaign disabled: shared payoff preparation allocation is unresolved")
     protocol = yaml.safe_load((ROOT / "configs/experiment.yaml").read_text())
     readiness = json.loads((ROOT / "configs/readiness.json").read_text())
     if not allow_campaign or not protocol["campaign_enabled"] or not readiness["ready"]:
@@ -68,6 +79,13 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
     if config["mode"] == "smoke" and "final" in {p.lower() for p in output.parts}:
         raise ValueError("Smoke results cannot be written into a final directory")
     provenance = capture()
+    frozen = None
+    frozen_load_wall, frozen_load_cpu = 0., 0.
+    if config["payoff_policy"] == POLICY:
+        load_started, load_cpu = perf_counter(), process_time()
+        store = Path(config["payoff_store"])
+        frozen = load_selected(store if store.is_absolute() else ROOT / store, config["problem"], spec)
+        frozen_load_wall, frozen_load_cpu = perf_counter() - load_started, process_time() - load_cpu
     reference_path = ROOT / spec["reference_file"] if spec.get("reference_file") else None
     reference_sha = None
     if reference_path and reference_path.exists():
@@ -78,7 +96,8 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
     data_sha = hashlib.sha256(DATA.read_bytes()).hexdigest() if config["problem"] == "turning" else None
     identity = fingerprint({"config": config, "spec": spec, "code": code_hash(),
                             "packages": provenance["all_packages"], "python": provenance["python"],
-                            "reference_sha256": reference_sha, "data_sha256": data_sha})
+                            "reference_sha256": reference_sha, "data_sha256": data_sha,
+                            "selected_payoff": frozen["record_sha256"] if frozen else None})
     if (output / "result.json").exists():
         result = json.loads((output / "result.json").read_text())
         if resume and result["identity"] == identity:
@@ -99,16 +118,25 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
     try:
         if resume and (output / "checkpoint.json").exists():
             state = load(output, identity)
+            state["wall_accumulated"] += frozen_load_wall
+            state["cpu_accumulated"] += frozen_load_cpu
+            state["frozen_load_wall_total"] += frozen_load_wall
+            state["frozen_load_cpu_total"] += frozen_load_cpu
         else:
             problem = make_problem(spec)
             ledger = Ledger(config["budget"])
             prep_wall, prep_cpu = perf_counter(), process_time()
-            needs_payoff = config["condition"] == "DSE" or config["algorithm"] == "NBI"
+            needs_payoff = frozen is not None or config["condition"] == "DSE" or config["algorithm"] == "NBI"
             ax, payoff, diagnostics, spectrum, points = None, None, [], None, None
             groups, fractions = (tuple(range(8)),), ()
             if needs_payoff:
-                ax, payoff, diagnostics = anchor_decisions(config["problem"], problem, ledger)
-                if config["condition"] == "DSE":
+                if frozen is not None:
+                    ax, payoff, frozen_spectrum, frozen_points, frozen_groups, frozen_fractions, diagnostics = restore_for_run(frozen, problem, ledger)
+                    if config["condition"] == "DSE":
+                        spectrum, points, groups, fractions = frozen_spectrum, frozen_points, frozen_groups, frozen_fractions
+                else:
+                    ax, payoff, diagnostics = anchor_decisions(config["problem"], problem, ledger)
+                if config["condition"] == "DSE" and frozen is None:
                     spectrum = decompose(payoff)
                     if not spectrum.rank:
                         raise ValueError("Zero-rank payoff: no DSE decomposition can be selected")
@@ -124,9 +152,11 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
                      "spectrum": spectrum, "points": points, "diagnostics": diagnostics,
                      "allocations": allocations, "group": 0, "optimizer": None,
                      "decisions": [], "solver_status": [], "nbi_beta": 0,
-                     "preparation_time": perf_counter() - prep_wall,
-                     "preparation_cpu": process_time() - prep_cpu,
-                     "wall_accumulated": 0., "cpu_accumulated": 0.}
+                     "preparation_time": perf_counter() - prep_wall + frozen_load_wall,
+                     "preparation_cpu": process_time() - prep_cpu + frozen_load_cpu,
+                     "wall_accumulated": frozen_load_wall, "cpu_accumulated": frozen_load_cpu,
+                     "frozen_load_wall_total": frozen_load_wall, "frozen_load_cpu_total": frozen_load_cpu}
+            state["shared_preparation"] = frozen["costs"] if frozen else None
             if needs_payoff:
                 np.savez_compressed(output / "decomposition.npz", anchor_x=ax, payoff=payoff,
                                     normalized=spectrum.normalized if spectrum else np.empty(0),
@@ -143,7 +173,10 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
                 "dimension": spectrum.dimensions["ceil"] if spectrum else None,
                 "numerical_rank": spectrum.rank if spectrum else None,
                 "singular_values": spectrum.singular.tolist() if spectrum else None,
-                "exhaustive_candidates": True, "overlap_tolerance": 1e-8})
+                "exhaustive_candidates": True, "overlap_tolerance": 1e-8,
+                "payoff_policy": config["payoff_policy"],
+                "selected_payoff_id": frozen["selection_id"] if frozen else None,
+                "selected_payoff_record": frozen["record_sha256"] if frozen else None})
 
         def checkpoint(optimizer=None):
             if optimizer is not None:
@@ -203,7 +236,7 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
                             F=np.array([r[1] for r in ledger.history]),
                             phase=np.array([r[4] for r in ledger.history]))
         metrics = dict(igd_plus=None, hypervolume=None, spacing=None, gain_entropy=None)
-        if reference_path and reference_path.exists():
+        if config.get("compute_metrics", True) and reference_path and reference_path.exists():
             with np.load(reference_path, allow_pickle=False) as ref:
                 metrics = indicators(nd_f, ref["F"], ref["ideal"], ref["nadir"], np.full(8, 1.1))
         spectrum = state["spectrum"]
@@ -221,8 +254,20 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
                   "wall_time": state["wall_accumulated"] + perf_counter() - wall,
                   "cpu_time": state["cpu_accumulated"] + process_time() - cpu,
                   "nondominated_count": len(nd_f), "solver_status": state["solver_status"],
-                  "reused_decomposition": False, "additional_reevaluations": 0,
-                  "reevaluation_policy": "reuse full vectors already charged to ledger",
+                  "reused_decomposition": bool(frozen and config["condition"] == "DSE"),
+                  "additional_reevaluations": ledger.phases.get("frozen_payoff_verification", 0),
+                  "additional_output_reevaluations": 0,
+                  "payoff_policy": config["payoff_policy"],
+                  "selected_payoff_id": frozen["selection_id"] if frozen else None,
+                  "selected_payoff_record": frozen["record_sha256"] if frozen else None,
+                  "frozen_verification_queries": ledger.phases.get("frozen_payoff_verification", 0),
+                  "shared_preparation": state["shared_preparation"],
+                  "shared_preparation_queries": state["shared_preparation"]["ledger"]["evaluations"] if state["shared_preparation"] else 0,
+                  "inclusive_queries_if_full_shared_charge": ledger.evaluations + (state["shared_preparation"]["ledger"]["evaluations"] if state["shared_preparation"] else 0),
+                  "shared_preparation_allocation": "unresolved; campaign blocked" if frozen else "historical per-run preparation",
+                  "frozen_load_wall_total": state["frozen_load_wall_total"],
+                  "frozen_load_cpu_total": state["frozen_load_cpu_total"],
+                  "reevaluation_policy": "charged frozen-anchor checks; outputs reuse charged full vectors" if frozen else "reuse full vectors already charged to ledger",
                   "scientific_final": config["mode"] == "campaign", **metrics}
         atomic_json(output / "result.json", result)
         return result

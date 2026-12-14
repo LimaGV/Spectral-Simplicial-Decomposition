@@ -48,6 +48,12 @@ After a host/process crash, a RUNNING.lock can survive. Inspect its PID, confirm
 
 ## Final campaign
 
+Prepare geometric payoffs once with `python scripts/prepare_geometric_payoffs.py`. The bounded settings are in `configs/payoff_selection.yaml`; selected records are under `data/payoffs/geometric-payoff-selection-v1/<instance>/active.json`. Existing active records are not overwritten. All algorithms, conditions and seeds in one study read the same instance record. New run configurations default to this policy; the five original smoke examples explicitly retain the historical policy. `configs/smoke_geometric_payoff.yaml` demonstrates the new path after preparation, with performance metrics disabled.
+
+The eight public files in `reports/validation/payoff_selection/frozen_benchmarks` are inactive audit snapshots. `python scripts/prepare_geometric_payoffs.py --import-snapshots` activates those exact benchmark artifacts without rerunning selection or querying a model, retaining their original shared costs. The selected industrial record and complete candidate traces remain local; an industrial snapshot requires an authorized private transfer and the matching CCD. A fresh clone must have a prepared/imported active registry before starting geometric-policy runs. Integrity, source/package/instance identity and eight charged model checks are validated at runtime. Shared preparation costs remain in each result; their allocation inside the 50,000-query budget is unresolved and adds an explicit campaign block. See [the budget audit](../reports/validation/payoff_selection/evaluation_budget_audit.md).
+
+`prepare_configs.py` is the original one-time environment bootstrap, including smoke-reference creation. It is not the payoff preparation command and was not rerun for this feature; existing Pareto references remain unchanged.
+
 No command executed during preparation starts it. To release it later, first resolve every `configs/readiness.json` blocker, freeze instance/reference definitions and the NBI budget policy, and review protocol changes. Then explicitly enable `campaign_enabled`, mark readiness with supporting evidence, use a campaign-mode config with 50,000 queries and one of the 30 fresh approved seeds, and pass `--allow-campaign`. This procedure deliberately cannot turn an unvalidated prepared adapter into a scientific validation by changing only a CLI flag.
 
 ## Provenance and artifacts
