@@ -14,7 +14,8 @@ from .anchors import maf13_link
 from .checkpoint import fingerprint
 from .problems import NAMES, anchor_decisions
 
-POLICY = "geometric-payoff-selection-v1"
+POLICY = "geometric-payoff-selection-v2"
+CRITERIA_ORDER = ("dimension", "maximum_overlap", "n_groups", "negative_minimum_edge")
 HISTORICAL_POLICY = "analytic-pareto-witness-v1"
 
 
@@ -38,12 +39,12 @@ class Settings:
             value = getattr(self, key)
             if not isinstance(value, int) or isinstance(value, bool) or not low <= value <= high:
                 raise ValueError(f"Invalid {key}")
-        # v1 fixes tolerances before any geometry is observed. Limits/seed can vary.
+        # v2 retains the v1 fixed tolerances before any geometry is observed. Limits/seed can vary.
         fixed = {"optimality_atol": 1e-10, "optimality_rtol": 1e-10, "feasibility_atol": 1e-8,
                  "box_atol": 1e-10, "encoding_atol": 2e-14,
                  "overlap_equivalence_atol": 1e-8, "edge_round_decimals": 12}
         if any(getattr(self, k) != v for k, v in fixed.items()):
-            raise ValueError("Policy v1 requires its documented fixed tolerances")
+            raise ValueError("Policy v2 requires its documented fixed tolerances")
 
 
 def quadratic_certificate(problem, objective, x, multiplier, settings):
@@ -87,6 +88,12 @@ def witness_membership(name, problem, objective, x, witness, canonical, settings
         width = problem.k // 7
         return bool(np.array_equal(x[:width], canonical[objective, :width]) and
                     np.array_equal(x[problem.k:], canonical[objective, problem.k:]))
+    if kind == "dtlz2_axis" and name == "dtlz2":
+        # Canonical row j is the g=0 unit-axis point e_((j+1) mod 8).
+        # Nonnegativity proves f_i*=0 on every different axis, before evaluation.
+        source = witness.get("canonical_row")
+        return bool(isinstance(source, int) and not isinstance(source, bool) and 0 <= source < 8 and
+                    (source + 1) % 8 != objective and np.array_equal(x, canonical[source]))
     if kind == "historical_nonnegative" and name in {"dtlz2", "dtlz5", "dtlz6", "maf8"}:
         return bool(np.array_equal(x, canonical[objective]))
     if kind == "quadratic_global" and name == "turning":
@@ -187,7 +194,14 @@ def generate_candidates(name, problem, settings, ledger):
         templates.append({"label": label, "choices": choices})
 
     add_matrix("canonical", canonical)
-    if name == "maf6":
+    if name == "dtlz2":
+        # k=8 is canonical. k=2..7 use k distinct axes without placing e_i
+        # on row i. Their true individual minima are certified, not projected.
+        for k in range(2, 8):
+            sources = [(((i + 1) % k) - 1) % 8 for i in range(8)]
+            add_matrix(f"axis_recombination_k{k}", canonical[sources],
+                       [{"kind": "dtlz2_axis", "canonical_row": j} for j in sources])
+    elif name == "maf6":
         for label, step, offset in (("audited_distance_ties", .01, 0), ("small_distance_ties", 1e-6, 1),
                                     ("medium_distance_ties", 1e-4, 1), ("wide_distance_ties", .03, 1)):
             x = canonical.copy()

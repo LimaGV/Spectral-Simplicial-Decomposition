@@ -1,0 +1,10 @@
+instance,v1_dimension,v2_dimension,v1_groups,v2_groups,v1_overlap,v2_overlap,candidate_family_expanded
+dtlz2,7,1,1,4,0.0,1.0,True
+dtlz5,1,1,7,7,1.0,1.0,False
+dtlz6,1,1,7,7,1.0,1.0,False
+wfg3,1,1,7,7,1.0,1.0,False
+maf6,1,1,4,4,0.0,0.0,False
+maf8,3,3,2,2,0.0,0.0,False
+maf9,2,2,3,3,0.0,0.0,False
+maf13,1,1,6,6,1.0,1.0,False
+turning,2,2,3,3,0.0,0.0,False

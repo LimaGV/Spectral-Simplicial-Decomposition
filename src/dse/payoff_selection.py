@@ -11,7 +11,7 @@ import numpy as np
 from .budget import BudgetExhausted, Ledger
 from .checkpoint import fingerprint
 from .geometry import select_cover
-from .payoff_candidates import POLICY, Settings, generate_candidates
+from .payoff_candidates import CRITERIA_ORDER, POLICY, Settings, generate_candidates
 from .spectral import decompose
 
 
@@ -92,11 +92,12 @@ def select_winner(records, settings=Settings()):
             raise ValueError("Invalid certified geometry criteria")
     if not valid:
         return None
+    least = min(r["geometry"]["dimension"] for r in valid)
+    valid = [r for r in valid if r["geometry"]["dimension"] == least]
     least = min(r["geometry"]["maximum_overlap"] for r in valid)
     valid = [r for r in valid if r["geometry"]["maximum_overlap"] <= least + settings.overlap_equivalence_atol]
-    for field in ("dimension", "n_groups"):
-        least = min(r["geometry"][field] for r in valid)
-        valid = [r for r in valid if r["geometry"][field] == least]
+    least = min(r["geometry"]["n_groups"] for r in valid)
+    valid = [r for r in valid if r["geometry"]["n_groups"] == least]
     largest = max(round(r["geometry"]["minimum_edge"], settings.edge_round_decimals) for r in valid)
     valid = [r for r in valid if round(r["geometry"]["minimum_edge"], settings.edge_round_decimals) == largest]
     return min(valid, key=lambda r: (r["ordinal"], r["id"]))
@@ -145,7 +146,8 @@ def prepare_selection(name, problem, settings=Settings(), ledger=None):
             anchors = [bundle["pools"][i][j] for i, j in enumerate(winner["choices"])]
             result.update(status="SELECTED", winner={**winner, "anchors": anchors,
                           "anchor_x": [r["x"] for r in anchors], "payoff": [r["F"] for r in anchors],
-                          "lexicographic_criteria": [winner["geometry"]["maximum_overlap"], winner["geometry"]["dimension"],
+                          "criterion_order": list(CRITERIA_ORDER),
+                          "lexicographic_criteria": [winner["geometry"]["dimension"], winner["geometry"]["maximum_overlap"],
                                 winner["geometry"]["n_groups"], -winner["geometry"]["minimum_edge"]]})
         else:
             result["reason"] = "no certified complete decomposition among evaluated combinations"

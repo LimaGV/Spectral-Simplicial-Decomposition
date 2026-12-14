@@ -22,7 +22,7 @@ def test_recompute_known_geometries_with_unchanged_inner_selector(name, maximum)
     if name == "maf6":
         assert g["canonical"]["dimension"] == 1 and g["canonical"]["maximum_overlap"] == 1.
         assert g["audited_distance_ties"]["dimension"] == 2 and g["audited_distance_ties"]["maximum_overlap"] == 0.
-        assert result["winner"]["origin"] == "audited_distance_ties"
+        assert result["winner"]["origin"] == "canonical"
     elif name == "maf9":
         assert g["canonical"]["maximum_overlap"] == 0.
         assert g["audited_alternating_vertices"]["dimension"] == 2
@@ -67,7 +67,7 @@ def test_maf13_shared_pole_is_an_admissible_one_dimensional_payoff():
 
 @pytest.mark.parametrize("name", ["dtlz2", "dtlz5", "dtlz6", "wfg3", "maf6", "maf8", "maf9", "maf13"])
 def test_recorded_selected_benchmark_payoffs_restore_on_this_platform(name):
-    path = ROOT / f"reports/validation/payoff_selection/frozen_benchmarks/{name}.json"
+    path = ROOT / f"reports/validation/payoff_selection_v2/frozen_benchmarks/{name}.json"
     record = json.loads(path.read_text())
     spec = yaml.safe_load((ROOT / f"configs/problems/{name}.yaml").read_text())
     _check_record(record, name, spec)
@@ -84,3 +84,25 @@ def test_private_selected_turning_payoff_restores_without_public_response_fixtur
     ledger = Ledger(8)
     _, payoff, _, _, groups, _, _ = restore_for_run(record, make_problem(spec), ledger)
     assert payoff.shape == (8, 8) and ledger.evaluations == 8 and len(groups) == 3
+
+
+def test_dtlz2_all_axis_recombinations_and_dimension_before_overlap():
+    spec = yaml.safe_load((ROOT / "configs/problems/dtlz2.yaml").read_text())
+    result = prepare_selection("dtlz2", make_problem(spec), Settings(max_payoffs=7))
+    assert result["status"] == "SELECTED"
+    for matrix in result["matrices"]:
+        k = 8 if matrix["origin"] == "canonical" else int(matrix["origin"].split("_k")[-1])
+        g = matrix["geometry"]
+        assert g["status"] == "VALID" and g["dimension"] == k - 1
+        assert g["maximum_overlap"] == (0. if k == 8 else 1.)
+        assert g["n_groups"] == {2: 4, 3: 3, 4: 2, 5: 2, 6: 2, 7: 2, 8: 1}[k]
+        assert set().union(*map(set, g["groups"])) == set(range(8))
+    winner = result["winner"]
+    assert winner["origin"] == "axis_recombination_k2"
+    assert winner["lexicographic_criteria"][:3] == [1, 1., 4]
+    assert winner["criterion_order"] == ["dimension", "maximum_overlap", "n_groups", "negative_minimum_edge"]
+    assert all(a["accepted"] and abs(a["F"][i]) <= 1e-10 for i, a in enumerate(winner["anchors"]))
+    assert result["costs"]["ledger"]["evaluations"] == 34
+    # With overlap first, the same enlarged candidate set would keep d=7.
+    zero_overlap = [m for m in result["matrices"] if m["geometry"]["maximum_overlap"] == 0.]
+    assert len(zero_overlap) == 1 and zero_overlap[0]["origin"] == "canonical"

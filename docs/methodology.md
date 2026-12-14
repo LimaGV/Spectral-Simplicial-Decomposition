@@ -10,7 +10,7 @@ For column j, z_ij = (P_ij - mean(P_:j)) / std(P_:j), with population standard d
 
 ## Spectral dimension
 
-The optional outer policy `geometric-payoff-selection-v1` compares bounded, certified payoff candidates using maximum overlap, spectral dimension, group count and negative minimum global edge, in that order. It calls the unchanged spectral and inner combinatorial methods for each candidate. The winner is frozen once per instance and reused independently of optimization algorithm or run seed. The historical anchor policy remains available for regression. See [candidate generation and validation](../reports/validation/payoff_selection/payoff_selection_method.md) and the explicit shared-preparation budget limitation.
+The optional outer policy `geometric-payoff-selection-v2` compares bounded, certified payoff candidates using spectral dimension, maximum overlap, group count and negative minimum global edge, in that order. It calls the unchanged spectral and inner combinatorial methods for each candidate. The winner is frozen once per instance and reused independently of optimization algorithm or run seed. The historical anchor policy remains available for regression. See [candidate generation and validation](../reports/validation/payoff_selection_v2/payoff_selection_method.md) and the explicit shared-preparation budget limitation.
 
 Z = U Sigma V^T. The numerical rank counts sigma_k > 1e-10 sigma_1. Let p_k = sigma_k^2 / sum_l sigma_l^2 over numerical nonzero singular values. Then
 

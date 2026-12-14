@@ -39,3 +39,5 @@ manuscript/tables/**
 reports/validation/raw/
 reports/validation/geometry_robustness/raw/
 reports/validation/payoff_selection/raw/
+
+reports/validation/payoff_selection_v2/raw/

@@ -21,7 +21,7 @@ from dse.payoff_selection import prepare_selection  # noqa: E402
 from dse.payoff_store import DEFAULT_STORE, _check_record, freeze_selection  # noqa: E402
 from dse.problems import NAMES, make_problem  # noqa: E402
 
-BASE = "347b3e9257c6072fb0e09f7656260f611d060173"
+BASE = "68f713e25a2967ffd584f82d0abf76c1c057756f"
 
 
 def csv_write(path, rows):
@@ -54,10 +54,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", default="configs/payoff_selection.yaml")
     parser.add_argument("--store", default=DEFAULT_STORE)
-    parser.add_argument("--reports", default="reports/validation/payoff_selection")
+    parser.add_argument("--reports", default="reports/validation/payoff_selection_v2")
     parser.add_argument("--only", nargs="+", choices=NAMES)
     parser.add_argument("--import-snapshots", action="store_true")
-    parser.add_argument("--snapshots", default="reports/validation/payoff_selection/frozen_benchmarks")
+    parser.add_argument("--snapshots", default="reports/validation/payoff_selection_v2/frozen_benchmarks")
     args = parser.parse_args()
     if args.import_snapshots:
         started, cpu = perf_counter(), process_time()
@@ -112,6 +112,9 @@ def main():
                              "model_queries": result["costs"]["ledger"]["evaluations"], "costs": result["costs"]})
             continue
         record = freeze_selection(store, name, spec, result)
+        if name != "turning":
+            # Public mathematical audit snapshots; industrial responses stay local.
+            atomic_json(out / "frozen_benchmarks" / f"{name}.json", record)
         elapsed_cpu, elapsed_wall = process_time() - cpu_start, perf_counter() - wall_start
         geometry = record["selected"]["geometry"]
         old = result["historical_geometry"]
@@ -149,7 +152,7 @@ def main():
         print(f"{name}: {result['valid_unique_payoffs']} valid payoffs, d={geometry['dimension']}, K={geometry['n_groups']}, overlap={geometry['maximum_overlap']:.12g}, Lmin={geometry['minimum_edge']:.12g}, queries={ledger['evaluations']}", flush=True)
     env = capture()
     env.pop("interpreter", None)
-    preflight = ROOT / "reports/local/payoff_selection_preflight.json"
+    preflight = ROOT / "reports/local/payoff_selection_v2_preflight.json"
     atomic_json(out / "validation_manifest.json", {"date": "2026-12-14", "base_commit": BASE,
                 "policy": POLICY, "settings": config, "environment": env,
                 "selected_instances": len(selected), "blocked_instances": failures,

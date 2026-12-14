@@ -1,0 +1,586 @@
+[
+  {
+    "instance": "dtlz2",
+    "context": "Full",
+    "group": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM coincident extremes"
+  },
+  {
+    "instance": "dtlz2",
+    "context": "DSE_0",
+    "group": [
+      0,
+      1
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz2",
+    "context": "DSE_1",
+    "group": [
+      2,
+      3
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM coincident extremes"
+  },
+  {
+    "instance": "dtlz2",
+    "context": "DSE_2",
+    "group": [
+      4,
+      5
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM coincident extremes"
+  },
+  {
+    "instance": "dtlz2",
+    "context": "DSE_3",
+    "group": [
+      6,
+      7
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM coincident extremes"
+  },
+  {
+    "instance": "dtlz5",
+    "context": "Full",
+    "group": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM affine rank deficient"
+  },
+  {
+    "instance": "dtlz5",
+    "context": "DSE_0",
+    "group": [
+      0,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz5",
+    "context": "DSE_1",
+    "group": [
+      1,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz5",
+    "context": "DSE_2",
+    "group": [
+      2,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz5",
+    "context": "DSE_3",
+    "group": [
+      3,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz5",
+    "context": "DSE_4",
+    "group": [
+      4,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz5",
+    "context": "DSE_5",
+    "group": [
+      5,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz5",
+    "context": "DSE_6",
+    "group": [
+      6,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz6",
+    "context": "Full",
+    "group": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM affine rank deficient"
+  },
+  {
+    "instance": "dtlz6",
+    "context": "DSE_0",
+    "group": [
+      0,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz6",
+    "context": "DSE_1",
+    "group": [
+      1,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz6",
+    "context": "DSE_2",
+    "group": [
+      2,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz6",
+    "context": "DSE_3",
+    "group": [
+      3,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz6",
+    "context": "DSE_4",
+    "group": [
+      4,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz6",
+    "context": "DSE_5",
+    "group": [
+      5,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "dtlz6",
+    "context": "DSE_6",
+    "group": [
+      6,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "wfg3",
+    "context": "Full",
+    "group": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM affine rank deficient"
+  },
+  {
+    "instance": "wfg3",
+    "context": "DSE_0",
+    "group": [
+      0,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "wfg3",
+    "context": "DSE_1",
+    "group": [
+      1,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "wfg3",
+    "context": "DSE_2",
+    "group": [
+      2,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "wfg3",
+    "context": "DSE_3",
+    "group": [
+      3,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "wfg3",
+    "context": "DSE_4",
+    "group": [
+      4,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "wfg3",
+    "context": "DSE_5",
+    "group": [
+      5,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "wfg3",
+    "context": "DSE_6",
+    "group": [
+      6,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf6",
+    "context": "Full",
+    "group": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM affine rank deficient"
+  },
+  {
+    "instance": "maf6",
+    "context": "DSE_0",
+    "group": [
+      0,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf6",
+    "context": "DSE_1",
+    "group": [
+      1,
+      2
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM coincident extremes"
+  },
+  {
+    "instance": "maf6",
+    "context": "DSE_2",
+    "group": [
+      3,
+      4
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM coincident extremes"
+  },
+  {
+    "instance": "maf6",
+    "context": "DSE_3",
+    "group": [
+      5,
+      6
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM coincident extremes"
+  },
+  {
+    "instance": "maf8",
+    "context": "Full",
+    "group": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf8",
+    "context": "DSE_0",
+    "group": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf8",
+    "context": "DSE_1",
+    "group": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf9",
+    "context": "Full",
+    "group": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM affine rank deficient"
+  },
+  {
+    "instance": "maf9",
+    "context": "DSE_0",
+    "group": [
+      0,
+      1,
+      6
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf9",
+    "context": "DSE_1",
+    "group": [
+      1,
+      5,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf9",
+    "context": "DSE_2",
+    "group": [
+      2,
+      3,
+      4
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf13",
+    "context": "Full",
+    "group": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": "DEGENERATE_CHIM",
+    "reason": "CHIM affine rank deficient"
+  },
+  {
+    "instance": "maf13",
+    "context": "DSE_0",
+    "group": [
+      0,
+      1
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf13",
+    "context": "DSE_1",
+    "group": [
+      1,
+      3
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf13",
+    "context": "DSE_2",
+    "group": [
+      1,
+      4
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf13",
+    "context": "DSE_3",
+    "group": [
+      1,
+      5
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf13",
+    "context": "DSE_4",
+    "group": [
+      1,
+      6
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "maf13",
+    "context": "DSE_5",
+    "group": [
+      2,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "turning",
+    "context": "Full",
+    "group": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "turning",
+    "context": "DSE_0",
+    "group": [
+      0,
+      3,
+      5
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "turning",
+    "context": "DSE_1",
+    "group": [
+      1,
+      4,
+      7
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  },
+  {
+    "instance": "turning",
+    "context": "DSE_2",
+    "group": [
+      2,
+      5,
+      6
+    ],
+    "status": "ALGEBRAIC_CHIM_VALID",
+    "reason": "solver feasibility not assessed here"
+  }
+]

@@ -24,7 +24,8 @@ def scored(index, overlap=0., dimension=2, groups=3, edge=1., status="VALID"):
 
 
 @pytest.mark.parametrize("left,right,expected", [
-    (scored(0, 0., 3), scored(1, .5, 2), 0),
+    (scored(0, 0., 3), scored(1, .5, 2), 1),
+    (scored(0, 0., 7), scored(1, 1., 1), 1),
     (scored(0, 0., 2), scored(1, 0., 3), 0),
     (scored(0, groups=4), scored(1, groups=3), 1),
     (scored(0, edge=1.), scored(1, edge=2.), 1),
@@ -35,10 +36,17 @@ def test_four_lexicographic_tiers_and_deterministic_tie(left, right, expected):
     assert select_winner([right, left])["ordinal"] == expected
 
 
-def test_overlap_equivalence_relative_to_global_minimum_not_pairwise_sorting():
-    a, b, c = scored(0, .1, 3), scored(1, .1 + .9e-8, 2), scored(2, .1 + 1.8e-8, 1)
+def test_overlap_equivalence_relative_to_minimum_within_best_dimension():
+    a = scored(0, .1, groups=4)
+    b = scored(1, .1 + .9e-8, groups=3)
+    c = scored(2, .1 + 1.8e-8, groups=2)
     for order in ([a, b, c], [c, b, a], [b, a, c]):
         assert select_winner(order)["id"] == b["id"]
+
+
+def test_overlap_minimum_in_a_larger_dimension_cannot_exclude_the_best_dimension():
+    records = [scored(0, 0., 7), scored(1, 1., 1), scored(2, .5, 1)]
+    assert select_winner(records)["id"] == "2"
 
 
 @pytest.mark.parametrize("record", [scored(0, -1.), scored(0, np.nan), scored(0, dimension=8),
@@ -53,7 +61,7 @@ def test_inconclusive_and_empty_lists_have_no_winner():
     assert select_winner([scored(0, status="INCONCLUSIVE")]) is None
 
 
-@pytest.mark.parametrize("name", ["dtlz2", "dtlz5", "dtlz6", "maf8"])
+@pytest.mark.parametrize("name", ["dtlz5", "dtlz6", "maf8"])
 def test_only_one_known_certified_payoff_is_not_artificially_expanded(name):
     result = prepare_selection(name, instance(name))
     assert result["status"] == "SELECTED" and result["valid_unique_payoffs"] == 1
@@ -133,6 +141,22 @@ def test_same_payoff_different_wfg3_decisions_is_deduplicated():
 
 @pytest.mark.parametrize("settings", [{"max_payoffs": 0}, {"generation_seed": -1},
                          {"model_query_limit": 50000}, {"overlap_equivalence_atol": .5}])
-def test_invalid_limits_or_modified_v1_tolerances_are_rejected(settings):
+def test_invalid_limits_or_modified_policy_tolerances_are_rejected(settings):
     with pytest.raises(ValueError):
         Settings(**settings)
+
+
+@pytest.mark.parametrize("source,perturb", [(7, 0.), (0, 1e-12), (-1, 0.), (True, 0.)])
+def test_dtlz2_axis_certificate_rejects_target_axis_and_unproven_decisions(source, perturb):
+    p = instance("dtlz2")
+    # Construction is separately charged; rejection below must make no query.
+    from dse.problems import anchor_decisions
+    canonical, _, _ = anchor_decisions("dtlz2", p, Ledger(8))
+    point = canonical[0].copy()
+    if source == 7:
+        point = canonical[7].copy()
+    point[-1] += perturb
+    ledger = Ledger(8)
+    record = validate_candidate("dtlz2", p, 0, point,
+        {"kind": "dtlz2_axis", "canonical_row": source}, 0., canonical, Settings(), ledger, origin="invalid-axis")
+    assert not record["accepted"] and ledger.evaluations == 0

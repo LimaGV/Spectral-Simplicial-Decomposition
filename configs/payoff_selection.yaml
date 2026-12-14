@@ -1,4 +1,4 @@
-policy: geometric-payoff-selection-v1
+policy: geometric-payoff-selection-v2
 max_payoffs: 24
 max_candidates_per_objective: 8
 model_query_limit: 512

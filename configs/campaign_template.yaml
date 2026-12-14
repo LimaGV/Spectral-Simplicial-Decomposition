@@ -6,5 +6,5 @@ condition: Full
 seed: 254612928
 budget: 50000
 population: 48
-payoff_policy: geometric-payoff-selection-v1
-payoff_store: data/payoffs/geometric-payoff-selection-v1
+payoff_policy: geometric-payoff-selection-v2
+payoff_store: data/payoffs/geometric-payoff-selection-v2

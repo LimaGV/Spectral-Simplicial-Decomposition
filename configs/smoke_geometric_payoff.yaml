@@ -6,6 +6,6 @@ condition: DSE
 seed: 197313
 budget: 64
 population: 8
-payoff_policy: geometric-payoff-selection-v1
-payoff_store: data/payoffs/geometric-payoff-selection-v1
+payoff_policy: geometric-payoff-selection-v2
+payoff_store: data/payoffs/geometric-payoff-selection-v2
 compute_metrics: false

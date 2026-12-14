@@ -16,11 +16,11 @@ from ._legacy.turning import DATA
 from .checkpoint import atomic_json, fingerprint
 from .environment import ROOT
 from .geometry import full_dimensional
-from .payoff_candidates import POLICY, Settings, witness_membership
+from .payoff_candidates import CRITERIA_ORDER, POLICY, Settings, witness_membership
 from .problems import NAMES
 from .spectral import decompose
 
-DEFAULT_STORE = "data/payoffs/geometric-payoff-selection-v1"
+DEFAULT_STORE = "data/payoffs/geometric-payoff-selection-v2"
 KERNEL_FILES = ("anchors.py", "problems.py", "maf.py", "geometry.py", "intersections.py",
                 "spectral.py", "payoff_candidates.py", "payoff_selection.py", "payoff_store.py",
                 "budget.py", "_legacy/problems.py", "_legacy/spectral.py", "_legacy/desc.py", "_legacy/turning.py")
@@ -47,6 +47,8 @@ def _check_record(record, name, spec):
     if record["instance_identity"] != instance_identity(name, spec):
         raise ValueError("Frozen payoff source, instance, packages or data differ")
     winner = record["selected"]
+    if winner.get("criterion_order") != list(CRITERIA_ORDER):
+        raise ValueError("Frozen payoff criterion order differs")
     p, x = np.asarray(winner["payoff"]), np.asarray(winner["anchor_x"])
     if p.shape != (8, 8) or x.shape != (8, spec["n_variables"]) or not np.isfinite(p).all() or not np.isfinite(x).all():
         raise ValueError("Malformed frozen decisions/payoff")
@@ -79,7 +81,7 @@ def freeze_selection(store, name, spec, result):
         raise ValueError("Cannot freeze a blocked or wrong-instance selection")
     winner = result["winner"]
     geometry = {k: v for k, v in winner["geometry"].items() if k not in {"cpu_seconds", "wall_seconds"}}
-    selected = {k: winner[k] for k in ("id", "ordinal", "origin", "choices", "anchors", "anchor_x", "payoff", "lexicographic_criteria")}
+    selected = {k: winner[k] for k in ("id", "ordinal", "origin", "choices", "anchors", "anchor_x", "payoff", "criterion_order", "lexicographic_criteria")}
     selected["geometry"] = geometry
     identity = instance_identity(name, spec)
     stable = {"policy": POLICY, "problem": name, "settings": result["settings"],
