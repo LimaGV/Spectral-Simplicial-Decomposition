@@ -1,0 +1,1247 @@
+{
+  "schema": 1,
+  "policy": "geometric-payoff-selection-v2",
+  "problem": "dtlz2",
+  "settings": {
+    "max_payoffs": 24,
+    "max_candidates_per_objective": 8,
+    "model_query_limit": 512,
+    "generation_seed": 20261214,
+    "optimality_atol": 1e-10,
+    "optimality_rtol": 1e-10,
+    "feasibility_atol": 1e-08,
+    "box_atol": 1e-10,
+    "encoding_atol": 2e-14,
+    "overlap_equivalence_atol": 1e-08,
+    "edge_round_decimals": 12
+  },
+  "instance_identity": {
+    "spec_sha256": "af3c2c1d10628325b69699b962e8f50ffdaeaeab6cfb7e9cc34711e977abf2c6",
+    "kernel_sha256": "463ecbe5d326857cbb07c0fa2b262021d788c21403efb9e7d6f705d17a711e92",
+    "data_sha256": null,
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "pymoo": "0.6.2"
+    }
+  },
+  "selected": {
+    "id": "ec2fec5c7c60b6b8a8e7d77abb8f4d869754e0370c1726f667eb74e1c48dfb9b",
+    "ordinal": 1,
+    "origin": "axis_recombination_k2",
+    "choices": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "anchors": [
+      {
+        "id": "704d42d3c7e19c407be7422a1a604c312702f8b55c5457684f43758d72eb4206",
+        "problem": "dtlz2",
+        "objective": 0,
+        "x": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "F": [
+          6.123233995736766e-17,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference": 0.0,
+        "witness": {
+          "kind": "historical_nonnegative"
+        },
+        "origin": "canonical",
+        "mixable": true,
+        "accepted": true,
+        "optimality_residual": 6.123233995736766e-17,
+        "bound_residual": 0.0,
+        "inequality_residual": 0.0,
+        "equality_residual": 0.0,
+        "certification": "ANALYTICAL",
+        "tolerances": {
+          "optimality_atol": 1e-10,
+          "optimality_rtol": 1e-10,
+          "feasibility_atol": 1e-08,
+          "box_atol": 1e-10,
+          "encoding_atol": 2e-14,
+          "overlap_equivalence_atol": 1e-08
+        },
+        "G": [],
+        "H": [],
+        "reason": "certified family, feasible and attained reference"
+      },
+      {
+        "id": "f0052c3facda0174e19e0c23a322dbfd2b83d8a318bd7c33c02074799c38bf98",
+        "problem": "dtlz2",
+        "objective": 1,
+        "x": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "F": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference": 0.0,
+        "witness": {
+          "kind": "dtlz2_axis",
+          "canonical_row": 7
+        },
+        "origin": "axis_recombination_k2",
+        "mixable": true,
+        "accepted": true,
+        "optimality_residual": 0.0,
+        "bound_residual": 0.0,
+        "inequality_residual": 0.0,
+        "equality_residual": 0.0,
+        "certification": "ANALYTICAL",
+        "tolerances": {
+          "optimality_atol": 1e-10,
+          "optimality_rtol": 1e-10,
+          "feasibility_atol": 1e-08,
+          "box_atol": 1e-10,
+          "encoding_atol": 2e-14,
+          "overlap_equivalence_atol": 1e-08
+        },
+        "G": [],
+        "H": [],
+        "reason": "certified family, feasible and attained reference"
+      },
+      {
+        "id": "0c7e2d7663350f2fba03073acfb5e1f9075bb8ac93ed46ce817d7cae79c29718",
+        "problem": "dtlz2",
+        "objective": 2,
+        "x": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "F": [
+          6.123233995736766e-17,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference": 0.0,
+        "witness": {
+          "kind": "dtlz2_axis",
+          "canonical_row": 0
+        },
+        "origin": "axis_recombination_k2",
+        "mixable": true,
+        "accepted": true,
+        "optimality_residual": 0.0,
+        "bound_residual": 0.0,
+        "inequality_residual": 0.0,
+        "equality_residual": 0.0,
+        "certification": "ANALYTICAL",
+        "tolerances": {
+          "optimality_atol": 1e-10,
+          "optimality_rtol": 1e-10,
+          "feasibility_atol": 1e-08,
+          "box_atol": 1e-10,
+          "encoding_atol": 2e-14,
+          "overlap_equivalence_atol": 1e-08
+        },
+        "G": [],
+        "H": [],
+        "reason": "certified family, feasible and attained reference"
+      },
+      {
+        "id": "802670d4a849edea16a145eb8745fb18f2db99539d882e2edc8eb0f228868718",
+        "problem": "dtlz2",
+        "objective": 3,
+        "x": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "F": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference": 0.0,
+        "witness": {
+          "kind": "dtlz2_axis",
+          "canonical_row": 7
+        },
+        "origin": "axis_recombination_k2",
+        "mixable": true,
+        "accepted": true,
+        "optimality_residual": 0.0,
+        "bound_residual": 0.0,
+        "inequality_residual": 0.0,
+        "equality_residual": 0.0,
+        "certification": "ANALYTICAL",
+        "tolerances": {
+          "optimality_atol": 1e-10,
+          "optimality_rtol": 1e-10,
+          "feasibility_atol": 1e-08,
+          "box_atol": 1e-10,
+          "encoding_atol": 2e-14,
+          "overlap_equivalence_atol": 1e-08
+        },
+        "G": [],
+        "H": [],
+        "reason": "certified family, feasible and attained reference"
+      },
+      {
+        "id": "ecf349a60a57c882ab4722167796660770b06094eb13ea5759edae08a01c612b",
+        "problem": "dtlz2",
+        "objective": 4,
+        "x": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "F": [
+          6.123233995736766e-17,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference": 0.0,
+        "witness": {
+          "kind": "dtlz2_axis",
+          "canonical_row": 0
+        },
+        "origin": "axis_recombination_k2",
+        "mixable": true,
+        "accepted": true,
+        "optimality_residual": 0.0,
+        "bound_residual": 0.0,
+        "inequality_residual": 0.0,
+        "equality_residual": 0.0,
+        "certification": "ANALYTICAL",
+        "tolerances": {
+          "optimality_atol": 1e-10,
+          "optimality_rtol": 1e-10,
+          "feasibility_atol": 1e-08,
+          "box_atol": 1e-10,
+          "encoding_atol": 2e-14,
+          "overlap_equivalence_atol": 1e-08
+        },
+        "G": [],
+        "H": [],
+        "reason": "certified family, feasible and attained reference"
+      },
+      {
+        "id": "91de2a52e42dde60733093d5d1aff62ac0f2d02c28984392c0e959bba24c997c",
+        "problem": "dtlz2",
+        "objective": 5,
+        "x": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "F": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference": 0.0,
+        "witness": {
+          "kind": "dtlz2_axis",
+          "canonical_row": 7
+        },
+        "origin": "axis_recombination_k2",
+        "mixable": true,
+        "accepted": true,
+        "optimality_residual": 0.0,
+        "bound_residual": 0.0,
+        "inequality_residual": 0.0,
+        "equality_residual": 0.0,
+        "certification": "ANALYTICAL",
+        "tolerances": {
+          "optimality_atol": 1e-10,
+          "optimality_rtol": 1e-10,
+          "feasibility_atol": 1e-08,
+          "box_atol": 1e-10,
+          "encoding_atol": 2e-14,
+          "overlap_equivalence_atol": 1e-08
+        },
+        "G": [],
+        "H": [],
+        "reason": "certified family, feasible and attained reference"
+      },
+      {
+        "id": "74b5b2de9980f861d8b14c68e05cc313707cf13d51d3f6c2f9f6a5993da2c6e9",
+        "problem": "dtlz2",
+        "objective": 6,
+        "x": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "F": [
+          6.123233995736766e-17,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference": 0.0,
+        "witness": {
+          "kind": "dtlz2_axis",
+          "canonical_row": 0
+        },
+        "origin": "axis_recombination_k2",
+        "mixable": true,
+        "accepted": true,
+        "optimality_residual": 0.0,
+        "bound_residual": 0.0,
+        "inequality_residual": 0.0,
+        "equality_residual": 0.0,
+        "certification": "ANALYTICAL",
+        "tolerances": {
+          "optimality_atol": 1e-10,
+          "optimality_rtol": 1e-10,
+          "feasibility_atol": 1e-08,
+          "box_atol": 1e-10,
+          "encoding_atol": 2e-14,
+          "overlap_equivalence_atol": 1e-08
+        },
+        "G": [],
+        "H": [],
+        "reason": "certified family, feasible and attained reference"
+      },
+      {
+        "id": "7eebf1795754e1d370e5f768bb845a1df3bf709d553ad34e77a04456f6dcf9ca",
+        "problem": "dtlz2",
+        "objective": 7,
+        "x": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "F": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reference": 0.0,
+        "witness": {
+          "kind": "historical_nonnegative"
+        },
+        "origin": "canonical",
+        "mixable": true,
+        "accepted": true,
+        "optimality_residual": 0.0,
+        "bound_residual": 0.0,
+        "inequality_residual": 0.0,
+        "equality_residual": 0.0,
+        "certification": "ANALYTICAL",
+        "tolerances": {
+          "optimality_atol": 1e-10,
+          "optimality_rtol": 1e-10,
+          "feasibility_atol": 1e-08,
+          "box_atol": 1e-10,
+          "encoding_atol": 2e-14,
+          "overlap_equivalence_atol": 1e-08
+        },
+        "G": [],
+        "H": [],
+        "reason": "certified family, feasible and attained reference"
+      }
+    ],
+    "anchor_x": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    ],
+    "payoff": [
+      [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "criterion_order": [
+      "dimension",
+      "maximum_overlap",
+      "n_groups",
+      "negative_minimum_edge"
+    ],
+    "lexicographic_criteria": [
+      1,
+      1.0,
+      4,
+      -2.8284271247461903
+    ],
+    "geometry": {
+      "status": "VALID",
+      "maximum_overlap": 1.0,
+      "dimension": 1,
+      "n_groups": 4,
+      "minimum_edge": 2.8284271247461903,
+      "reason": "validated inner geometry and full coverage",
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "overlaps": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rank": 1,
+      "singular": [
+        4.0,
+        2.0770370905276124e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "energy": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "entropy": -0.0,
+      "effective_rank": 1.0,
+      "normalized": [
+        [
+          -1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "basis": [
+        [
+          0.7071067811865477
+        ],
+        [
+          -0.7071067811865475
+        ],
+        [
+          0.0
+        ],
+        [
+          0.0
+        ],
+        [
+          0.0
+        ],
+        [
+          0.0
+        ],
+        [
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "projection": [
+        [
+          -1.4142135623730951
+        ],
+        [
+          1.4142135623730951
+        ],
+        [
+          -1.4142135623730951
+        ],
+        [
+          1.4142135623730951
+        ],
+        [
+          -1.4142135623730951
+        ],
+        [
+          1.4142135623730951
+        ],
+        [
+          -1.4142135623730951
+        ],
+        [
+          1.4142135623730951
+        ]
+      ]
+    }
+  },
+  "migration_source": {
+    "source_commit": "a9c1ccbecda1f480ac2d896ee2162bc8e2689ba3",
+    "source_policy": "geometric-payoff-selection-v2",
+    "source_registry": "data/payoffs/geometric-payoff-selection-v2",
+    "record_sha256": "62dd3f111d25ed2992bdc6be16cbb6bdd960cb179e8ef057729ff08736e6cf1e",
+    "selection_id": "63a6316ded2b86a66cd72f7123eed538f46df452565059fea2442d6b6e734db3",
+    "instance_identity": {
+      "spec_sha256": "af3c2c1d10628325b69699b962e8f50ffdaeaeab6cfb7e9cc34711e977abf2c6",
+      "kernel_sha256": "30c2311c9c03752f034a673e65a2034b06e3524312a43ab9677184229258aee8",
+      "data_sha256": null,
+      "packages": {
+        "numpy": "2.4.4",
+        "scipy": "1.17.1",
+        "pymoo": "0.6.2"
+      }
+    },
+    "preserved_payload_sha256": "a16e4f0d65240e2385d74f70c3169b49143f3c64f2daae79d1d4c50d39c98a3d",
+    "method": "certified eight-query verification; no candidate generation or selection"
+  },
+  "selection_id": "ce56cecb6837650bb2960a0fb1684eb27711cb59f4d1c6e0be7f7962cd41a47e",
+  "canonical_x": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  ],
+  "canonical_payoff": [
+    [
+      6.123233995736766e-17,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      6.123233995736766e-17,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      6.123233995736766e-17,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      6.123233995736766e-17,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      6.123233995736766e-17,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      6.123233995736766e-17,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      6.123233995736766e-17,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "costs": {
+    "ledger": {
+      "limit": 512,
+      "evaluations": 34,
+      "individual_functions": 272,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.015625,
+      "ceiling": null,
+      "phases": {
+        "anchor_search": 8,
+        "candidate_verification": 26
+      }
+    },
+    "cpu_seconds": 1.953125,
+    "wall_seconds": 1.9789527999964776,
+    "objective_calls_in_payoff_algebra": 0,
+    "objective_calls_in_other_preparation": 0,
+    "shared_allocation": "unresolved; campaign blocked; full cost retained per selected record",
+    "other_preparation_cpu_seconds": 0.015625,
+    "other_preparation_wall_seconds": 0.028918999996676575
+  },
+  "exploration": {
+    "unique_payoffs_evaluated": 24,
+    "valid_unique_payoffs": 24,
+    "combinations_evaluated": 24
+  },
+  "migration_verification": {
+    "ledger": {
+      "limit": 8,
+      "evaluations": 8,
+      "individual_functions": 64,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.0,
+      "ceiling": null,
+      "phases": {
+        "frozen_payoff_verification": 8
+      }
+    },
+    "cpu_seconds": 0.0,
+    "wall_seconds": 0.0011553000003914349,
+    "allocation": "separate migration overhead; original shared preparation costs retained unchanged"
+  },
+  "record_sha256": "ebb610cc1c9122d22d663d78bf3e06ca6358bcf642f797106303200d48a9ddd8"
+}

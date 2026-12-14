@@ -16,10 +16,12 @@ Python 3.12.15 is pinned in `.python-version`. All direct and transitive depende
 
 The active runner supports NSGA-II, NSGA-III, MOEA/D with Tchebycheff, and an explicit NBI adapter. DSE uses the recovered payoff Z-score/SVD conventions and the exact historical minimum-overlap cover search. MOLA is excluded pending independent validation. Passing infrastructure checks does not certify the final scientific campaign.
 
-Nine instance specifications are in `configs/problems`. All have eight objectives: DTLZ2, DTLZ5, DTLZ6, WFG3, MaF6, MaF8, MaF9, MaF13 and the historical three-variable turning RSM. MaF numerical cross-validation and several payoff/reference preparations remain gated.
+Eleven instance specifications are in `configs/problems`. All have eight objectives: DTLZ2, DTLZ5, DTLZ6, DTLZ7, WFG3, WFG4, MaF6, MaF8, MaF9, MaF13 and the historical three-variable turning RSM. MaF numerical cross-validation and several payoff/reference preparations remain gated.
 
 The industrial CCD, personal proposal, complete historical results and local environment reports are deliberately excluded from Git. Industrial tests skip explicitly when the local data are unavailable. The source snapshot remains intact under `archive/legacy`; no historical result is relabelled as a new run.
 
 See [methodology](docs/methodology.md), [protocol](docs/experimental_protocol.md), [historical audit](docs/historical_audit.md), [reproduction](docs/reproducibility.md), [architecture](docs/architecture.md), and [third-party sources](docs/third_party.md).
 
 No project LICENSE has been selected. Obtain the owner's license decision before redistribution; upstream terms remain applicable.
+
+The DTLZ7/WFG4 extension and explicit migration of the nine previous frozen payoffs are documented in [benchmark extension validation](reports/validation/benchmark_extension/summary.md). The campaign remains disabled.

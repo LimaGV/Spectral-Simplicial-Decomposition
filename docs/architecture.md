@@ -6,7 +6,7 @@ The compact module layout is deliberate: functioning interfaces are preferable t
 |---|---|
 | `spectral.py` | orientation/payoff contract and recovered exact SVD conventions |
 | `geometry.py` | recovered exhaustive simplices, intersection fractions and cover selection |
-| `problems.py`, `maf.py` | nine permitted instances and canonical/provisional anchors |
+| `problems.py`, `maf.py` | eleven permitted instances and canonical/provisional anchors |
 | `budget.py` | authoritative complete-vector queries, individual computations, Jacobians, solver calls |
 | `optimizers.py` | NSGA-II/III and ParallelMOEAD-Tchebycheff ask/tell, final-batch truncation and original-domain repair |
 | `nbi.py` | local/Full CHIM, counted differences, explicit solver acceptance/failure |

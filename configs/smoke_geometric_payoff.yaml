@@ -7,5 +7,5 @@ seed: 197313
 budget: 64
 population: 8
 payoff_policy: geometric-payoff-selection-v2
-payoff_store: data/payoffs/geometric-payoff-selection-v2
+payoff_store: data/payoffs/geometric-payoff-selection-v2-dtlz7-wfg4
 compute_metrics: false

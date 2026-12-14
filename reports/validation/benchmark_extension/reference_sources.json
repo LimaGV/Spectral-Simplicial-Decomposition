@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/MOEAFramework/MOEAFramework/59158b88e774dc854937db4360959fb14a6b85b6/src/org/moeaframework/problem/DTLZ/DTLZ7.java",
+    "sha256": "c4c007315714e57f7ca9a4d406e65676220df1040779d881e7dffe18924de163"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MOEAFramework/MOEAFramework/59158b88e774dc854937db4360959fb14a6b85b6/src/org/moeaframework/problem/WFG/WFG4.java",
+    "sha256": "e180dbd169b9ce7366ea34c9c01af0757fe66b4b693b68bfb4e6b588a78a909c"
+  },
+  {
+    "url": "https://pymoo.org/problems/many/dtlz.html"
+  },
+  {
+    "url": "https://pymoo.org/problems/many/wfg.html"
+  },
+  {
+    "url": "https://moeaframework.org/javadoc/org/moeaframework/problem/DTLZ/DTLZ7.html"
+  },
+  {
+    "url": "https://moeaframework.org/javadoc/org/moeaframework/problem/WFG/WFG4.html"
+  }
+]

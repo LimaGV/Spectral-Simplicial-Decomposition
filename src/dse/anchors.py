@@ -4,7 +4,10 @@ Proofs, nonuniqueness and policy sensitivity are recorded in the validation repo
 These witnesses certify objective minima, not invariance of DSE under other ties.
 """
 
+from functools import lru_cache
+
 import numpy as np
+from scipy.optimize import brentq
 
 ANCHOR_POLICY = "analytic-pareto-witness-v1"
 
@@ -17,7 +20,20 @@ def maf13_link(a, b):
 def analytic_anchors(name, problem):
     """Return (decisions, proven lower bounds, independent acceptance explanations)."""
     m = problem.n_obj
-    if name == "wfg3":
+    if name == "dtlz7":
+        _, _, peak = dtlz7_landmarks()
+        x = np.zeros((m, problem.n_var))
+        x[:, :m - 1] = peak
+        x[np.arange(m - 1), np.arange(m - 1)] = 0.
+        lower = np.r_[np.zeros(m - 1), 2 * m - (m - 1) * dtlz7_q(peak)]
+        proof = "f_i=x_i>=0 for i<M; f_M=2M+9M*mean(distance)-sum(q); unique global q peak certified"
+        ties = "other shape coordinates at global q peak; all distance coordinates zero"
+    elif name == "wfg4":
+        x = wfg4_axis_decisions(problem)[np.roll(np.arange(m), -1)]
+        lower = np.zeros(m)
+        proof = "s_multi>=0; zero distance at y=.35; endpoint position transforms 0/1 give scaled sphere axes e_j, j!=i"
+        ties = "cyclic scaled-axis witnesses; alternate axes and endpoint encodings explored separately"
+    elif name == "wfg3":
         # At t_M=0, the degenerate position coordinates 2..M-1 are all 1/2.
         # The first reduced position is 0 (objectives 1..7) or 1 (objective 8).
         if problem.k % (m - 1):
@@ -81,3 +97,56 @@ def verify_anchors(problem, x, payoff, lower, g, h, atol=1e-9):
     if np.any(residual > atol):
         raise ArithmeticError("Anchor does not attain the proven lower bound")
     return residual
+
+
+def dtlz7_q(t):
+    return t * (1 + np.sin(3 * np.pi * t))
+
+
+@lru_cache(maxsize=1)
+def dtlz7_landmarks():
+    """First maximum a, second-record crossing b, unique global maximum c.
+
+    q''<0 on (1/6,1/3) and (5/6,1). For t<=2/3, q<=4/3,
+    whereas q(5/6)=5/3. q'>0 on [2/3,5/6]. Thus c is global.
+    q decreases from a to 1/2 and increases from 1/2 to c, giving
+    nondominated coordinate intervals [0,a] and (b,c]. b is excluded:
+    q(b)=q(a), so a dominates b. All root solves are algebra, not model calls.
+    """
+    def derivative(t):
+        return 1 + np.sin(3 * np.pi * t) + 3 * np.pi * t * np.cos(3 * np.pi * t)
+    kwargs = {"xtol": 5e-15, "rtol": 1e-14}
+    a = brentq(derivative, 1 / 6, 1 / 3, **kwargs)
+    c = brentq(derivative, 5 / 6, 1., **kwargs)
+    b = brentq(lambda t: dtlz7_q(t) - dtlz7_q(a), .5, 2 / 3, **kwargs)
+    return float(a), float(b), float(c)
+
+
+def dtlz7_certificate():
+    a, b, c = dtlz7_landmarks()
+    def derivative(t):
+        return 1 + np.sin(3 * np.pi * t) + 3 * np.pi * t * np.cos(3 * np.pi * t)
+    return {"first_peak": a, "record_crossing_excluded": b, "global_peak": c,
+            "q_global_max": float(dtlz7_q(c)), "last_objective_minimum": float(16 - 7 * dtlz7_q(c)),
+            "first_stationarity_residual": float(abs(derivative(a))),
+            "global_stationarity_residual": float(abs(derivative(c))),
+            "crossing_residual": float(abs(dtlz7_q(b) - dtlz7_q(a))),
+            "global_exclusion_bound_t_le_2_over_3": 4 / 3,
+            "attained_value_at_5_over_6": 5 / 3,
+            "root_brackets": [[1 / 6, 1 / 3], [.5, 2 / 3], [5 / 6, 1.]],
+            "intervals": [[0., a], [b, c]], "second_interval_left_closed": False,
+            "regions": 128, "proof": "q''<0 on both peak brackets; q<=4/3 before 2/3, q(5/6)=5/3; q'>0 on [2/3,5/6]"}
+
+
+def wfg4_axis_decisions(problem, upper=False):
+    """Canonical concave-shape axes; no inversion or objective evaluations."""
+    m = problem.n_obj
+    if m != 8 or problem.k != 14 or problem.n_var != 24:
+        raise ValueError("WFG4 certificate requires the configured 14/10/8 instance")
+    width = problem.k // (m - 1)
+    y = np.full((m, problem.n_var), .35)
+    y[:, :problem.k] = float(upper)  # s_multi(0)=s_multi(1)=1
+    for axis in range(1, m):
+        block = (m - 1 - axis) * width
+        y[axis, block:block + width] = .35  # s_multi(.35)=0
+    return y * problem.xu

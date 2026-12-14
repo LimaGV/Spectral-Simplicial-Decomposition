@@ -67,7 +67,7 @@ def test_maf13_shared_pole_is_an_admissible_one_dimensional_payoff():
 
 @pytest.mark.parametrize("name", ["dtlz2", "dtlz5", "dtlz6", "wfg3", "maf6", "maf8", "maf9", "maf13"])
 def test_recorded_selected_benchmark_payoffs_restore_on_this_platform(name):
-    path = ROOT / f"reports/validation/payoff_selection_v2/frozen_benchmarks/{name}.json"
+    path = ROOT / f"reports/validation/benchmark_extension/frozen_benchmarks/{name}.json"
     record = json.loads(path.read_text())
     spec = yaml.safe_load((ROOT / f"configs/problems/{name}.yaml").read_text())
     _check_record(record, name, spec)

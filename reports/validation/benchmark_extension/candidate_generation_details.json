@@ -1,0 +1,240 @@
+[
+  {
+    "instance": "dtlz7",
+    "pool_sizes": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      1
+    ],
+    "accepted_anchors": 50,
+    "rejected_anchors": 0,
+    "templates": [
+      {
+        "label": "canonical",
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "shared_zero_faces",
+        "choices": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "first_peak_faces",
+        "choices": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "midpoint_faces",
+        "choices": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          0
+        ]
+      },
+      {
+        "label": "upper_faces",
+        "choices": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0
+        ]
+      },
+      {
+        "label": "alternating_pareto_regions",
+        "choices": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          0
+        ]
+      },
+      {
+        "label": "distance_ties",
+        "choices": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          0
+        ]
+      }
+    ],
+    "truncated_proposals": 0,
+    "matrix_status_counts": {
+      "VALID": 13,
+      "INCONCLUSIVE": 11
+    }
+  },
+  {
+    "instance": "wfg4",
+    "pool_sizes": [
+      2,
+      3,
+      4,
+      4,
+      5,
+      5,
+      6,
+      5
+    ],
+    "accepted_anchors": 34,
+    "rejected_anchors": 0,
+    "templates": [
+      {
+        "label": "canonical",
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "axis_recombination_k2",
+        "choices": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "axis_recombination_k3",
+        "choices": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "axis_recombination_k4",
+        "choices": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "label": "axis_recombination_k5",
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          2
+        ]
+      },
+      {
+        "label": "axis_recombination_k6",
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "axis_recombination_k7",
+        "choices": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          3
+        ]
+      },
+      {
+        "label": "upper_endpoint_axis_encoding",
+        "choices": [
+          1,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          4
+        ]
+      }
+    ],
+    "truncated_proposals": 0,
+    "matrix_status_counts": {
+      "VALID": 24
+    }
+  }
+]

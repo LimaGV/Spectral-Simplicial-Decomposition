@@ -10,7 +10,7 @@ from time import perf_counter, process_time
 import numpy as np
 
 from ._legacy.turning import SIGN, quadratic_anchor
-from .anchors import maf13_link
+from .anchors import dtlz7_landmarks, dtlz7_q, maf13_link, wfg4_axis_decisions
 from .checkpoint import fingerprint
 from .problems import NAMES, anchor_decisions
 
@@ -73,6 +73,17 @@ def quadratic_certificate(problem, objective, x, multiplier, settings):
 def witness_membership(name, problem, objective, x, witness, canonical, settings):
     """Check the symbolic family, separately from the objective-value tolerance."""
     kind = witness["kind"]
+    if name == "dtlz7":
+        if kind == "dtlz7_zero_face" and objective < 7:
+            return bool(x[objective] == 0.)
+        if kind == "dtlz7_global" and objective == 7:
+            peak = dtlz7_landmarks()[2]
+            return bool(np.allclose(x[:7], peak, atol=settings.encoding_atol, rtol=0.) and np.all(x[7:] == 0.))
+    if kind == "wfg4_axis" and name == "wfg4":
+        axis, upper = witness.get("axis"), witness.get("upper")
+        return bool(isinstance(axis, int) and not isinstance(axis, bool) and 0 <= axis < 8 and
+                    axis != objective and isinstance(upper, bool) and
+                    np.array_equal(x, wfg4_axis_decisions(problem, upper)[axis]))
     if kind == "maf6_endpoint" and name == "maf6":
         return bool(x[0] == (1. if objective < 7 else 0.))
     if kind == "maf9_line" and name == "maf9":
@@ -102,6 +113,10 @@ def witness_membership(name, problem, objective, x, witness, canonical, settings
 
 
 def default_witness(name, problem, objective, x, diagnostic):
+    if name == "dtlz7":
+        return {"kind": "dtlz7_global" if objective == 7 else "dtlz7_zero_face"}
+    if name == "wfg4":
+        return {"kind": "wfg4_axis", "axis": (objective + 1) % 8, "upper": False}
     if name == "maf6":
         return {"kind": "maf6_endpoint"}
     if name == "maf9":
@@ -154,7 +169,7 @@ def validate_candidate(name, problem, objective, x, witness, reference, canonica
 
 def generate_candidates(name, problem, settings, ledger):
     if name not in NAMES or problem.n_obj != 8:
-        raise ValueError("Only the nine configured eight-objective instances are supported")
+        raise ValueError("Only the eleven configured eight-objective instances are supported")
     before = ledger.evaluations
     started, cpu = perf_counter(), process_time()
     canonical, payoff, diagnostics = anchor_decisions(name, problem, ledger)
@@ -170,6 +185,8 @@ def generate_candidates(name, problem, settings, ledger):
         row = ledger.history[i]
         ledger.history[i] = (*row[:4], "anchor_search")
     references = np.r_[np.zeros(3), np.full(5, 1 / 16)] if name == "maf13" else np.zeros(8)
+    if name == "dtlz7":
+        references[-1] = 16 - 7 * dtlz7_q(dtlz7_landmarks()[2])
     uniqueness = []
     if name == "turning":
         references = np.array([quadratic_certificate(problem, i, canonical[i], diagnostics[i]["multiplier"], settings)["reference"] for i in range(8)])
@@ -194,7 +211,31 @@ def generate_candidates(name, problem, settings, ledger):
         templates.append({"label": label, "choices": choices})
 
     add_matrix("canonical", canonical)
-    if name == "dtlz2":
+    if name == "dtlz7":
+        a, _, peak = dtlz7_landmarks()
+        for label, value in (("shared_zero_faces", 0.), ("first_peak_faces", a),
+                             ("midpoint_faces", .5), ("upper_faces", 1.)):
+            x = canonical.copy()
+            x[:7, :7] = value
+            x[np.arange(7), np.arange(7)] = 0.
+            add_matrix(label, x)
+        x = canonical.copy()
+        x[:7, :7] = np.where((np.arange(7)[:, None] + np.arange(7)) % 2, a, peak)
+        x[np.arange(7), np.arange(7)] = 0.
+        add_matrix("alternating_pareto_regions", x)
+        x = canonical.copy()
+        x[:7, 7:] = .5
+        add_matrix("distance_ties", x)
+    elif name == "wfg4":
+        axes = wfg4_axis_decisions(problem)
+        for k in range(2, 8):
+            indices = [(i + 1) % k for i in range(8)]
+            add_matrix(f"axis_recombination_k{k}", axes[indices],
+                       [{"kind": "wfg4_axis", "axis": j, "upper": False} for j in indices])
+        indices = [(i + 1) % 8 for i in range(8)]
+        add_matrix("upper_endpoint_axis_encoding", wfg4_axis_decisions(problem, True)[indices],
+                   [{"kind": "wfg4_axis", "axis": j, "upper": True} for j in indices])
+    elif name == "dtlz2":
         # k=8 is canonical. k=2..7 use k distinct axes without placing e_i
         # on row i. Their true individual minima are certified, not projected.
         for k in range(2, 8):

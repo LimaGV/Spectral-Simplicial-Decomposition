@@ -1,0 +1,275 @@
+{
+  "instances": [
+    {
+      "instance": "dtlz7",
+      "distinct_decisions": 1359,
+      "atol": 2e-10,
+      "rtol": 2e-11,
+      "errors": {
+        "MOEAFramework-5.1": {
+          "maximum_absolute_error_per_objective": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.842170943040401e-14
+          ],
+          "maximum_relative_error_per_objective": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            5.705403469356608e-16
+          ],
+          "outside_tolerance_entries": 0
+        },
+        "mathematical-scalar": {
+          "maximum_absolute_error_per_objective": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.1316282072803006e-14
+          ],
+          "maximum_relative_error_per_objective": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            8.562756115432078e-16
+          ],
+          "outside_tolerance_entries": 0
+        }
+      },
+      "production_ledger": {
+        "limit": 1359,
+        "evaluations": 1359,
+        "individual_functions": 10872,
+        "gradients": 0,
+        "solver_calls": 0,
+        "cpu_seconds": 0.0,
+        "ceiling": null,
+        "phases": {
+          "independent_benchmark_validation": 1359
+        }
+      },
+      "java_cost": {
+        "vector_evaluations": 1359,
+        "wall_seconds": 0.21991629999683937,
+        "parent_cpu_seconds": 0.015625,
+        "child_cpu_seconds": null,
+        "child_cpu_note": "not instrumented separately in this extension"
+      },
+      "cpu_seconds": 0.0625,
+      "wall_seconds": 0.2686883999995189
+    },
+    {
+      "instance": "wfg4",
+      "distinct_decisions": 2365,
+      "atol": 2e-10,
+      "rtol": 2e-11,
+      "errors": {
+        "MOEAFramework-5.1": {
+          "maximum_absolute_error_per_objective": [
+            1.3322676295501878e-15,
+            1.1102230246251565e-15,
+            1.3322676295501878e-15,
+            1.3322676295501878e-15,
+            1.7763568394002505e-15,
+            2.6645352591003757e-15,
+            2.6645352591003757e-15,
+            3.552713678800501e-15
+          ],
+          "maximum_relative_error_per_objective": [
+            6.938275805942733e-16,
+            6.509807531110574e-16,
+            6.041880319651713e-16,
+            6.485712570759946e-16,
+            7.30247938545752e-16,
+            6.661338147750939e-16,
+            1.2212453270876722e-15,
+            2.781110348849224e-16
+          ],
+          "outside_tolerance_entries": 0
+        },
+        "mathematical-scalar": {
+          "maximum_absolute_error_per_objective": [
+            1.9984014443252818e-15,
+            1.5543122344752192e-15,
+            2.6645352591003757e-15,
+            3.552713678800501e-15,
+            4.440892098500626e-15,
+            5.329070518200751e-15,
+            6.217248937900877e-15,
+            7.105427357601002e-15
+          ],
+          "maximum_relative_error_per_objective": [
+            1.191482985475029e-15,
+            1.2029119537380469e-15,
+            1.8700618431973624e-15,
+            2.3436803911208445e-15,
+            2.6011782244523875e-15,
+            3.0908097543144415e-15,
+            3.3899930597688235e-15,
+            3.6515469109102916e-15
+          ],
+          "outside_tolerance_entries": 0
+        }
+      },
+      "production_ledger": {
+        "limit": 2365,
+        "evaluations": 2365,
+        "individual_functions": 18920,
+        "gradients": 0,
+        "solver_calls": 0,
+        "cpu_seconds": 0.0,
+        "ceiling": null,
+        "phases": {
+          "independent_benchmark_validation": 2365
+        }
+      },
+      "java_cost": {
+        "vector_evaluations": 2365,
+        "wall_seconds": 0.22903389999555657,
+        "parent_cpu_seconds": 0.015625,
+        "child_cpu_seconds": null,
+        "child_cpu_note": "not instrumented separately in this extension"
+      },
+      "cpu_seconds": 0.125,
+      "wall_seconds": 0.34402959999715677,
+      "feasible_front_decisions_checked": 265,
+      "maximum_front_equation_residual": 2.220446049250313e-16
+    }
+  ],
+  "external_reference": {
+    "version": "5.1",
+    "commit": "59158b88e774dc854937db4360959fb14a6b85b6",
+    "distribution_sha256": "a873bbca4f1f45e98ee7e26ab145d1b5cb463a3079a24d59d59b31baa657afba",
+    "jar_sha256": "5defb9682b8e12e9d1e6486b5d59a324e597b926faf7b58100f931c7acde5489",
+    "adapter_sha256": "414b1eda249d1fe7dcc88869b075c69933297dce01c83d27564cf15921a327dc",
+    "jdk_version": "openjdk version \"21.0.13.1\" 2026-11-17 LTS\nOpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)"
+  },
+  "environment": {
+    "python": "3.12.15",
+    "implementation": "CPython",
+    "os": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "logical_cpus": 12,
+    "gpu_used": false,
+    "hardware": {
+      "physical_memory_bytes": 16970276864,
+      "cpu_model": "12th Gen Intel(R) Core(TM) i5-12400F"
+    },
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "pymoo": "0.6.2",
+      "moocore": "0.3.2",
+      "matplotlib": "3.10.8",
+      "PyYAML": "6.0.3",
+      "pytest": "9.0.2",
+      "pytest-cov": "7.0.0",
+      "ruff": "0.15.6"
+    },
+    "all_packages": {
+      "Deprecated": "3.0.1",
+      "PyYAML": "6.0.3",
+      "Pygments": "2.21.0",
+      "about-time": "4.2.1",
+      "alive-progress": "3.3.0",
+      "autograd": "1.9.1",
+      "cffi": "2.1.1",
+      "cloudpickle": "3.1.2",
+      "cma": "4.6.0",
+      "colorama": "0.4.6",
+      "contourpy": "1.4.0",
+      "coverage": "7.18.0",
+      "cycler": "0.12.1",
+      "fonttools": "4.69.1",
+      "graphemeu": "0.7.2",
+      "iniconfig": "2.3.1",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.10.8",
+      "moocore": "0.3.2",
+      "numpy": "2.4.4",
+      "packaging": "26.4",
+      "pillow": "13.0.0",
+      "platformdirs": "4.14.9",
+      "pluggy": "1.7.0",
+      "pycparser": "3.12",
+      "pymoo": "0.6.2",
+      "pyparsing": "3.3.3",
+      "pytest": "9.0.2",
+      "pytest-cov": "7.0.0",
+      "python-dateutil": "4.0.0",
+      "ruff": "0.15.6",
+      "scipy": "1.17.1",
+      "spectral-simplicial-decomposition": "0.1.0",
+      "tzdata": "2026.6",
+      "wrapt": "2.5.2"
+    },
+    "git_commit": "a9c1ccbecda1f480ac2d896ee2162bc8e2689ba3",
+    "git_dirty": true,
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "dtlz7_global_certificate": {
+    "first_peak": 0.25141183608891715,
+    "record_crossing_excluded": 0.6316265307000613,
+    "global_peak": 0.859400856644724,
+    "q_global_max": 1.6929956344984225,
+    "last_objective_minimum": 4.149030558511043,
+    "first_stationarity_residual": 1.1102230246251565e-15,
+    "global_stationarity_residual": 4.884981308350689e-15,
+    "crossing_residual": 4.440892098500626e-16,
+    "global_exclusion_bound_t_le_2_over_3": 1.3333333333333333,
+    "attained_value_at_5_over_6": 1.6666666666666667,
+    "root_brackets": [
+      [
+        0.16666666666666666,
+        0.3333333333333333
+      ],
+      [
+        0.5,
+        0.6666666666666666
+      ],
+      [
+        0.8333333333333334,
+        1.0
+      ]
+    ],
+    "intervals": [
+      [
+        0.0,
+        0.25141183608891715
+      ],
+      [
+        0.6316265307000613,
+        0.859400856644724
+      ]
+    ],
+    "second_interval_left_closed": false,
+    "regions": 128,
+    "proof": "q''<0 on both peak brackets; q<=4/3 before 2/3, q(5/6)=5/3; q'>0 on [2/3,5/6]"
+  },
+  "scalar_oracle_sha256": "fe74f25feb8681e23b6e12144cc663e75f1a320fdbd155050631d9d2a05e6934",
+  "total_cpu_seconds_including_setup": 0.421875,
+  "total_wall_seconds_including_setup": 2.742395100001886,
+  "independence": "external Java implementation and a scalar equation oracle; neither production benchmark is reimplemented"
+}

@@ -21,7 +21,7 @@ from dse.payoff_selection import prepare_selection  # noqa: E402
 from dse.payoff_store import DEFAULT_STORE, _check_record, freeze_selection  # noqa: E402
 from dse.problems import NAMES, make_problem  # noqa: E402
 
-BASE = "68f713e25a2967ffd584f82d0abf76c1c057756f"
+BASE = "a9c1ccbecda1f480ac2d896ee2162bc8e2689ba3"
 
 
 def csv_write(path, rows):
@@ -44,6 +44,9 @@ def import_snapshot(store, name, spec, record):
               "settings": record["settings"], "costs": record["costs"],
               "candidate_bundle": {"canonical_x": record["canonical_x"],
                                    "canonical_payoff": record["canonical_payoff"]}, **record["exploration"]}
+    for key in ("migration_source", "migration_verification"):
+        if key in record:
+            result[key] = record[key]
     restored = freeze_selection(store, name, spec, result)
     if restored["selection_id"] != record["selection_id"] or restored["record_sha256"] != record["record_sha256"]:
         raise ValueError("Imported snapshot identity differs")
@@ -54,10 +57,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", default="configs/payoff_selection.yaml")
     parser.add_argument("--store", default=DEFAULT_STORE)
-    parser.add_argument("--reports", default="reports/validation/payoff_selection_v2")
+    parser.add_argument("--reports", default="reports/validation/benchmark_extension")
     parser.add_argument("--only", nargs="+", choices=NAMES)
     parser.add_argument("--import-snapshots", action="store_true")
-    parser.add_argument("--snapshots", default="reports/validation/payoff_selection_v2/frozen_benchmarks")
+    parser.add_argument("--snapshots", default="reports/validation/benchmark_extension/frozen_benchmarks")
     args = parser.parse_args()
     if args.import_snapshots:
         started, cpu = perf_counter(), process_time()
@@ -152,7 +155,7 @@ def main():
         print(f"{name}: {result['valid_unique_payoffs']} valid payoffs, d={geometry['dimension']}, K={geometry['n_groups']}, overlap={geometry['maximum_overlap']:.12g}, Lmin={geometry['minimum_edge']:.12g}, queries={ledger['evaluations']}", flush=True)
     env = capture()
     env.pop("interpreter", None)
-    preflight = ROOT / "reports/local/payoff_selection_v2_preflight.json"
+    preflight = ROOT / "reports/local/benchmark_extension_preflight.json"
     atomic_json(out / "validation_manifest.json", {"date": "2026-12-14", "base_commit": BASE,
                 "policy": POLICY, "settings": config, "environment": env,
                 "selected_instances": len(selected), "blocked_instances": failures,

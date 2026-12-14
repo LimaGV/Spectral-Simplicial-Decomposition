@@ -20,7 +20,7 @@ from .nbi import solve
 from .optimizers import evolve, make_optimizer
 from .payoff_candidates import HISTORICAL_POLICY, POLICY
 from .payoff_store import DEFAULT_STORE, load_selected, restore_for_run
-from .problems import anchor_decisions, make_problem
+from .problems import NAMES, anchor_decisions, make_problem
 from .spectral import decompose
 
 
@@ -264,6 +264,8 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
                   "selected_payoff_record": frozen["record_sha256"] if frozen else None,
                   "frozen_verification_queries": ledger.phases.get("frozen_payoff_verification", 0),
                   "shared_preparation": state["shared_preparation"],
+                  "payoff_migration_source": frozen.get("migration_source") if frozen else None,
+                  "shared_migration_verification": frozen.get("migration_verification") if frozen else None,
                   "shared_preparation_queries": state["shared_preparation"]["ledger"]["evaluations"] if state["shared_preparation"] else 0,
                   "inclusive_queries_if_full_shared_charge": ledger.evaluations + (state["shared_preparation"]["ledger"]["evaluations"] if state["shared_preparation"] else 0),
                   "shared_preparation_allocation": "unresolved; campaign blocked" if frozen else "historical per-run preparation",
@@ -288,7 +290,7 @@ def main():
     parser.add_argument("--output", required=True)
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--allow-campaign", action="store_true")
-    parser.add_argument("--problem", choices=["dtlz2", "dtlz5", "dtlz6", "wfg3", "maf6", "maf8", "maf9", "maf13", "turning"])
+    parser.add_argument("--problem", choices=NAMES)
     parser.add_argument("--algorithm", choices=["NSGA-II", "NSGA-III", "MOEA/D", "NBI"])
     parser.add_argument("--condition", choices=["Full", "DSE"])
     parser.add_argument("--seed", type=int)

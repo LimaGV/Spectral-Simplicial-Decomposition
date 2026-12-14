@@ -92,7 +92,7 @@ def test_corrupted_record_is_rejected_without_model_evaluation(tmp_path):
 def test_wrong_instance_or_changed_spec_is_rejected(tmp_path):
     spec, _, _, _ = prepared(tmp_path)
     spec["n_variables"] += 1
-    with pytest.raises(ValueError, match="differ"):
+    with pytest.raises(ValueError, match="differ|Malformed frozen decisions/payoff"):
         load_selected(tmp_path, "dtlz5", spec)
 
 
@@ -184,7 +184,7 @@ def test_public_snapshot_activation_retains_exact_hash_and_shared_cost(tmp_path)
     source = importlib.util.spec_from_file_location("payoff_import_driver", ROOT / "scripts/prepare_geometric_payoffs.py")
     module = importlib.util.module_from_spec(source)
     source.loader.exec_module(module)
-    record = json.loads((ROOT / "reports/validation/payoff_selection_v2/frozen_benchmarks/dtlz5.json").read_text())
+    record = json.loads((ROOT / "reports/validation/benchmark_extension/frozen_benchmarks/dtlz5.json").read_text())
     spec = yaml.safe_load((ROOT / "configs/problems/dtlz5.yaml").read_text())
     with patch.object(module, "prepare_selection", side_effect=AssertionError("must not rerun selection")), \
             patch.object(module, "make_problem", side_effect=AssertionError("must not evaluate a model")):

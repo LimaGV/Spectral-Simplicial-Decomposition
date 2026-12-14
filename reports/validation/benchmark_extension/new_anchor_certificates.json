@@ -1,0 +1,90 @@
+[
+  {
+    "instance": "dtlz7",
+    "references": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      4.149030558511043
+    ],
+    "optimality_residuals": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      3.552713678800501e-15
+    ],
+    "all_certified_and_feasible": true,
+    "dtlz7_global_proof": {
+      "first_peak": 0.25141183608891715,
+      "record_crossing_excluded": 0.6316265307000613,
+      "global_peak": 0.859400856644724,
+      "q_global_max": 1.6929956344984225,
+      "last_objective_minimum": 4.149030558511043,
+      "first_stationarity_residual": 1.1102230246251565e-15,
+      "global_stationarity_residual": 4.884981308350689e-15,
+      "crossing_residual": 4.440892098500626e-16,
+      "global_exclusion_bound_t_le_2_over_3": 1.3333333333333333,
+      "attained_value_at_5_over_6": 1.6666666666666667,
+      "root_brackets": [
+        [
+          0.16666666666666666,
+          0.3333333333333333
+        ],
+        [
+          0.5,
+          0.6666666666666666
+        ],
+        [
+          0.8333333333333334,
+          1.0
+        ]
+      ],
+      "intervals": [
+        [
+          0.0,
+          0.25141183608891715
+        ],
+        [
+          0.6316265307000613,
+          0.859400856644724
+        ]
+      ],
+      "second_interval_left_closed": false,
+      "regions": 128,
+      "proof": "q''<0 on both peak brackets; q<=4/3 before 2/3, q(5/6)=5/3; q'>0 on [2/3,5/6]"
+    }
+  },
+  {
+    "instance": "wfg4",
+    "references": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "optimality_residuals": [
+      2.0962502796051546e-33,
+      2.4492935982947064e-16,
+      3.6739403974420594e-16,
+      4.898587196589413e-16,
+      6.123233995736766e-16,
+      7.347880794884119e-16,
+      8.572527594031472e-16,
+      9.797174393178826e-16
+    ],
+    "all_certified_and_feasible": true,
+    "dtlz7_global_proof": null
+  }
+]

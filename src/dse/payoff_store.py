@@ -20,7 +20,7 @@ from .payoff_candidates import CRITERIA_ORDER, POLICY, Settings, witness_members
 from .problems import NAMES
 from .spectral import decompose
 
-DEFAULT_STORE = "data/payoffs/geometric-payoff-selection-v2"
+DEFAULT_STORE = "data/payoffs/geometric-payoff-selection-v2-dtlz7-wfg4"
 KERNEL_FILES = ("anchors.py", "problems.py", "maf.py", "geometry.py", "intersections.py",
                 "spectral.py", "payoff_candidates.py", "payoff_selection.py", "payoff_store.py",
                 "budget.py", "_legacy/problems.py", "_legacy/spectral.py", "_legacy/desc.py", "_legacy/turning.py")
@@ -39,13 +39,11 @@ def _unsigned(record):
     return {k: v for k, v in record.items() if k != "record_sha256"}
 
 
-def _check_record(record, name, spec):
+def _check_payload(record, name, spec):
     if record.get("schema") != 1 or record.get("policy") != POLICY or record.get("problem") != name:
         raise ValueError("Invalid frozen payoff schema/policy/instance")
     if fingerprint(_unsigned(record)) != record.get("record_sha256"):
         raise ValueError("Corrupt frozen payoff record")
-    if record["instance_identity"] != instance_identity(name, spec):
-        raise ValueError("Frozen payoff source, instance, packages or data differ")
     winner = record["selected"]
     if winner.get("criterion_order") != list(CRITERIA_ORDER):
         raise ValueError("Frozen payoff criterion order differs")
@@ -59,6 +57,13 @@ def _check_record(record, name, spec):
             set().union(*map(set, groups)) != set(range(8)) or len(groups) != g["n_groups"] or
             len(winner["anchors"]) != 8 or not all(r["accepted"] for r in winner["anchors"])):
         raise ValueError("Frozen payoff lacks certified anchors/full objective coverage")
+    return record
+
+
+def _check_record(record, name, spec):
+    _check_payload(record, name, spec)
+    if record["instance_identity"] != instance_identity(name, spec):
+        raise ValueError("Frozen payoff source, instance, packages or data differ")
     return record
 
 
@@ -86,11 +91,15 @@ def freeze_selection(store, name, spec, result):
     identity = instance_identity(name, spec)
     stable = {"policy": POLICY, "problem": name, "settings": result["settings"],
               "instance_identity": identity, "selected": selected}
+    if "migration_source" in result:
+        stable["migration_source"] = result["migration_source"]
     record = {"schema": 1, **stable, "selection_id": fingerprint(stable),
               "canonical_x": result["candidate_bundle"]["canonical_x"],
               "canonical_payoff": result["candidate_bundle"]["canonical_payoff"],
               "costs": result["costs"],
               "exploration": {k: result[k] for k in ("unique_payoffs_evaluated", "valid_unique_payoffs", "combinations_evaluated")}}
+    if "migration_verification" in result:
+        record["migration_verification"] = result["migration_verification"]
     record["record_sha256"] = fingerprint(record)
     _check_record(record, name, spec)
     directory = Path(store) / name

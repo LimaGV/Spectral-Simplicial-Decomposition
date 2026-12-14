@@ -1,4 +1,4 @@
-"""Only the nine authorized instances; original model/domain preserved."""
+"""Only the eleven authorized instances; original model/domain preserved."""
 
 import numpy as np
 from pymoo.problems import get_problem
@@ -8,20 +8,27 @@ from ._legacy.problems import axis_decisions
 from .anchors import analytic_anchors, verify_anchors
 from ._legacy.turning import SIGN, Turning, quadratic_anchor
 
-NAMES = ("dtlz2", "dtlz5", "dtlz6", "wfg3", "maf6", "maf8", "maf9", "maf13", "turning")
+BASE_NAMES = ("dtlz2", "dtlz5", "dtlz6", "wfg3", "maf6", "maf8", "maf9", "maf13", "turning")
+NAMES = (*BASE_NAMES, "dtlz7", "wfg4")
 
 
 def make_problem(spec):
     name = spec["name"]
     if name not in NAMES or spec["n_objectives"] != 8:
-        raise ValueError("Only the nine authorized eight-objective instances are allowed")
+        raise ValueError("Only the eleven authorized eight-objective instances are allowed")
+    if name == "dtlz7" and (spec["n_variables"] != 27 or spec.get("k") != 20):
+        raise ValueError("DTLZ7 requires 27 variables and k=20")
+    if name == "wfg4" and (spec["n_variables"] != 24 or spec.get("k") != 14 or spec.get("l") != 10):
+        raise ValueError("WFG4 requires k=14, l=10, n_var=24")
     if name == "turning":
         p = Turning()
     elif name.startswith("maf"):
         from .maf import MaF
         p = MaF(int(name[3:]), n_obj=8, n_var=spec["n_variables"])
     else:
-        kwargs = {"k": spec["k"]} if name == "wfg3" else {}
+        kwargs = {"k": spec["k"]} if name in {"wfg3", "wfg4"} else {}
+        if name == "wfg4":
+            kwargs["l"] = spec["l"]
         p = get_problem(name, n_obj=8, n_var=spec["n_variables"], **kwargs)
     if p.n_var != spec["n_variables"]:
         raise ValueError("Decision dimension mismatch")
@@ -35,7 +42,7 @@ def anchor_decisions(name, problem, ledger, *, maxiter=150):
     """Canonical historical anchors where available; numerical anchors remain provisional."""
     m = problem.n_obj
     diagnostics = []
-    if name in {"wfg3", "maf6", "maf8", "maf9", "maf13"}:
+    if name in {"wfg3", "maf6", "maf8", "maf9", "maf13", "dtlz7", "wfg4"}:
         x, lower, diagnostics = analytic_anchors(name, problem)
         payoff, g, h = ledger.evaluate(problem, x, "payoff")
         residual = verify_anchors(problem, x, payoff, lower, g, h)
