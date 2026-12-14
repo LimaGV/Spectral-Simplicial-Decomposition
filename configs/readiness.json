@@ -2,7 +2,6 @@
   "ready": false,
   "blockers": [
     "fixed independent reference sets/common normalization, including MaF6 off-arc and MaF13 full embedding",
-    "HiGHS intersection robustness for valid near-equivalent MaF9 anchors (recorded numerical_failure)",
     "NBI solver coverage, degeneracy, high-dimensional equality feasibility and comparable budget policy"
   ],
   "not_a_blocker": [

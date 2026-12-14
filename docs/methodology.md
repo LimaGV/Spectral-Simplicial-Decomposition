@@ -29,7 +29,9 @@ For two admissible simplex hulls A and B,
 O(A,B)=\frac{vol_d(A\cap B)}{\min(vol_d(A),vol_d(B))}.
 \]
 
-Length is used in one dimension. In higher dimensions, inverse barycentric maps define halfspaces, a HiGHS LP finds a strict interior point, and HalfspaceIntersection/ConvexHull provide intersection volume. Joined coordinates are translated and scaled before those computations. Empty/contact-only intersections and overlaps no larger than 1e-8 are treated as zero. Ratios within 1e-8 of one become one; ratios greater than 1+1e-8 raise an error. LP failures are not converted into disjointness.
+Length is used in one dimension. The current public geometry adapter uses exact rational active-set enumeration on the encoded binary64 coordinates in 1D/2D. In higher dimensions, barycentric maps define halfspaces; joined coordinates are translated/scaled, halfspace normals are normalized, and a HiGHS LP finds a strict interior witness for HalfspaceIntersection/ConvexHull. Ambiguous 3D cases use exact rational enumeration; unresolved cases in higher dimensions raise an explicit numerical status. The archived implementation remains unchanged. The [geometry audit](../reports/validation/geometry_robustness/geometry_robustness_summary.md) records the numerical changes and independent checks.
+
+Empty intersections and contacts of dimension below d have zero ambient volume, but retain distinct existence/dimension statuses. Overlap ratios no larger than 1e-8 are treated as zero by selection; ratios within 1e-8 of one become one. LP slack is not a volume threshold: a small contained simplex still has normalized overlap one. LP failures are never converted into disjointness. The structured API distinguishes INTERSECTION_CONFIRMED, DISJOINT_CONFIRMED, NUMERICALLY_INCONCLUSIVE, DEGENERATE_SIMPLEX and INVALID_INPUT.
 
 Among families whose union covers every original objective label, minimize lexicographically:
 

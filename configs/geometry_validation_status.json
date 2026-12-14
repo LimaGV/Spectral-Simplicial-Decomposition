@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-14",
+  "status": "validated for audited cases; explicit unresolved state otherwise",
+  "anchor_policy": "analytic-pareto-witness-v1",
+  "anchor_policy_changed": false,
+  "spectral_rule_changed": false,
+  "selector_hierarchy_changed": false,
+  "report": "reports/validation/geometry_robustness/geometry_robustness_summary.md",
+  "campaign_enabled": false,
+  "limits": [
+    "no universal exact certificate for LP/Qhull in dimensions >=4",
+    "historical tolerance and legitimate anchor dependence remain explicit"
+  ]
+}

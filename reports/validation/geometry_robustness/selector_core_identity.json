@@ -1,0 +1,5 @@
+{
+  "normalized_AST_identical": true,
+  "normalization": "candidate count and point count variable names only; comments ignored",
+  "sha256_AST": "2557600015b5d0e5a0d93f12285af46fd4a42e33a148a2eee2b63cd101e67380"
+}

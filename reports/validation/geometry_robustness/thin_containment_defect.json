@@ -1,0 +1,52 @@
+{
+  "left": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "right": [
+    [
+      0.1,
+      1e-10
+    ],
+    [
+      0.2,
+      1e-10
+    ],
+    [
+      0.1,
+      1e-09
+    ]
+  ],
+  "legacy_overlap": 0.0,
+  "independent": {
+    "exists": true,
+    "dimension": 2,
+    "measure": 4.5000000000000006e-11,
+    "overlap": 1.0
+  },
+  "corrected": {
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 4.5000000000000006e-11,
+    "overlap": 1.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "1"
+    },
+    "intrinsic_measure": 4.5000000000000006e-11
+  }
+}

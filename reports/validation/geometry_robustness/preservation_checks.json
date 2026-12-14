@@ -1,0 +1,14 @@
+{
+  "protected_tracked_files": 51,
+  "changed_protected_files": [],
+  "historical_archive": {
+    "available": true,
+    "files": 2877,
+    "archived_hash_mismatches": 0,
+    "original_hash_mismatches": 0,
+    "originals_unavailable": 0
+  },
+  "anchor_policy_unchanged": true,
+  "spectral_rule_unchanged": true,
+  "results_final_empty": true
+}

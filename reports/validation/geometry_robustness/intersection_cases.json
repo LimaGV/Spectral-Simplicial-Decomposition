@@ -1,0 +1,5627 @@
+[
+  {
+    "case": "segments_separated",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        2.0
+      ],
+      [
+        3.0
+      ]
+    ],
+    "expected_dimension": -1,
+    "expected_measure": 0.0,
+    "expected_overlap": 0.0,
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 4
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "segments_coincident",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "expected_dimension": 1,
+    "expected_measure": 1.0,
+    "expected_overlap": 1.0,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 1,
+    "measure": 1.0,
+    "overlap": 1.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 2,
+      "active_sets": 4,
+      "exact_overlap": "1"
+    },
+    "intrinsic_measure": 1.0
+  },
+  {
+    "case": "segments_point_contact",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        1.0
+      ],
+      [
+        2.0
+      ]
+    ],
+    "expected_dimension": 0,
+    "expected_measure": 0.0,
+    "expected_overlap": 0.0,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 0,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 1,
+      "active_sets": 4,
+      "exact_overlap": "0"
+    },
+    "intrinsic_measure": 1.0
+  },
+  {
+    "case": "segments_partial",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.5
+      ],
+      [
+        1.5
+      ]
+    ],
+    "expected_dimension": 1,
+    "expected_measure": 0.5,
+    "expected_overlap": 0.5,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 1,
+    "measure": 0.5,
+    "overlap": 0.5,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 2,
+      "active_sets": 4,
+      "exact_overlap": "1/2"
+    },
+    "intrinsic_measure": 0.5
+  },
+  {
+    "case": "triangles_disjoint",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        2.0,
+        2.0
+      ],
+      [
+        3.0,
+        2.0
+      ],
+      [
+        2.0,
+        3.0
+      ]
+    ],
+    "expected_dimension": -1,
+    "expected_measure": 0.0,
+    "expected_overlap": 0.0,
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "triangles_vertex",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        2.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "expected_dimension": 0,
+    "expected_measure": 0.0,
+    "expected_overlap": 0.0,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 0,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 1,
+      "active_sets": 15,
+      "exact_overlap": "0"
+    },
+    "intrinsic_measure": 1.0
+  },
+  {
+    "case": "triangles_edge",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.0,
+        -0.0
+      ],
+      [
+        1.0,
+        -0.0
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "expected_dimension": 1,
+    "expected_measure": 0.0,
+    "expected_overlap": 0.0,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 2,
+      "active_sets": 15,
+      "exact_overlap": "0"
+    },
+    "intrinsic_measure": 1.0
+  },
+  {
+    "case": "triangles_partial",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.25,
+        0.0
+      ],
+      [
+        1.25,
+        0.0
+      ],
+      [
+        0.25,
+        1.0
+      ]
+    ],
+    "expected_dimension": 2,
+    "expected_measure": 0.28125,
+    "expected_overlap": 0.5625,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.28125,
+    "overlap": 0.5625,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "9/16"
+    },
+    "intrinsic_measure": 0.28125
+  },
+  {
+    "case": "triangles_coincident",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "expected_dimension": 2,
+    "expected_measure": 0.5,
+    "expected_overlap": 1.0,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.5,
+    "overlap": 1.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "1"
+    },
+    "intrinsic_measure": 0.5
+  },
+  {
+    "case": "triangles_thin_contained",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.1,
+        1e-10
+      ],
+      [
+        0.2,
+        1e-10
+      ],
+      [
+        0.1,
+        1e-09
+      ]
+    ],
+    "expected_dimension": 2,
+    "expected_measure": 4.5e-11,
+    "expected_overlap": 1.0,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 4.5000000000000006e-11,
+    "overlap": 1.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "1"
+    },
+    "intrinsic_measure": 4.5000000000000006e-11
+  },
+  {
+    "case": "tetrahedra_separated",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        2.0,
+        2.0,
+        2.0
+      ],
+      [
+        3.0,
+        2.0,
+        2.0
+      ],
+      [
+        2.0,
+        3.0,
+        2.0
+      ],
+      [
+        2.0,
+        2.0,
+        3.0
+      ]
+    ],
+    "expected_dimension": -1,
+    "expected_measure": 0.0,
+    "expected_overlap": 0.0,
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "separating coordinate bounds"
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "tetrahedra_coincident",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "expected_dimension": 3,
+    "expected_measure": 0.16666666666666666,
+    "expected_overlap": 1.0,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 3,
+    "measure": 0.16666666666666677,
+    "overlap": 1.0,
+    "diagnostics": {
+      "method": "scaled unit-normal Chebyshev LP and Qhull",
+      "lp_status": 0,
+      "lp_success": true,
+      "lp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "condition": 1.0,
+      "radius": 0.21132486540518716,
+      "lp_primal_residual": 8.326672684688674e-17,
+      "vertex_residual": 1.6653345369377348e-16
+    },
+    "intrinsic_measure": 0.16666666666666677
+  },
+  {
+    "case": "tetrahedra_partial",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.25,
+        0.0,
+        0.0
+      ],
+      [
+        1.25,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        1.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        1.0
+      ]
+    ],
+    "expected_dimension": 3,
+    "expected_measure": 0.0703125,
+    "expected_overlap": 0.421875,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 3,
+    "measure": 0.0703125,
+    "overlap": 0.421875,
+    "diagnostics": {
+      "method": "scaled unit-normal Chebyshev LP and Qhull",
+      "lp_status": 0,
+      "lp_success": true,
+      "lp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "condition": 1.25,
+      "radius": 0.14598657762667636,
+      "lp_primal_residual": 2.7755575615628914e-17,
+      "vertex_residual": 4.163336342344337e-17
+    },
+    "intrinsic_measure": 0.0703125
+  },
+  {
+    "case": "tetrahedra_vertex",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        2.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "expected_dimension": 0,
+    "expected_measure": 0.0,
+    "expected_overlap": 0.0,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 0,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "lp_status": 0,
+      "lp_success": true,
+      "lp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "condition": 2.0,
+      "radius": -0.0,
+      "lp_primal_residual": 0.0,
+      "reason": "no reliably strict interior witness",
+      "encoded_input": "binary64",
+      "vertices": 1,
+      "active_sets": 56,
+      "exact_overlap": "0"
+    },
+    "intrinsic_measure": 1.0
+  },
+  {
+    "case": "tetrahedra_edge",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    ],
+    "expected_dimension": 1,
+    "expected_measure": 0.0,
+    "expected_overlap": 0.0,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "lp_status": 0,
+      "lp_success": true,
+      "lp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "condition": 2.0,
+      "radius": -0.0,
+      "lp_primal_residual": 0.0,
+      "reason": "no reliably strict interior witness",
+      "encoded_input": "binary64",
+      "vertices": 2,
+      "active_sets": 56,
+      "exact_overlap": "0"
+    },
+    "intrinsic_measure": 1.0
+  },
+  {
+    "case": "tetrahedra_face",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    ],
+    "expected_dimension": 2,
+    "expected_measure": 0.0,
+    "expected_overlap": 0.0,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "lp_status": 0,
+      "lp_success": true,
+      "lp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "condition": 2.0,
+      "radius": -0.0,
+      "lp_primal_residual": 0.0,
+      "reason": "no reliably strict interior witness",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 56,
+      "exact_overlap": "0"
+    },
+    "intrinsic_measure": null
+  },
+  {
+    "case": "dimension_4_partial",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "expected_dimension": 4,
+    "expected_measure": 0.01318359375,
+    "expected_overlap": 0.31640625,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 4,
+    "measure": 0.01318359375000001,
+    "overlap": 0.3164062500000002,
+    "diagnostics": {
+      "method": "scaled unit-normal Chebyshev LP and Qhull",
+      "lp_status": 0,
+      "lp_success": true,
+      "lp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "condition": 1.25,
+      "radius": 0.11744439242614543,
+      "lp_primal_residual": 2.7755575615628914e-17,
+      "vertex_residual": 1.3877787807814457e-17
+    },
+    "intrinsic_measure": 0.01318359375000001
+  },
+  {
+    "case": "dimension_5_partial",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "expected_dimension": 5,
+    "expected_measure": 0.0019775390625,
+    "expected_overlap": 0.2373046875,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 5,
+    "measure": 0.001977539062500001,
+    "overlap": 0.23730468750000017,
+    "diagnostics": {
+      "method": "scaled unit-normal Chebyshev LP and Qhull",
+      "lp_status": 0,
+      "lp_success": true,
+      "lp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "condition": 1.25,
+      "radius": 0.09857402444269939,
+      "lp_primal_residual": 0.0,
+      "vertex_residual": 2.0816681711721685e-17
+    },
+    "intrinsic_measure": 0.001977539062500001
+  },
+  {
+    "case": "dimension_6_partial",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "expected_dimension": 6,
+    "expected_measure": 0.0002471923828125,
+    "expected_overlap": 0.177978515625,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 6,
+    "measure": 0.00024719238281249966,
+    "overlap": 0.17797851562499975,
+    "diagnostics": {
+      "method": "scaled unit-normal Chebyshev LP and Qhull",
+      "lp_status": 0,
+      "lp_success": true,
+      "lp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "condition": 1.25,
+      "radius": 0.0851137455810023,
+      "lp_primal_residual": 0.0,
+      "vertex_residual": 3.469446951953614e-18
+    },
+    "intrinsic_measure": 0.00024719238281249966
+  },
+  {
+    "case": "dimension_7_partial",
+    "reference": "analytical closed form",
+    "passed": true,
+    "left": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "right": [
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "expected_dimension": 7,
+    "expected_measure": 2.6484898158482144e-05,
+    "expected_overlap": 0.13348388671875,
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 7,
+    "measure": 2.6484898158482123e-05,
+    "overlap": 0.1334838867187499,
+    "diagnostics": {
+      "method": "scaled unit-normal Chebyshev LP and Qhull",
+      "lp_status": 0,
+      "lp_success": true,
+      "lp_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "condition": 1.25,
+      "radius": 0.075,
+      "lp_primal_residual": 0.0,
+      "vertex_residual": 0.0
+    },
+    "intrinsic_measure": 2.6484898158482123e-05
+  },
+  {
+    "case": "random_triangles_0",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.5824914402767698,
+        -1.9520946030624842
+      ],
+      [
+        -1.9287431218507698,
+        -1.8294750335909291
+      ],
+      [
+        -0.3333253709262247,
+        1.6311252931982327
+      ]
+    ],
+    "right": [
+      [
+        -1.3150776549752354,
+        0.5839816717332438
+      ],
+      [
+        1.8457440526689468,
+        -1.8810190041261783
+      ],
+      [
+        0.5411603508901024,
+        1.9202066280454662
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.4130549297905668,
+      "overlap": 0.17017514247140375
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.4130549297905668,
+    "overlap": 0.17017514247140375,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "77381437092467662306275425380822632419973183118243126037984095420264480404843989584151120283773102337005957947900600704159645/454716452524615038459998912879830799610683488507282945246808506803577042734743619307682588574776131432857315748413118781721232"
+    },
+    "intrinsic_measure": 0.4130549297905668
+  },
+  {
+    "case": "random_triangles_1",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.5159454063222002,
+        -0.326127349264564
+      ],
+      [
+        -1.043685230362926,
+        -0.42470768722200214
+      ],
+      [
+        -1.6770883563833858,
+        -1.4911183853196568
+      ]
+    ],
+    "right": [
+      [
+        0.8062552978473763,
+        -1.8278025610124446
+      ],
+      [
+        1.7637565484972915,
+        -0.5379049124561814
+      ],
+      [
+        1.9914870318634996,
+        1.3801688770164442
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_2",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.5894449410416134,
+        0.32817792022530234
+      ],
+      [
+        -0.7278509747157131,
+        -1.2435580849816135
+      ],
+      [
+        -1.7248925348378785,
+        0.38036021112027774
+      ]
+    ],
+    "right": [
+      [
+        0.1861931809443509,
+        -1.2007139136774363
+      ],
+      [
+        0.9806508258527122,
+        0.0380860140569621
+      ],
+      [
+        -0.0741688995186589,
+        0.21496633114753472
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_3",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.10328226290118847,
+        -0.6997097318211067
+      ],
+      [
+        -1.1067399822464448,
+        1.5958294674294047
+      ],
+      [
+        0.48417542081224374,
+        1.6286714362703805
+      ]
+    ],
+    "right": [
+      [
+        1.0084727685640793,
+        0.8313208969514978
+      ],
+      [
+        -0.3554900728738133,
+        -1.1831629606311895
+      ],
+      [
+        -0.15045112117818382,
+        -0.25381120923735256
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.06757237209939936,
+      "overlap": 0.158146597999179
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.06757237209939936,
+    "overlap": 0.158146597999179,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "50953818259111002595001399236923962990839488424743001282993770746027989815010341062339544118/322193578007764220782318461504095803669644567162099651631867207562090915442464412888414103845"
+    },
+    "intrinsic_measure": 0.06757237209939936
+  },
+  {
+    "case": "random_triangles_4",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.20656114159193173,
+        1.8954180289354565
+      ],
+      [
+        1.8272543985289809,
+        -0.08024699048426553
+      ],
+      [
+        -0.8485573865338143,
+        -1.0683594954605682
+      ]
+    ],
+    "right": [
+      [
+        -1.789703443939835,
+        1.651070795501401
+      ],
+      [
+        1.2864334344870816,
+        -1.558418166141864
+      ],
+      [
+        0.3318199968806361,
+        1.2652022615495029
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 1.4028365896794894,
+      "overlap": 0.4990505836123702
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 1.4028365896794894,
+    "overlap": 0.4990505836123702,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 5,
+      "active_sets": 15,
+      "exact_overlap": "701889188757647297420273583023128494743326279169319166576788353448571959316850026005146612999908862506451388519661283750393/1406448988952247771818738845082360458712535704056653191832753325504506390872077802964125229172107330621670212459493725937572"
+    },
+    "intrinsic_measure": 1.4028365896794894
+  },
+  {
+    "case": "random_triangles_5",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.5213940485715942,
+        1.2357494151136246
+      ],
+      [
+        0.7718944870306794,
+        -0.7197329212348449
+      ],
+      [
+        -0.8050458034185164,
+        -1.1395859094048353
+      ]
+    ],
+    "right": [
+      [
+        1.228777304965753,
+        -1.0999831255711525
+      ],
+      [
+        1.8796539421359562,
+        -1.4233164392471642
+      ],
+      [
+        -1.7226339110571063,
+        -0.3743601137799306
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.06826625503400835,
+      "overlap": 0.28326334894180155
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.06826625503400835,
+    "overlap": 0.28326334894180155,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "1789955779657679891235012923995826475612116572245428076751645231405955819095849903440624062030960266024798612146768173096098/6319051816426271091200947639154558433215777992781268909072561140844617129604853775022986871657132658943229816783076871631225"
+    },
+    "intrinsic_measure": 0.06826625503400835
+  },
+  {
+    "case": "random_triangles_6",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.5028898516569318,
+        -0.17592175983620217
+      ],
+      [
+        -0.4886867133736583,
+        0.877807292510199
+      ],
+      [
+        -0.7199794419707208,
+        1.0151366866624212
+      ]
+    ],
+    "right": [
+      [
+        -1.0961677191188008,
+        -1.3764195924903055
+      ],
+      [
+        -0.5917053710195979,
+        -1.13152397071913
+      ],
+      [
+        0.26505125289428877,
+        -0.8333476424641746
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_7",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.087646654768685,
+        0.38311029591118695
+      ],
+      [
+        0.009315631236741506,
+        0.916396823774269
+      ],
+      [
+        -1.3591949171617554,
+        -0.22683479324504763
+      ]
+    ],
+    "right": [
+      [
+        1.5272842895777514,
+        1.2742963353056753
+      ],
+      [
+        -1.955178233040701,
+        0.41853454796835265
+      ],
+      [
+        0.9922271062940764,
+        -0.2491252848761083
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.19188157424701932,
+      "overlap": 0.7319900407318385
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.19188157424701932,
+    "overlap": 0.7319900407318385,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 5,
+      "active_sets": 15,
+      "exact_overlap": "165410362007486805971532746070860983559523903700717996424367261965822192953599628413023094709755111360040239471818424290296/225973514396603948630783116908465048848495989899328847180738858154840232600786639431205280309796982863761040652249032567811"
+    },
+    "intrinsic_measure": 0.19188157424701932
+  },
+  {
+    "case": "random_triangles_8",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.3987260837741466,
+        1.8006657194241988
+      ],
+      [
+        1.8282405868022797,
+        1.4518876510644638
+      ],
+      [
+        1.6583967050562545,
+        -0.392507990437609
+      ]
+    ],
+    "right": [
+      [
+        -0.21210672646903594,
+        -1.2487173670307077
+      ],
+      [
+        -0.7886610989173621,
+        1.9126079096344673
+      ],
+      [
+        -0.1767272022825348,
+        0.7758497623205827
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.09466394600268369,
+      "overlap": 0.14801426623128097
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.09466394600268369,
+    "overlap": 0.14801426623128097,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "2670831584309076178227612891617357329927751078048572787382643061877971541415088097877140161837713584669817751679479880523/18044419989460647168303451374340959989879206871143816841927502648809454997030646305221627362930898298668163406209133012850"
+    },
+    "intrinsic_measure": 0.09466394600268369
+  },
+  {
+    "case": "random_triangles_9",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.378651432724912,
+        -0.7097282045759892
+      ],
+      [
+        1.1176532862558473,
+        -0.6478568114203558
+      ],
+      [
+        -1.825308866561167,
+        0.3706347230975524
+      ]
+    ],
+    "right": [
+      [
+        1.1056843707975785,
+        1.5631792867861907
+      ],
+      [
+        -1.328527197525677,
+        -0.7553376679772952
+      ],
+      [
+        1.771156087217256,
+        1.948807962637777
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.02292098337464612,
+      "overlap": 0.0758714602532531
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.02292098337464612,
+    "overlap": 0.0758714602532531,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "639118407786545003592818006928611229688252024870165193593081763298222787160846993619996963456153714977800091994276633895967/8423699842512809482721105469065322312668050789151854346366030958002814065161309594958965386139300215861416499667568340665625"
+    },
+    "intrinsic_measure": 0.02292098337464612
+  },
+  {
+    "case": "random_triangles_10",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.4683793816017996,
+        0.1677583316674114
+      ],
+      [
+        -0.47036605597680525,
+        -1.2132204700755378
+      ],
+      [
+        -0.672702749387216,
+        0.661923457130658
+      ]
+    ],
+    "right": [
+      [
+        -0.017715223292672277,
+        0.03758042136655737
+      ],
+      [
+        -0.9201951406856561,
+        0.40584282893253176
+      ],
+      [
+        1.6940651694682898,
+        1.3173226889832828
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.355742212004199,
+      "overlap": 0.3985179167580626
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.355742212004199,
+    "overlap": 0.3985179167580626,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 5,
+      "active_sets": 15,
+      "exact_overlap": "262639573554291860875515699072673789261990572545715284812316540539897595053787859782455971212457037026645057154526481567242/659040817263276207720210723288853387284577213876982748515114773784058706268010719969312926787416763629184878700355343164555"
+    },
+    "intrinsic_measure": 0.355742212004199
+  },
+  {
+    "case": "random_triangles_11",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.117545335895001,
+        0.20177265289304946
+      ],
+      [
+        0.8950369824416353,
+        0.037698712752974206
+      ],
+      [
+        1.2406596943923143,
+        -0.9327558016023327
+      ]
+    ],
+    "right": [
+      [
+        0.27635074368387613,
+        -0.0017700325542082673
+      ],
+      [
+        -1.196187477160605,
+        -1.4093723439405448
+      ],
+      [
+        1.6939906047884121,
+        0.26258090214556207
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.3385631289529136,
+      "overlap": 0.4215686752450944
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.3385631289529136,
+    "overlap": 0.4215686752450944,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 6,
+      "active_sets": 15,
+      "exact_overlap": "11753073608935250670943191525024903533530168310605188541470665392869434529175086983886128142178492132286102937981575536367908078021640879807267493687131350/27879380748823833003882806122222471493664335035489761235685171295857492955282198118225401798163332045592043277964125290244996110770554681969187163181815939"
+    },
+    "intrinsic_measure": 0.3385631289529136
+  },
+  {
+    "case": "random_triangles_12",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.9456790947577303,
+        -1.1228527116732385
+      ],
+      [
+        -0.18496682565714417,
+        -0.3181810322989911
+      ],
+      [
+        0.9855881791376615,
+        -0.8602996356149197
+      ]
+    ],
+    "right": [
+      [
+        0.6014441161534481,
+        -1.7249146274882334
+      ],
+      [
+        -1.4255867814437821,
+        0.33406830284582956
+      ],
+      [
+        0.9959560638058629,
+        1.1334599419288471
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.4756426484984192,
+      "overlap": 0.7024139126205965
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.4756426484984192,
+    "overlap": 0.7024139126205965,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 5,
+      "active_sets": 15,
+      "exact_overlap": "237262864691574368445231194254999151165521589776349092886900580427517005960328349311905909323574646720804377963903969416691/337782125935381502023144099257361850252337620732610258991440124711588233370309734335651037730494381244588224540783021677604"
+    },
+    "intrinsic_measure": 0.4756426484984192
+  },
+  {
+    "case": "random_triangles_13",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.693151144413358,
+        1.549498541018452
+      ],
+      [
+        -0.45301254942947056,
+        1.0035792533189691
+      ],
+      [
+        -1.979550723444142,
+        -1.0616925018151897
+      ]
+    ],
+    "right": [
+      [
+        -1.6742803019758896,
+        0.053050754504169184
+      ],
+      [
+        -1.1371179546630859,
+        -0.7256302798588723
+      ],
+      [
+        -0.026709548584457732,
+        -0.12970977529031513
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.058318722164343494,
+      "overlap": 0.09844815999790474
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.058318722164343494,
+    "overlap": 0.09844815999790474,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "93855308560673546775827541151818095401253492755706961841527176159484542307905199448905296535356771789345560930822916985648/953347513683049649065653184980754501242132195973341286321714469627876905205772195379570345813248575339336352529608985753529"
+    },
+    "intrinsic_measure": 0.058318722164343494
+  },
+  {
+    "case": "random_triangles_14",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.2552712293131334,
+        1.1470580948876994
+      ],
+      [
+        0.31996656187729133,
+        -0.3330408993477576
+      ],
+      [
+        1.9753807729964277,
+        1.105134715987076
+      ]
+    ],
+    "right": [
+      [
+        1.032790288085573,
+        1.7736573701443223
+      ],
+      [
+        0.6762580507372986,
+        1.6018237800008075
+      ],
+      [
+        1.034145838537516,
+        1.0035004478976464
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.0042941910359272405,
+      "overlap": 0.03125108328244077
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.0042941910359272405,
+    "overlap": 0.03125108328244077,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "971488051846496359684574332787662314718635527283566143692/31086540042992750169963088832071286200925603072290438762045"
+    },
+    "intrinsic_measure": 0.0042941910359272405
+  },
+  {
+    "case": "random_triangles_15",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.9936600363209571,
+        -0.08918168392787784
+      ],
+      [
+        -0.24775026413415668,
+        1.0939545152102266
+      ],
+      [
+        -1.743344238950268,
+        0.6357355293853577
+      ]
+    ],
+    "right": [
+      [
+        -1.3693455607502494,
+        -1.0990803795965602
+      ],
+      [
+        1.6216683981030764,
+        0.833736607512543
+      ],
+      [
+        0.07693220624063768,
+        -1.6010622433521782
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.06314716042212921,
+      "overlap": 0.054010497795566395
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.06314716042212921,
+    "overlap": 0.054010497795566395,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "61502885603805051895083629409363391466562080320440198866985841/1138720954518839677710891050760087721675223506069164384275825471"
+    },
+    "intrinsic_measure": 0.06314716042212921
+  },
+  {
+    "case": "random_triangles_16",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.4215336835005945,
+        -0.8244588633086969
+      ],
+      [
+        -0.4728564963036894,
+        0.5380404811122808
+      ],
+      [
+        0.08903063591017935,
+        1.4343168499816064
+      ]
+    ],
+    "right": [
+      [
+        1.9270372914713878,
+        -0.2757155660808497
+      ],
+      [
+        1.0531471305795548,
+        -1.2598384252380828
+      ],
+      [
+        -0.13265814278899057,
+        -1.059049184027447
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_17",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.8173740846321476,
+        0.4026215904757482
+      ],
+      [
+        -1.1381599326271048,
+        -1.2147669637646898
+      ],
+      [
+        0.576917739453422,
+        -0.6932151484316562
+      ]
+    ],
+    "right": [
+      [
+        0.9877691580497756,
+        -0.9978124207040695
+      ],
+      [
+        1.7565461825373854,
+        -0.7374266248826311
+      ],
+      [
+        -0.9349782254551204,
+        1.5353005639516062
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_18",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.5306842759450596,
+        0.07584735489070926
+      ],
+      [
+        1.541883032010007,
+        1.3652246715107381
+      ],
+      [
+        1.5701018899879484,
+        1.4790729496367754
+      ]
+    ],
+    "right": [
+      [
+        1.599734059723759,
+        0.7576829701626049
+      ],
+      [
+        0.8992826956049367,
+        -1.303330586908384
+      ],
+      [
+        1.6608707496305617,
+        0.8735173368209588
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_19",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.5822724066816418,
+        1.2714056967933236
+      ],
+      [
+        1.268184778730479,
+        1.8233169877248865
+      ],
+      [
+        0.8830750760729447,
+        -0.8400063976952521
+      ]
+    ],
+    "right": [
+      [
+        -1.5722998182341654,
+        1.637861280519719
+      ],
+      [
+        0.5751431801586615,
+        -0.7861650624944292
+      ],
+      [
+        1.5101564789815756,
+        1.6852188411676314
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.6687625036912979,
+      "overlap": 0.8285684780040783
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.6687625036912979,
+    "overlap": 0.8285684780040783,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 5,
+      "active_sets": 15,
+      "exact_overlap": "31303633267985313271969826102846064622444431234869248031407911123001194273597126586530651989494032301218507582404127807212795/37780381584624118843408986331530366767925236628845426249102143063369454406339801023723887100382278750396667730994049215497548"
+    },
+    "intrinsic_measure": 0.6687625036912979
+  },
+  {
+    "case": "random_triangles_20",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.4297037785090412,
+        -0.6680853894868508
+      ],
+      [
+        1.2791868076452348,
+        -1.0953763512628036
+      ],
+      [
+        -1.5448512727889723,
+        -0.03737703596615072
+      ]
+    ],
+    "right": [
+      [
+        1.386231963970216,
+        1.4314532167550849
+      ],
+      [
+        1.0611535964208283,
+        -1.5288531454270515
+      ],
+      [
+        1.5468460953623246,
+        -1.5118636562800405
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.0016968585636622426,
+      "overlap": 0.01102094218514906
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.0016968585636622426,
+    "overlap": 0.01102094218514906,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "6544781110936501803181406856653765558477046679380965188634529/593849509505251320359028239446617656323015666595636384835585125"
+    },
+    "intrinsic_measure": 0.0016968585636622426
+  },
+  {
+    "case": "random_triangles_21",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.9513627260073414,
+        -1.5927069737371586
+      ],
+      [
+        -1.377544086298728,
+        -1.7708731870377732
+      ],
+      [
+        0.033178386903043755,
+        -1.3189044205948277
+      ]
+    ],
+    "right": [
+      [
+        0.10382464189089102,
+        -1.625465783901788
+      ],
+      [
+        1.1742513549652926,
+        -1.9464897350191
+      ],
+      [
+        -1.611496977673073,
+        -0.3377788637204229
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.13029449717024738,
+      "overlap": 0.3252280504973116
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.13029449717024738,
+    "overlap": 0.3252280504973116,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 6,
+      "active_sets": 15,
+      "exact_overlap": "53229657179960230771867052458514926779841002400510823818326847675438677833828367718827749211408766185420317138440729084353602116408408113779376583863/163668715224796496899307742740812193382788627050094713705989939602031836956763096600858985059750314177749995690998787818646481701163782745527866241120"
+    },
+    "intrinsic_measure": 0.13029449717024738
+  },
+  {
+    "case": "random_triangles_22",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.20887660313610912,
+        -0.993421129873556
+      ],
+      [
+        0.5763106499312594,
+        0.9994117997658227
+      ],
+      [
+        -0.7221082162639796,
+        0.08242486367451818
+      ]
+    ],
+    "right": [
+      [
+        1.5619477184541242,
+        0.5888029141001745
+      ],
+      [
+        0.3298851617450702,
+        0.18642536849189417
+      ],
+      [
+        -0.5666791287527162,
+        -0.3966539259033284
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.053857850683134874,
+      "overlap": 0.30119075508634746
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.053857850683134874,
+    "overlap": 0.30119075508634746,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "12665728010735401198777368757381718734596226946827290491161747218029011615642726224459059525166118545447795377690620263072/42052180542873247169794136366198382489730527410372100525948633567443738425930206310248260309632296194332830143122674935537"
+    },
+    "intrinsic_measure": 0.053857850683134874
+  },
+  {
+    "case": "random_triangles_23",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.0677423674596773,
+        0.7600130221583679
+      ],
+      [
+        -0.21723868388356138,
+        0.8602031954857399
+      ],
+      [
+        -1.3988301433932615,
+        -0.5707324263368019
+      ]
+    ],
+    "right": [
+      [
+        -1.2361104028127086,
+        0.9125355560045407
+      ],
+      [
+        1.2800876360603968,
+        -1.6315834071291264
+      ],
+      [
+        1.4763870395165561,
+        0.7957213360871798
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.7139729761017313,
+      "overlap": 0.7296200379321282
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.7139729761017313,
+    "overlap": 0.7296200379321282,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "1192714474860535596099062040153468527586873608470078085637372705/1634706303079201093286552259183383291557232354433660502384224514"
+    },
+    "intrinsic_measure": 0.7139729761017313
+  },
+  {
+    "case": "random_triangles_24",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.0981207464595482,
+        0.4130671874767158
+      ],
+      [
+        1.1675909728175085,
+        0.4424182431063728
+      ],
+      [
+        1.4809463524368907,
+        -0.7674581466077735
+      ]
+    ],
+    "right": [
+      [
+        0.34455899265111745,
+        -0.3291251415224936
+      ],
+      [
+        -0.5059956852395722,
+        -0.6644707894421193
+      ],
+      [
+        -0.13607111657963644,
+        1.5243151993301711
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_25",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.4478529420310493,
+        1.7139201868416176
+      ],
+      [
+        1.432466744455986,
+        -0.22948796329045384
+      ],
+      [
+        0.6778238221329707,
+        -0.5499053520986679
+      ]
+    ],
+    "right": [
+      [
+        -1.5629236371823252,
+        1.786288063017032
+      ],
+      [
+        -0.3292266422163932,
+        1.392656755784707
+      ],
+      [
+        -0.7843763366583785,
+        -0.3427460428853162
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_26",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.6988986079067967,
+        1.6859625338666624
+      ],
+      [
+        -1.7744539968776607,
+        -1.4815435373304617
+      ],
+      [
+        1.3635094078008145,
+        1.9220588628219195
+      ]
+    ],
+    "right": [
+      [
+        1.3472624409581315,
+        -1.0171590799820964
+      ],
+      [
+        1.8254098288935081,
+        -1.374597167626681
+      ],
+      [
+        0.99093230301267,
+        1.1055487056886846
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_27",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.6792869613423802,
+        0.12408466326371625
+      ],
+      [
+        1.930705814884579,
+        -0.45159339529524667
+      ],
+      [
+        0.8672856211545521,
+        0.8349788229897936
+      ]
+    ],
+    "right": [
+      [
+        -0.325432757014116,
+        1.6515372656503566
+      ],
+      [
+        0.351896751375981,
+        -0.7839053911690939
+      ],
+      [
+        -0.8079921364511744,
+        0.001763169957273103
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.48567783843805223,
+      "overlap": 0.42367577517630095
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.48567783843805223,
+    "overlap": 0.42367577517630095,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 5,
+      "active_sets": 15,
+      "exact_overlap": "24476866257225248541984474899973561577578273822855284730606749564403691866237904684329531752910258854931057543895121501679/57772635801610032403680707456652621923789023934684606418175332043140114235475618275768566100511402871935418448766802821548"
+    },
+    "intrinsic_measure": 0.48567783843805223
+  },
+  {
+    "case": "random_triangles_28",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.7836683967120979,
+        -0.5099323230799611
+      ],
+      [
+        -0.9391972041436825,
+        0.1570132513213247
+      ],
+      [
+        -1.1023749344785223,
+        -0.8092583409318337
+      ]
+    ],
+    "right": [
+      [
+        -1.4986196744905813,
+        -1.1339404708117176
+      ],
+      [
+        -1.4558784803220828,
+        1.7684849328768988
+      ],
+      [
+        0.1375075640518757,
+        0.2764458113381778
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.3264209202118098,
+      "overlap": 0.3680912926962025
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.3264209202118098,
+    "overlap": 0.3680912926962025,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "1406681197728591407037829854153664288139563269073622532458528/3821555211004597790013107685105402640403671145323423416454205"
+    },
+    "intrinsic_measure": 0.3264209202118098
+  },
+  {
+    "case": "random_triangles_29",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.9205043084788471,
+        1.1689096299342405
+      ],
+      [
+        -0.6544665413517499,
+        -0.8385112026429904
+      ],
+      [
+        -1.632290275964262,
+        0.1672486382344074
+      ]
+    ],
+    "right": [
+      [
+        1.8250794995138357,
+        -0.3250081864533394
+      ],
+      [
+        1.8497324406775517,
+        -1.653136595824452
+      ],
+      [
+        1.8927712091957747,
+        0.20047063834060408
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_30",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.3286943118175887,
+        -0.01655912947287952
+      ],
+      [
+        1.0380282396885336,
+        -0.9977207799901393
+      ],
+      [
+        0.8362605626946857,
+        -0.11331748716424794
+      ]
+    ],
+    "right": [
+      [
+        0.6377666868405316,
+        -1.4788231157334706
+      ],
+      [
+        1.0346421360024376,
+        -1.2334648774486072
+      ],
+      [
+        0.24953669129630418,
+        -0.6418730205366194
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_31",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.297995581371854,
+        1.0000428168152937
+      ],
+      [
+        0.18424970841457222,
+        0.8770712092857251
+      ],
+      [
+        0.6864670760553007,
+        0.7264640302883949
+      ]
+    ],
+    "right": [
+      [
+        -0.1325819074832757,
+        -0.4611315902059645
+      ],
+      [
+        1.764563915152371,
+        1.7455777065507418
+      ],
+      [
+        -1.9543667736902566,
+        1.0719524458202647
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.0807391523243826,
+      "overlap": 1.0
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.0807391523243826,
+    "overlap": 1.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "1"
+    },
+    "intrinsic_measure": 0.0807391523243826
+  },
+  {
+    "case": "random_triangles_32",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.4638587116993165,
+        1.1745033115419998
+      ],
+      [
+        0.3109939347851336,
+        1.146791267105507
+      ],
+      [
+        0.30992516089923283,
+        -0.8711336948789317
+      ]
+    ],
+    "right": [
+      [
+        0.7095170088901379,
+        -1.1659261226936195
+      ],
+      [
+        -1.1654485313951697,
+        0.3288465285836759
+      ],
+      [
+        -0.591329091861756,
+        -0.6219153271476774
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 1.991063206425447e-05,
+      "overlap": 0.00012910536926483458
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 1.991063206425447e-05,
+    "overlap": 0.00012910536926483458,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "109149883110641984382369890858190232638518778074136831232/845432562039632946364226682360529449944375057734532683531059"
+    },
+    "intrinsic_measure": 1.991063206425447e-05
+  },
+  {
+    "case": "random_triangles_33",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.8144978159064489,
+        1.7186125449451621
+      ],
+      [
+        -0.5282768648570251,
+        0.21170182335068422
+      ],
+      [
+        1.1443297109410655,
+        0.29905843931948395
+      ]
+    ],
+    "right": [
+      [
+        1.2225065623913438,
+        -0.6393395911279227
+      ],
+      [
+        1.4717441585941753,
+        -1.5795084285028498
+      ],
+      [
+        -1.688591619368565,
+        0.6697076824699453
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_34",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.22815948203009162,
+        -0.3106706979116658
+      ],
+      [
+        0.25388132334127356,
+        1.3760321547453604
+      ],
+      [
+        1.4835429373106805,
+        -1.714722314065694
+      ]
+    ],
+    "right": [
+      [
+        -0.06762816383182546,
+        0.81134568767038
+      ],
+      [
+        1.9126537836334676,
+        1.2299203151306544
+      ],
+      [
+        0.18369391776663013,
+        1.7792167030380557
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.04716285168920249,
+      "overlap": 0.05207163272411998
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.04716285168920249,
+    "overlap": 0.05207163272411998,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "547708063262237992690235516966586587244478569576095873682607650582987737869738752629013909/10518357781559160245385308098731582575961321610886183760396924352334047035700144562110889975"
+    },
+    "intrinsic_measure": 0.04716285168920249
+  },
+  {
+    "case": "random_triangles_35",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.462347458093058,
+        0.7817577401177798
+      ],
+      [
+        -1.2411865364620098,
+        0.45339698951143603
+      ],
+      [
+        -1.666765396483279,
+        1.2014978491336032
+      ]
+    ],
+    "right": [
+      [
+        -0.5456730972099484,
+        0.7213722586187101
+      ],
+      [
+        0.2990457116967504,
+        -0.9150859808609453
+      ],
+      [
+        1.3534270043888692,
+        -0.6187121595059231
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_36",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.0037724017580727,
+        -1.6475152599819332
+      ],
+      [
+        0.5245660172344753,
+        -1.3886135120635585
+      ],
+      [
+        -1.544810699733424,
+        -1.282036547821067
+      ]
+    ],
+    "right": [
+      [
+        0.3493601753932407,
+        -1.8101314428989634
+      ],
+      [
+        -1.8108305723480127,
+        1.8343269810861602
+      ],
+      [
+        -1.022909437954238,
+        -0.15523574398111695
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.00915089058948066,
+      "overlap": 0.026195887965433838
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.00915089058948066,
+    "overlap": 0.026195887965433838,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "13342993846846921722297806804046366944363872588976131301276627231747145490600184309609730747494772959785947752891269204929/509354516420796744508564224836564287129325536855413575618073230185938519100803391517370824608894822916023066093191375155020"
+    },
+    "intrinsic_measure": 0.00915089058948066
+  },
+  {
+    "case": "random_triangles_37",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.692042220803919,
+        1.4233150128226892
+      ],
+      [
+        -0.51398897255158,
+        -1.1481398243395833
+      ],
+      [
+        -0.30852891788563896,
+        -1.1744895484549218
+      ]
+    ],
+    "right": [
+      [
+        0.2349708434348763,
+        -1.1548957851246886
+      ],
+      [
+        -0.7925921819872839,
+        0.1392943868540235
+      ],
+      [
+        0.2848763068698048,
+        -1.110918529767157
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.004065110179020392,
+      "overlap": 0.07406153207488471
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.004065110179020392,
+    "overlap": 0.07406153207488471,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "42012095809332093047483136486812993254724704187748953149927048530943285860527862616569783220531965169406633186914704713/567259340069457914129942992951184747094102908155065136745152284077837070483516781449189292014253538089667857990394490328"
+    },
+    "intrinsic_measure": 0.004065110179020392
+  },
+  {
+    "case": "random_triangles_38",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.30008288185494614,
+        -1.660530655292615
+      ],
+      [
+        1.4293735117893305,
+        1.8238616655465525
+      ],
+      [
+        0.5633263855497419,
+        -0.45090508353251035
+      ]
+    ],
+    "right": [
+      [
+        0.6414902308450223,
+        1.8738631032480142
+      ],
+      [
+        -1.6700106125458003,
+        0.021565884473758956
+      ],
+      [
+        -0.587543241106232,
+        1.303191129293272
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_39",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.186991945331315,
+        -1.856527705063105
+      ],
+      [
+        0.41279208326562067,
+        1.7528739137054519
+      ],
+      [
+        1.5697776110440134,
+        -0.5436853082085866
+      ]
+    ],
+    "right": [
+      [
+        -1.1644588486188017,
+        1.8085187289525892
+      ],
+      [
+        0.3513094954003795,
+        1.2413695565709144
+      ],
+      [
+        -0.8259653158622569,
+        -0.5064854474911127
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.06364654837772542,
+      "overlap": 0.03837558116736614
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.06364654837772542,
+    "overlap": 0.03837558116736614,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "3048215558310809402483769887542046609085230285785256972695083/79431124313576611235072132319385160273739992458901162376498665"
+    },
+    "intrinsic_measure": 0.06364654837772542
+  },
+  {
+    "case": "random_triangles_40",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.9921841481576696,
+        -0.1969763369428752
+      ],
+      [
+        1.4280250764243507,
+        1.1801903759896928
+      ],
+      [
+        -0.5380799387552662,
+        -0.7681352134577382
+      ]
+    ],
+    "right": [
+      [
+        -0.7394584990822568,
+        0.40975076575112634
+      ],
+      [
+        -0.21287418283113002,
+        1.591685384800133
+      ],
+      [
+        -0.6332408724039897,
+        -0.023310924258729493
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.00024355185976467888,
+      "overlap": 0.0013776111526497528
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.00024355185976467888,
+    "overlap": 0.0013776111526497528,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "617817355162334660775035490623249105906317255514328448977/448470059184698014919035432697412567018294832336920331523890"
+    },
+    "intrinsic_measure": 0.00024355185976467888
+  },
+  {
+    "case": "random_triangles_41",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.9955375100572588,
+        0.9768127901349892
+      ],
+      [
+        0.7516659604464904,
+        -1.3970060897775585
+      ],
+      [
+        -0.5724431369480776,
+        0.682365581235675
+      ]
+    ],
+    "right": [
+      [
+        0.807489958113905,
+        1.117959268852824
+      ],
+      [
+        0.547818853188847,
+        1.3320407407686568
+      ],
+      [
+        -1.6800769371822692,
+        -0.3247656314452745
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.024063379861075533,
+      "overlap": 0.09823988560494307
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.024063379861075533,
+    "overlap": 0.09823988560494307,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "421864516092451384451469498892659135209792612340351356227303328052838696596840539916996013613222341274469290228001663824/4294228494818449872479951344713341297546279051284219036436566494123992912930254774455728439399370659183716205513588571235"
+    },
+    "intrinsic_measure": 0.024063379861075533
+  },
+  {
+    "case": "random_triangles_42",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.200705989391,
+        1.829381666843887
+      ],
+      [
+        1.7945787971854932,
+        -1.4549872773142223
+      ],
+      [
+        -0.3573123606149329,
+        -1.7704296369055994
+      ]
+    ],
+    "right": [
+      [
+        -1.3431166146051137,
+        1.3159528637426696
+      ],
+      [
+        1.531566187863644,
+        -0.07573360832783793
+      ],
+      [
+        1.7857567146589561,
+        -1.3897618344804372
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.5826365400394068,
+      "overlap": 0.34035879698071897
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.5826365400394068,
+    "overlap": 0.34035879698071897,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "52651919720453256902307953950784335290107732077203401307246841299415486842875590547961953793866154986055926728132282449/154695339704811392623710826840400327714224251446472205613531890858485446102553604912969711698729219554200507079361796970"
+    },
+    "intrinsic_measure": 0.5826365400394068
+  },
+  {
+    "case": "random_triangles_43",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.6497502437214564,
+        0.33355760406724233
+      ],
+      [
+        1.125105820817054,
+        -1.1403987192311642
+      ],
+      [
+        -1.447530382312256,
+        1.8925935228738626
+      ]
+    ],
+    "right": [
+      [
+        -1.6620172167965395,
+        -1.2923051992541565
+      ],
+      [
+        1.389967538266291,
+        -0.5145422380529356
+      ],
+      [
+        -0.8522743816524971,
+        1.61594050430387
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 1.2388588852948799,
+      "overlap": 0.4602689245074666
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 1.2388588852948799,
+    "overlap": 0.4602689245074666,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 6,
+      "active_sets": 15,
+      "exact_overlap": "4069032487534316823649247591786661568045495237815297179062693553585272123207851095040635589320853176761494173058840292640494677757171804983762976489028816491855421910431493575702607587287/8840554447356152178564328068893295327512332298482783960860458407746580563119010657624329301279254437341260743096952850458068811731773513039921948755665518470671137101416906263974617464372"
+    },
+    "intrinsic_measure": 1.2388588852948799
+  },
+  {
+    "case": "random_triangles_44",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.058864975781849,
+        -0.48715465509124556
+      ],
+      [
+        0.6294000997236857,
+        0.993605871253429
+      ],
+      [
+        1.8833366446475877,
+        -1.2261029965031085
+      ]
+    ],
+    "right": [
+      [
+        1.7943016436160226,
+        0.18832561962804073
+      ],
+      [
+        0.8206627118526457,
+        -1.2425693307044616
+      ],
+      [
+        -0.45839123822258054,
+        -1.4501174530007241
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.09593347548563441,
+      "overlap": 0.21236136332227262
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.09593347548563441,
+    "overlap": 0.21236136332227262,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 5,
+      "active_sets": 15,
+      "exact_overlap": "167024249303948702227192915259609082249541794016991844986419623309578161648887530105829177304227772803314740845683849093/786509592380409545956454726699087634735021738329715119442036573344623465959344781799179904021995927520869270324551918480"
+    },
+    "intrinsic_measure": 0.09593347548563441
+  },
+  {
+    "case": "random_triangles_45",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.7770860545363538,
+        -1.5930143579799587
+      ],
+      [
+        0.430099945633136,
+        -0.8435143480503817
+      ],
+      [
+        -1.4515388154355273,
+        -0.9187841018288379
+      ]
+    ],
+    "right": [
+      [
+        -0.37194307359768874,
+        1.3665411259249507
+      ],
+      [
+        0.6760120892413353,
+        -0.10205287964509102
+      ],
+      [
+        0.7595084295681094,
+        -0.804876450782039
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_46",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.6732318644437774,
+        0.08658326039256892
+      ],
+      [
+        -0.7508484785458962,
+        0.854076456295251
+      ],
+      [
+        0.8423638667373039,
+        -1.3274152181044894
+      ]
+    ],
+    "right": [
+      [
+        -1.3713436251696933,
+        0.18579866915219112
+      ],
+      [
+        0.4281611168465531,
+        -1.1794921764514896
+      ],
+      [
+        -1.9355191291910785,
+        1.713094134869015
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_47",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.404422176899748,
+        -1.349603898816914
+      ],
+      [
+        -0.17416498383120294,
+        1.6336753171800393
+      ],
+      [
+        -0.36711091833905485,
+        0.480088843431941
+      ]
+    ],
+    "right": [
+      [
+        0.5836789324870546,
+        -0.28556963007625624
+      ],
+      [
+        -0.13842497621121908,
+        -0.2164152830029309
+      ],
+      [
+        -0.6435138024404936,
+        0.622330585337564
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.05489524591557067,
+      "overlap": 0.19236766097653232
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.05489524591557067,
+    "overlap": 0.19236766097653232,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "419635846854206452958013040791886772269106003163453444009924/2181426154084180809903958433627941526728971722776644075213013"
+    },
+    "intrinsic_measure": 0.05489524591557067
+  },
+  {
+    "case": "random_triangles_48",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.34240025735662316,
+        -0.03863432658737942
+      ],
+      [
+        0.4794687585140389,
+        -0.34901432057186943
+      ],
+      [
+        1.6504832996300105,
+        0.07123199647571221
+      ]
+    ],
+    "right": [
+      [
+        -0.8377576775467568,
+        -0.2339774990254333
+      ],
+      [
+        1.1034756232960623,
+        -0.6133722162104647
+      ],
+      [
+        1.1143233169257396,
+        -1.743931702982846
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_49",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.8602905567653818,
+        0.17478906496652868
+      ],
+      [
+        -0.6672783658115549,
+        -0.6384951508611723
+      ],
+      [
+        -0.6597749567910651,
+        -0.511413332523837
+      ]
+    ],
+    "right": [
+      [
+        -1.5924322179508401,
+        -1.130377088087883
+      ],
+      [
+        -1.325040218785944,
+        -0.8512100708236119
+      ],
+      [
+        1.6489327857967155,
+        1.6423244140596367
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.0009671200111345337,
+      "overlap": 0.063147013430685
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.0009671200111345337,
+    "overlap": 0.063147013430685,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "112333357888854515427035991281736873492436508954756398563042043730718430795582858298783675090731233819946805950002416/1778917984967890799782000811216373385410941821555702774928625089661384082799718048059345732000627113138197835810957491"
+    },
+    "intrinsic_measure": 0.0009671200111345337
+  },
+  {
+    "case": "random_triangles_50",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.0195418420714422,
+        1.1185829315605824
+      ],
+      [
+        0.13609903383622113,
+        1.1124203385556384
+      ],
+      [
+        -1.2849779796380094,
+        0.8861560508500479
+      ]
+    ],
+    "right": [
+      [
+        -0.26858969547879674,
+        0.3147651832802496
+      ],
+      [
+        1.1641600771041904,
+        0.24138369337474153
+      ],
+      [
+        1.0562194161951606,
+        -1.3659597941199624
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_51",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.6025583352328643,
+        0.9600793984868434
+      ],
+      [
+        -0.01800977969126949,
+        1.4911299456520535
+      ],
+      [
+        -0.9617210447111959,
+        -0.8837777931776771
+      ]
+    ],
+    "right": [
+      [
+        -0.6616476290772706,
+        -1.4475080699769651
+      ],
+      [
+        0.51096686727234,
+        -1.0020948550663666
+      ],
+      [
+        1.8690301144077295,
+        1.0285238138790533
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_52",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.789032359723389,
+        -0.7394342067163238
+      ],
+      [
+        -0.9273700567718746,
+        -1.4495339734563584
+      ],
+      [
+        1.0292499761339986,
+        -1.486828841956584
+      ]
+    ],
+    "right": [
+      [
+        -0.2753624921876012,
+        -0.44160321890956444
+      ],
+      [
+        -1.3641143238944142,
+        -0.6924818593362412
+      ],
+      [
+        -1.7312336491482556,
+        0.7603449771489306
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_53",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.5970154375296,
+        -0.34735777482276875
+      ],
+      [
+        0.7479071654097109,
+        1.6480729697320613
+      ],
+      [
+        0.16111799930663295,
+        1.4941513126332269
+      ]
+    ],
+    "right": [
+      [
+        1.284176324334156,
+        1.5133027953441145
+      ],
+      [
+        0.15737565336037518,
+        1.3862940651777458
+      ],
+      [
+        -0.25931866332956277,
+        0.7188619347417537
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.197829003920287,
+      "overlap": 0.5659216827339172
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.197829003920287,
+    "overlap": 0.5659216827339172,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 5,
+      "active_sets": 15,
+      "exact_overlap": "57204755574233541141683118394130961746357025046231544878207776924302497130990190564440091840290003721810114390314058019681/101082459498428246993443065517693372303227415320714816838979016958491366648617562993516561105551541745606890805386089687232"
+    },
+    "intrinsic_measure": 0.197829003920287
+  },
+  {
+    "case": "random_triangles_54",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.3597880747579789,
+        -0.8398698041409505
+      ],
+      [
+        0.212697020590646,
+        -1.7064350797975
+      ],
+      [
+        -0.6877397762613517,
+        -0.6604787651364057
+      ]
+    ],
+    "right": [
+      [
+        1.2728693194326617,
+        0.4980857989141585
+      ],
+      [
+        -0.6698022794710643,
+        -0.7925961277813554
+      ],
+      [
+        -1.8312959115853897,
+        1.1225968765344345
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.0028821576199239965,
+      "overlap": 0.03176056194444002
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.0028821576199239965,
+    "overlap": 0.03176056194444002,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "2013040748682489462774457012133329669651043038696216331772409/63381773666472887904131184412992286548246974160620216828756398"
+    },
+    "intrinsic_measure": 0.0028821576199239965
+  },
+  {
+    "case": "random_triangles_55",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.8476014453053935,
+        -1.8498290465093667
+      ],
+      [
+        -1.1454881267188206,
+        1.6983240319752726
+      ],
+      [
+        1.6329805927507146,
+        0.363928059021446
+      ]
+    ],
+    "right": [
+      [
+        0.4184115760410374,
+        -1.1560074240054234
+      ],
+      [
+        -1.3444374049985388,
+        0.5263568954327433
+      ],
+      [
+        0.24553867837125987,
+        -0.45382088460472403
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.06819068251834919,
+      "overlap": 0.14401204018980418
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.06819068251834919,
+    "overlap": 0.14401204018980418,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "45486777317351067243684758693260870149417421283441261296475/315853988717892318340517323423056381884510791346911870638114"
+    },
+    "intrinsic_measure": 0.06819068251834919
+  },
+  {
+    "case": "random_triangles_56",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.7890017918891417,
+        0.7332685022234471
+      ],
+      [
+        -1.1123255206804274,
+        1.823591234130336
+      ],
+      [
+        1.2496280178495196,
+        -0.7329690926343728
+      ]
+    ],
+    "right": [
+      [
+        -1.725804973000018,
+        1.5034866951047219
+      ],
+      [
+        -0.06516346650456128,
+        -1.7912641417436648
+      ],
+      [
+        -0.1952622843985674,
+        0.05333628937679746
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_57",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.6110767862441202,
+        -0.49650151474180637
+      ],
+      [
+        1.837221200612643,
+        0.5818409480990026
+      ],
+      [
+        -0.7299737288455059,
+        -1.1276588714313442
+      ]
+    ],
+    "right": [
+      [
+        0.027100552536492906,
+        -1.1396377397580069
+      ],
+      [
+        -0.2954143813263923,
+        -0.02486853026822189
+      ],
+      [
+        0.35059547332223806,
+        -1.2397919131985864
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.04931411128730413,
+      "overlap": 0.3004018458824796
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.04931411128730413,
+    "overlap": 0.3004018458824796,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "292187588306106877018645399948779866619300878948305042388601433289694933012588843954097121277469122108972316350643250/972655768634703250273690656142933876221082868266523728589296844722352151085599373507089517627225724891367763070277963"
+    },
+    "intrinsic_measure": 0.04931411128730413
+  },
+  {
+    "case": "random_triangles_58",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.9013615649930573,
+        -1.8156355901643177
+      ],
+      [
+        0.7499527098046994,
+        0.4156487257075634
+      ],
+      [
+        0.5310259156013002,
+        -0.5298670607639053
+      ]
+    ],
+    "right": [
+      [
+        -1.8199026005682795,
+        -1.1664226091795369
+      ],
+      [
+        0.15405607045897796,
+        1.3292386261958895
+      ],
+      [
+        -1.3094856314267718,
+        -0.29367080659307687
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_59",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.7562082436646183,
+        1.2864499009402754
+      ],
+      [
+        -1.0938887554337993,
+        1.6987188811133782
+      ],
+      [
+        -0.7432476638821037,
+        0.5386212482412267
+      ]
+    ],
+    "right": [
+      [
+        1.9824509632909262,
+        0.863200354373197
+      ],
+      [
+        0.5071181353862801,
+        0.4012736515341979
+      ],
+      [
+        1.9615110091977654,
+        -1.076630657932618
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_60",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.768691724341005,
+        -0.6843853776189515
+      ],
+      [
+        -1.939309205891997,
+        -1.5732227533272645
+      ],
+      [
+        1.9917116033421824,
+        0.9795774377598758
+      ]
+    ],
+    "right": [
+      [
+        -1.2966606409358628,
+        -0.7640804508485082
+      ],
+      [
+        -0.5952945615588368,
+        1.9650890272250892
+      ],
+      [
+        -1.6947501029418235,
+        0.04004743457857751
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_61",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.2114535821925183,
+        -0.6132079033168396
+      ],
+      [
+        -0.7919759034289386,
+        0.6406890504515417
+      ],
+      [
+        -0.9374983598296502,
+        -0.7150615618966949
+      ]
+    ],
+    "right": [
+      [
+        -1.7535343726169126,
+        -0.39908375414782915
+      ],
+      [
+        1.7747126974204717,
+        -1.3295631192825326
+      ],
+      [
+        1.2697169324871518,
+        -0.6206772598030783
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.11171286912869961,
+      "overlap": 0.23045135731593694
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.11171286912869961,
+    "overlap": 0.23045135731593694,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 5,
+      "active_sets": 15,
+      "exact_overlap": "1955424439654056080341675890695482591926294203873295942439983810296239508266628617577291863189692009999133119459752169751575/8485193849274100934646745830710176206359681884833346586575202027672058585415961609007553077121412625614271459983497585006228"
+    },
+    "intrinsic_measure": 0.11171286912869961
+  },
+  {
+    "case": "random_triangles_62",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.9224175992669479,
+        -1.9355853089446087
+      ],
+      [
+        1.5792815929494441,
+        0.6662387627536792
+      ],
+      [
+        0.9851833310513283,
+        -1.5784965420799515
+      ]
+    ],
+    "right": [
+      [
+        -1.77833223402871,
+        -1.6351818691211317
+      ],
+      [
+        -0.3974153766001103,
+        -0.7400453092463746
+      ],
+      [
+        1.5068060444233784,
+        -1.5958590947670097
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.056489596406548576,
+      "overlap": 0.04878227361266802
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.056489596406548576,
+    "overlap": 0.04878227361266802,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "107623788723478009198704515740678646524407982549405509405666752619190806933427530881871575/2206206901671137542268316702480389477642842166667545689308827503713512701459827896067498344"
+    },
+    "intrinsic_measure": 0.056489596406548576
+  },
+  {
+    "case": "random_triangles_63",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.8890433604116033,
+        -1.151832464753106
+      ],
+      [
+        1.007435176210326,
+        -0.8654686835454664
+      ],
+      [
+        -0.9474599577728564,
+        -1.5385010197244569
+      ]
+    ],
+    "right": [
+      [
+        -0.9458989988082305,
+        -1.7158324695195137
+      ],
+      [
+        0.7892311839986612,
+        0.37219046558828506
+      ],
+      [
+        1.0609184083841967,
+        -1.681834546007948
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.24031545801692641,
+      "overlap": 0.6707286975549585
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.24031545801692641,
+    "overlap": 0.6707286975549585,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "1534512841535736189419920530502376590065346082926665599812141607198653338327413585395585831546496077531839186882030492/2287829411697418343552862859593031715536259749976758727529748548705298015368474792738875876911941017232433669713155695"
+    },
+    "intrinsic_measure": 0.24031545801692641
+  },
+  {
+    "case": "random_triangles_64",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.1823759798168845,
+        -0.3732893471542389
+      ],
+      [
+        0.8348273329246254,
+        0.5090389474802808
+      ],
+      [
+        -0.8699722266395349,
+        -1.0897288464006634
+      ]
+    ],
+    "right": [
+      [
+        0.3669458465711677,
+        -0.22927462122941744
+      ],
+      [
+        1.3485304413721533,
+        1.3956799119321213
+      ],
+      [
+        -1.8196713676529055,
+        0.3225950178039132
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.10020192964820959,
+      "overlap": 0.09729086668767449
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.10020192964820959,
+    "overlap": 0.09729086668767449,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "672483810964471716885715816303350908421994527313276856636718721573723261874833108555718912/6912096005098768903869611638731727014232228149515784994043707132747525326217719775629895809"
+    },
+    "intrinsic_measure": 0.10020192964820959
+  },
+  {
+    "case": "random_triangles_65",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.567375898764968,
+        -0.6766865832492566
+      ],
+      [
+        1.1051910029319516,
+        1.4373728961288545
+      ],
+      [
+        -0.657426055279978,
+        -1.7030517522753623
+      ]
+    ],
+    "right": [
+      [
+        -1.2492675585378485,
+        0.24345197067640223
+      ],
+      [
+        -0.6892012819177333,
+        -0.48537106577559586
+      ],
+      [
+        -1.2857867130140157,
+        -0.536326898642415
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.1140094332506231,
+      "overlap": 0.49211588111723314
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.1140094332506231,
+    "overlap": 0.49211588111723314,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "79522866609741849126241946296056024184213640024624239042343447/161593782401827637991679984658622223225541456719908689771615472"
+    },
+    "intrinsic_measure": 0.1140094332506231
+  },
+  {
+    "case": "random_triangles_66",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.151470120942978,
+        1.3355386111849836
+      ],
+      [
+        1.8862783291365575,
+        -0.24921293502641495
+      ],
+      [
+        -0.23417896646090197,
+        1.1890283184275958
+      ]
+    ],
+    "right": [
+      [
+        0.8585543253426562,
+        1.400530925277113
+      ],
+      [
+        1.4954897041139508,
+        -1.5276644013923035
+      ],
+      [
+        1.9314997605667115,
+        -0.1992587886603121
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.04634877888159362,
+      "overlap": 0.09190559250818145
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.04634877888159362,
+    "overlap": 0.09190559250818145,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "2634348191787196070623922943670279936014659913203398969985/28663633190251027801681889490060076250621467877434762095802"
+    },
+    "intrinsic_measure": 0.04634877888159362
+  },
+  {
+    "case": "random_triangles_67",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.8646313653068392,
+        0.4735184653117792
+      ],
+      [
+        -1.8565556639471072,
+        1.4489105744124977
+      ],
+      [
+        0.2854614916306857,
+        -0.09980123056991497
+      ]
+    ],
+    "right": [
+      [
+        1.9958782566271323,
+        1.6633673114353997
+      ],
+      [
+        0.07467876811819396,
+        1.020299593701814
+      ],
+      [
+        -1.4512060347465154,
+        1.945295716670946
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_68",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.3202892960017354,
+        -0.8996960654270922
+      ],
+      [
+        1.1308611812888487,
+        -1.1253819094271198
+      ],
+      [
+        1.6628224185351574,
+        -0.22096475785665204
+      ]
+    ],
+    "right": [
+      [
+        1.6607056142841832,
+        0.7893210279708494
+      ],
+      [
+        0.3014064767961444,
+        0.7884633202242797
+      ],
+      [
+        1.882797205399727,
+        1.4343184243654652
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_69",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -0.4474566084278595,
+        -1.8125268688656724
+      ],
+      [
+        1.1697385706697823,
+        1.6783547495744586
+      ],
+      [
+        0.842632464527374,
+        -0.974103278885166
+      ]
+    ],
+    "right": [
+      [
+        1.636447967068276,
+        -1.2743922955702294
+      ],
+      [
+        0.34792416919830194,
+        1.134784834133935
+      ],
+      [
+        -0.7209552660204905,
+        0.300964877269164
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.5160057654036347,
+      "overlap": 0.32786692813106977
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.5160057654036347,
+    "overlap": 0.32786692813106977,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "7751891809017774455946341338038766391597434837586596136322600067873705407288843265287234475344100443938299428420200587127859/23643408785404662525934276501296333893237576174465234929899313101653913605407798288972597756349800330883863008847436650975688"
+    },
+    "intrinsic_measure": 0.5160057654036347
+  },
+  {
+    "case": "random_triangles_70",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.7760950442794505,
+        1.164575604500949
+      ],
+      [
+        0.8818801814943522,
+        -0.010268610197794015
+      ],
+      [
+        -0.9276457228949053,
+        -1.5580405478303945
+      ]
+    ],
+    "right": [
+      [
+        -1.2145212336836035,
+        0.030700600626920593
+      ],
+      [
+        1.4957552941617882,
+        -0.4343534520673109
+      ],
+      [
+        1.117724091330555,
+        -1.9111496893199549
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.6414097850053242,
+      "overlap": 0.3070172116122744
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.6414097850053242,
+    "overlap": 0.3070172116122744,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "11328275718103233175238519827972852153561591556059186435020369/36897852268977921320480458356850856867422680789749874326421730"
+    },
+    "intrinsic_measure": 0.6414097850053242
+  },
+  {
+    "case": "random_triangles_71",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.07512088646833304,
+        1.9134762795587386
+      ],
+      [
+        1.2928043226055639,
+        -0.8472836742555128
+      ],
+      [
+        1.774624991684631,
+        -0.44107854145703707
+      ]
+    ],
+    "right": [
+      [
+        0.5425815056857477,
+        1.908505397215202
+      ],
+      [
+        -0.5866767650127049,
+        1.5719576070456256
+      ],
+      [
+        -1.1192282928832618,
+        -1.370424000629642
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.02449669372545162,
+      "overlap": 0.02684833289436292
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.02449669372545162,
+    "overlap": 0.02684833289436292,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "15414527553950208210290472139198212521846398561319231891528225249105070698413292651109635748014732388345322825973245951568/574133508199559162156695498726236616627069217893540404127972335361782914279794233451270058511691655703780818014075280156611"
+    },
+    "intrinsic_measure": 0.02449669372545162
+  },
+  {
+    "case": "random_triangles_72",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.4109416237492818,
+        1.4869336883971043
+      ],
+      [
+        -1.7646039242598515,
+        1.264904623656974
+      ],
+      [
+        -0.5318557931383583,
+        1.9366450054338356
+      ]
+    ],
+    "right": [
+      [
+        -1.019735832551115,
+        0.42484702552945697
+      ],
+      [
+        0.6524151385368673,
+        -0.2560613735679875
+      ],
+      [
+        -1.3730900682073663,
+        -0.09315970535368256
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_73",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.6159561516914125,
+        0.779890343532311
+      ],
+      [
+        -1.2402065538793474,
+        0.6942165085125462
+      ],
+      [
+        -0.5532815020941544,
+        -1.38062256569658
+      ]
+    ],
+    "right": [
+      [
+        1.787626523489212,
+        1.8814950646675355
+      ],
+      [
+        -1.567194033705667,
+        0.7547704032981097
+      ],
+      [
+        0.9926346499141565,
+        1.969739460234322
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_74",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.1649731515966408,
+        1.143538732672062
+      ],
+      [
+        0.4087088205161673,
+        -0.9885734499930234
+      ],
+      [
+        -1.2066843085897743,
+        1.9768672440518857
+      ]
+    ],
+    "right": [
+      [
+        1.6254770524451692,
+        0.541958786202942
+      ],
+      [
+        1.3604818145819948,
+        -1.327139771503158
+      ],
+      [
+        0.8244580005218505,
+        1.7681781521121493
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_75",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        1.5529384697218127,
+        -0.025459384500435167
+      ],
+      [
+        -1.4416180417437618,
+        -1.4340789549340296
+      ],
+      [
+        0.7343857128276206,
+        0.052691277587966656
+      ]
+    ],
+    "right": [
+      [
+        0.03308834907902192,
+        -1.0951138940074876
+      ],
+      [
+        -1.934568445680961,
+        1.9968847017796723
+      ],
+      [
+        1.9072779412663485,
+        0.8691439906948353
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.413133825718625,
+      "overlap": 0.5956988379497208
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.413133825718625,
+    "overlap": 0.5956988379497208,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 5,
+      "active_sets": 15,
+      "exact_overlap": "7225698027865739420270351428207825761946266926416637954557718830996404124380925799356691885546709237590108185027686731714179/12129783655001212351099718428301521024701320578380720942776053535210846365680381352302860477845045443288025953364075352943288"
+    },
+    "intrinsic_measure": 0.413133825718625
+  },
+  {
+    "case": "random_triangles_76",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.8425638693884037,
+        -1.2362226866219403
+      ],
+      [
+        -0.41884996083795656,
+        -1.393000302454741
+      ],
+      [
+        0.6309617810640353,
+        0.47237910634978997
+      ]
+    ],
+    "right": [
+      [
+        1.1163212691207058,
+        0.7703317412611943
+      ],
+      [
+        0.9168391856755171,
+        0.971857022891407
+      ],
+      [
+        1.9494127338269491,
+        -1.1115723423150383
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_77",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.3533780722029771,
+        0.24775822412361492
+      ],
+      [
+        -1.5081664517667854,
+        -0.13327471083379194
+      ],
+      [
+        -1.649633925207545,
+        0.01806588544877208
+      ]
+    ],
+    "right": [
+      [
+        -0.6654779007790785,
+        1.0181065723254679
+      ],
+      [
+        1.041482121732416,
+        -1.8922731928471457
+      ],
+      [
+        1.9368344092345895,
+        0.06292111335021522
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_78",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        -1.6726967231282837,
+        -1.837450842127986
+      ],
+      [
+        -0.7245625517392247,
+        0.6948063094419203
+      ],
+      [
+        -0.837447931679121,
+        -0.9298140266635428
+      ]
+    ],
+    "right": [
+      [
+        -1.860953372898443,
+        1.4537483741860062
+      ],
+      [
+        0.8071269158393797,
+        -0.2420994742353786
+      ],
+      [
+        1.6577483098219146,
+        -0.2705270865188427
+      ]
+    ],
+    "expected": {
+      "exists": false,
+      "dimension": -1,
+      "measure": 0.0,
+      "overlap": 0.0
+    },
+    "status": "DISJOINT_CONFIRMED",
+    "exists": false,
+    "dimension": -1,
+    "measure": 0.0,
+    "overlap": 0.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 0,
+      "active_sets": 15
+    },
+    "intrinsic_measure": 0.0
+  },
+  {
+    "case": "random_triangles_79",
+    "reference": "independent exact polygon clipping",
+    "passed": true,
+    "left": [
+      [
+        0.5804247028749878,
+        0.10325419018380666
+      ],
+      [
+        -0.03096733996644785,
+        1.8778593391800182
+      ],
+      [
+        -0.9654715254951252,
+        -0.1091251098326147
+      ]
+    ],
+    "right": [
+      [
+        1.7361964526605926,
+        -0.4972206216256092
+      ],
+      [
+        -0.5658005171811369,
+        -1.938401854173967
+      ],
+      [
+        -0.9540082035873838,
+        0.685247316842378
+      ]
+    ],
+    "expected": {
+      "exists": true,
+      "dimension": 2,
+      "measure": 0.4169732092885865,
+      "overlap": 0.2902497967242443
+    },
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.4169732092885865,
+    "overlap": 0.2902497967242443,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 4,
+      "active_sets": 15,
+      "exact_overlap": "6315226198689564874790313301891774389128131347648675371601490547038196400075698008529134866439687269680414048391321502327/21757900504886245578002113652868149575619014716172031560255629243497295687512187014499827107802648111864715126070424342080"
+    },
+    "intrinsic_measure": 0.4169732092885865
+  },
+  {
+    "case": "degeneracy_height_0.0",
+    "passed": true,
+    "reference": "historical singular threshold and exact nonzero area",
+    "status": "DEGENERATE_SIMPLEX",
+    "exists": null,
+    "dimension": null,
+    "measure": null,
+    "overlap": null,
+    "diagnostics": {
+      "reason": "historical numerical admissibility threshold"
+    },
+    "intrinsic_measure": null
+  },
+  {
+    "case": "degeneracy_height_1e-12",
+    "passed": true,
+    "reference": "historical singular threshold and exact nonzero area",
+    "status": "DEGENERATE_SIMPLEX",
+    "exists": null,
+    "dimension": null,
+    "measure": null,
+    "overlap": null,
+    "diagnostics": {
+      "reason": "historical numerical admissibility threshold"
+    },
+    "intrinsic_measure": null
+  },
+  {
+    "case": "degeneracy_height_9e-11",
+    "passed": true,
+    "reference": "historical singular threshold and exact nonzero area",
+    "status": "DEGENERATE_SIMPLEX",
+    "exists": null,
+    "dimension": null,
+    "measure": null,
+    "overlap": null,
+    "diagnostics": {
+      "reason": "historical numerical admissibility threshold"
+    },
+    "intrinsic_measure": null
+  },
+  {
+    "case": "degeneracy_height_1.1e-10",
+    "passed": true,
+    "reference": "historical singular threshold and exact nonzero area",
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 5.5e-11,
+    "overlap": 1.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "1"
+    },
+    "intrinsic_measure": 5.5e-11
+  },
+  {
+    "case": "degeneracy_height_1e-08",
+    "passed": true,
+    "reference": "historical singular threshold and exact nonzero area",
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 5e-09,
+    "overlap": 1.0,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "1"
+    },
+    "intrinsic_measure": 5e-09
+  },
+  {
+    "case": "affine_binary64_scale_1e-06",
+    "passed": true,
+    "reference": "exact clipping of the actual encoded transformed inputs",
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 2.812495698870799e-13,
+    "overlap": 0.5625,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "9/16"
+    },
+    "intrinsic_measure": 2.812495698870799e-13
+  },
+  {
+    "case": "affine_binary64_scale_1.0",
+    "passed": true,
+    "reference": "exact clipping of the actual encoded transformed inputs",
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 0.28125000000008105,
+    "overlap": 0.5624999999998247,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "1902996923615367526983752874593718671217033363/3383105641983930235956444313478477896746553120"
+    },
+    "intrinsic_measure": 0.28125000000008105
+  },
+  {
+    "case": "affine_binary64_scale_1000000.0",
+    "passed": true,
+    "reference": "exact clipping of the actual encoded transformed inputs",
+    "status": "INTERSECTION_CONFIRMED",
+    "exists": true,
+    "dimension": 2,
+    "measure": 281250000000.00006,
+    "overlap": 0.5625000000000001,
+    "diagnostics": {
+      "method": "exact rational active-set enumeration",
+      "encoded_input": "binary64",
+      "vertices": 3,
+      "active_sets": 15,
+      "exact_overlap": "392005286692921203847068328441344207652445233283689464781144501263/696898287454082031927437333723758605308575270025933345792989151981"
+    },
+    "intrinsic_measure": 281250000000.00006
+  }
+]
