@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "policy": "frozen-synthetic-reference-v1",
+  "problem": "maf6",
+  "points": 11161,
+  "spec_sha256": "6cb38238165ba9789282c352eeff7ac3228687a2bb205f6530eae81b09b74bac",
+  "metric_definition": "4663032528bfd955e343efb87853432526930fdd06b08cf07fa6adc5cba1ca54",
+  "versions": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "pymoo": "0.6.2",
+    "moocore": "0.3.2"
+  },
+  "data_sha256": "e37f0e2a6c52c91ea5de73d0404bb7da93698df6f82ff819c600e5d059cf2dde",
+  "data_file": "reference-e37f0e2a6c52c91ea5de73d0404bb7da93698df6f82ff819c600e5d059cf2dde.npz",
+  "ideal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "nadir": [
+    0.6955638688809024,
+    0.6946752760033389,
+    1.3123560031644705,
+    4.216884812715628,
+    14.02350820099528,
+    57.35323065456059,
+    244.70690595763773,
+    1.0
+  ],
+  "FU": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "FN": [
+    0.6955638688809024,
+    0.6946752760033389,
+    1.3123560031644705,
+    4.216884812715628,
+    14.02350820099528,
+    57.35323065456059,
+    244.70690595763773,
+    1.0
+  ],
+  "hv_reference_normalized": [
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1
+  ],
+  "hv_reference_raw": [
+    0.7651202557689927,
+    0.7641428036036728,
+    1.4435916034809178,
+    4.638573293987192,
+    15.42585902109481,
+    63.088553720016655,
+    269.17759655340154,
+    1.1
+  ],
+  "evidence": {
+    "sampling_seed": 20261214,
+    "resolution_exponents": [
+      12,
+      14,
+      16
+    ],
+    "independent_of_campaign": true,
+    "optimizers_executed": false,
+    "reference_points_are_eight_original_objectives": true,
+    "reference_type": "independent_empirical_front_approximation",
+    "sampling": "scrambled Sobol attainable-image parameters restricted to f8<=1 for trigonometric cases by certified-pole domination, angular corners, distance-boundary strata, 33-level grid and 1025-point certified degenerate component; finite nondominance filter",
+    "limitations": "finite archive is internally nondominated; global nondominance/completeness and true nadir are not certified",
+    "nadir_status": "independent_empirical_estimate",
+    "analytic_front_description_complete": false,
+    "coverage_counterexample": {
+      "X": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "F": [
+        0.03047186011280539,
+        0.13350594225847634,
+        0.5999702584597563,
+        2.6962418671923385,
+        12.116800964540566,
+        54.45240925925355,
+        244.70690595763773,
+        0.0
+      ],
+      "degenerate_component_lower_bound": 0.125,
+      "rules_out_degenerate_component_completeness": true,
+      "argument": "f8=0 forces theta1=0 on g=0 arc, where f1=1/8, larger than witness f1",
+      "witness_global_nondominance_claimed": false
+    },
+    "feasible_global_upper_bounds": [
+      251.0,
+      251.0,
+      251.0,
+      251.0,
+      251.0,
+      251.0,
+      251.0,
+      251.0
+    ],
+    "high_resolution_feasible_points": 134209,
+    "high_resolution_nondominated_points": 11161,
+    "exact_mathematical_endpoint_encoding": "cos(pi/2)=0 at poles and the prescribed f8 construction target; verified against unchanged production within recorded residual",
+    "points": 11161,
+    "maximum_realizability_residual": 1.887379141862766e-15,
+    "duplicates": 0,
+    "finite_sample_dominated_points": 0,
+    "nearest_L1_minimum": 4.376168995386641e-06,
+    "nearest_L1_median": 0.01940807364419804,
+    "nearest_L1_maximum": 0.4305135927095548,
+    "hv_reference_strictly_dominated_by_all_reference_points": true,
+    "resolution_sensitivity_scope": "reference discretization within the fixed high-resolution archive; does not prove global convergence of the four empirical approximations",
+    "off_arc_stratum": "additional Sobol angular-corner interpolation samples satisfying the analytic off-arc improvement inequality, with 40 bisection steps and no model optimization; no completeness claim"
+  },
+  "reference_id": "69a9c619be8245cdcfe50be1159a7c453183f8259f3a18ff86c305006526ad42",
+  "preparation_costs": {
+    "ledger": {
+      "limit": 1000000,
+      "evaluations": 139395,
+      "individual_functions": 1115160,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.078125,
+      "ceiling": null,
+      "phases": {
+        "reference_high_resolution_verification": 134209,
+        "reference_coverage_counterexample": 1,
+        "reference_sensitivity_test_set": 5185
+      }
+    },
+    "cpu_seconds": 2.28125,
+    "wall_seconds": 2.3223337000017636,
+    "tests_and_statistics": "includes production verification and independent feasible sensitivity sets; no optimizers",
+    "prior_exploratory_preparation": {
+      "ledger": {
+        "limit": 1000000,
+        "evaluations": 72835,
+        "individual_functions": 582680,
+        "gradients": 0,
+        "solver_calls": 0,
+        "cpu_seconds": 0.03125,
+        "ceiling": null,
+        "phases": {
+          "reference_high_resolution_verification": 68673,
+          "reference_coverage_counterexample": 1,
+          "reference_sensitivity_test_set": 4161
+        }
+      },
+      "cpu_seconds": 0.625,
+      "wall_seconds": 0.634494400001131,
+      "tests_and_statistics": "includes production verification and independent feasible sensitivity sets; no optimizers",
+      "prior_exploratory_preparation": {
+        "ledger": {
+          "limit": 1000000,
+          "evaluations": 72835,
+          "individual_functions": 582680,
+          "gradients": 0,
+          "solver_calls": 0,
+          "cpu_seconds": 0.03125,
+          "ceiling": null,
+          "phases": {
+            "reference_high_resolution_verification": 68673,
+            "reference_coverage_counterexample": 1,
+            "reference_sensitivity_test_set": 4161
+          }
+        },
+        "cpu_seconds": 0.46875,
+        "wall_seconds": 0.4776467000046978,
+        "tests_and_statistics": "includes production verification and independent feasible sensitivity sets; no optimizers"
+      }
+    }
+  },
+  "record_sha256": "f8373c0c550ed190ecb0b2c2e21507f68dd4d43f61637cbaa2310c4982bb4d76"
+}

@@ -53,4 +53,18 @@ payoff_policy: geometric-payoff-selection-v2
 frozen_payoff_store: data/payoffs/geometric-payoff-selection-v2-dtlz7-wfg4
 shared_preparation_accounting: instrumented_unallocated_campaign_blocked
 references_outside_run_budget: true
-campaign_plan: reports/validation/benchmark_extension/campaign_plan.csv
+campaign_plan: reports/validation/references_and_metrics/campaign_plan.csv
+active_instances:
+- dtlz2
+- dtlz5
+- dtlz6
+- wfg3
+- maf6
+- maf8
+- maf9
+- maf13
+- dtlz7
+- wfg4
+temporarily_excluded_instances:
+- turning
+metric_reference_store: data/references/frozen/reference-metrics-v1

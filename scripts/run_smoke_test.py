@@ -2,6 +2,8 @@
 
 import json
 import os
+
+import yaml
 from datetime import datetime, timezone
 
 for variable in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
@@ -15,7 +17,8 @@ from dse.runner import run
 if __name__ == "__main__":
     destination = ROOT / "results/pilot" / datetime.now(timezone.utc).strftime("smoke_%Y%m%dT%H%M%S%fZ")
     names = ["smoke_test", "smoke_nsgaiii", "smoke_moead", "smoke_nbi"]
-    if DATA.exists():
+    active = yaml.safe_load((ROOT / "configs/benchmarks.yaml").read_text())["instances"]
+    if "turning" in active and DATA.exists():
         names.append("smoke_dse")
     summaries = []
     for name in names:

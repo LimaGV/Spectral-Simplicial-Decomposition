@@ -1,0 +1,13 @@
+{
+  "benchmark_and_payoff_kernel_files_unchanged": true,
+  "changed_protected_files": [],
+  "synthetic_payoffs_exactly_preserved": 10,
+  "inactive_industrial_payoff_exactly_preserved": true,
+  "legacy_reference_files_preserved": 2,
+  "readiness_unchanged": true,
+  "industrial_model_queries": 0,
+  "TOPSIS_executed": false,
+  "campaign_executed": false,
+  "results_final_empty": true,
+  "historical_archive": "2877 historical files not touched; no previous audits repeated"
+}

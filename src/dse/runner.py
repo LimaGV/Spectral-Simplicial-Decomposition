@@ -16,6 +16,7 @@ from .checkpoint import atomic_json, fingerprint, load, save
 from .environment import ROOT, capture, code_hash
 from .geometry import select_cover
 from .metrics import indicators, nondominated
+from .reference_store import DEFAULT_REFERENCE_STORE, load_reference
 from .nbi import solve
 from .optimizers import evolve, make_optimizer
 from .payoff_candidates import HISTORICAL_POLICY, POLICY
@@ -50,6 +51,10 @@ def read_config(path, overrides=None):
         config.setdefault("payoff_store", DEFAULT_STORE)
         if config["budget"] < 8:
             raise ValueError("Frozen payoff verification requires eight queries")
+    active = yaml.safe_load((ROOT / "configs/benchmarks.yaml").read_text())["instances"]
+    if config["problem"] not in active:
+        raise ValueError("Problem is temporarily inactive in the current study")
+    config.setdefault("metric_reference_store", DEFAULT_REFERENCE_STORE)
     return config, spec
 
 
@@ -88,7 +93,9 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
         store = Path(config["payoff_store"])
         frozen = load_selected(store if store.is_absolute() else ROOT / store, config["problem"], spec)
         frozen_load_wall, frozen_load_cpu = perf_counter() - load_started, process_time() - load_cpu
-    reference_path = ROOT / spec["reference_file"] if spec.get("reference_file") else None
+    metric_reference, reference_path = None, None
+    if config.get("compute_metrics", True):
+        metric_reference, reference_path = load_reference(config["problem"], spec, config["metric_reference_store"])
     reference_sha = None
     if reference_path and reference_path.exists():
         import hashlib
@@ -99,6 +106,7 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
     identity = fingerprint({"config": config, "spec": spec, "code": code_hash(),
                             "packages": provenance["all_packages"], "python": provenance["python"],
                             "reference_sha256": reference_sha, "data_sha256": data_sha,
+                            "metric_reference_record": metric_reference["record_sha256"] if metric_reference else None,
                             "selected_payoff": frozen["record_sha256"] if frozen else None})
     if (output / "result.json").exists():
         result = json.loads((output / "result.json").read_text())
@@ -240,9 +248,12 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
         metrics = dict(igd_plus=None, hypervolume=None, spacing=None, gain_entropy=None)
         if config.get("compute_metrics", True) and reference_path and reference_path.exists():
             with np.load(reference_path, allow_pickle=False) as ref:
-                metrics = indicators(nd_f, ref["F"], ref["ideal"], ref["nadir"], np.full(8, 1.1))
+                metrics = indicators(nd_f, ref["F"], metric_reference["ideal"], metric_reference["nadir"], metric_reference["hv_reference_normalized"])
         spectrum = state["spectrum"]
-        result = {"identity": identity, "problem": config["problem"], "algorithm": config["algorithm"],
+        result = {"metric_reference_id": metric_reference["reference_id"] if metric_reference else None,
+                  "metric_reference_record": metric_reference["record_sha256"] if metric_reference else None,
+                  "metric_normalization": {k: metric_reference[k] for k in ("ideal", "nadir", "hv_reference_normalized")} if metric_reference else None,
+                  "identity": identity, "problem": config["problem"], "algorithm": config["algorithm"],
                   "condition": config["condition"], "seed": config["seed"], "mode": config["mode"],
                   "n_objectives": 8, "n_variables": spec["n_variables"],
                   "effective_rank": spectrum.effective_rank if spectrum else None,

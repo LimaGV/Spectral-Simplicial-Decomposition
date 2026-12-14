@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "policy": "frozen-synthetic-reference-v1",
+  "problem": "dtlz6",
+  "points": 16384,
+  "spec_sha256": "f5ed072d6523326d8367a863d7d66b69a74a723b8e15a0f5bafa7793970e04a2",
+  "metric_definition": "4663032528bfd955e343efb87853432526930fdd06b08cf07fa6adc5cba1ca54",
+  "versions": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "pymoo": "0.6.2",
+    "moocore": "0.3.2"
+  },
+  "data_sha256": "eeae633ea3e8c9cabd4709d282bec84b9f6e73b651e35419ad39bb9e3143df1b",
+  "data_file": "reference-eeae633ea3e8c9cabd4709d282bec84b9f6e73b651e35419ad39bb9e3143df1b.npz",
+  "ideal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "nadir": [
+    0.7747848046585732,
+    0.7747848046585734,
+    10.860578575658689,
+    10.888320769065063,
+    10.91613382695528,
+    10.94401793034513,
+    10.971973260712788,
+    1.0
+  ],
+  "FU": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "FN": [
+    0.7747848046585732,
+    0.7747848046585734,
+    10.860578575658689,
+    10.888320769065063,
+    10.91613382695528,
+    10.94401793034513,
+    10.971973260712788,
+    1.0
+  ],
+  "hv_reference_normalized": [
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1
+  ],
+  "hv_reference_raw": [
+    0.8522632851244306,
+    0.8522632851244307,
+    11.946636433224558,
+    11.97715284597157,
+    12.007747209650809,
+    12.038419723379644,
+    12.069170586784068,
+    1.1
+  ],
+  "evidence": {
+    "sampling_seed": 20261214,
+    "resolution_exponents": [
+      12,
+      14,
+      16
+    ],
+    "independent_of_campaign": true,
+    "optimizers_executed": false,
+    "reference_points_are_eight_original_objectives": true,
+    "reference_type": "independent_empirical_front_approximation",
+    "sampling": "scrambled Sobol attainable-image parameters restricted to f8<=1 for trigonometric cases by certified-pole domination, angular corners, distance-boundary strata, 33-level grid and 1025-point certified degenerate component; finite nondominance filter",
+    "limitations": "finite archive is internally nondominated; global nondominance/completeness and true nadir are not certified",
+    "nadir_status": "independent_empirical_estimate",
+    "coverage_counterexample": {
+      "X": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "F": [
+        1.4499782257751632e-06,
+        2.0273344641459577e-05,
+        0.00028418246091830397,
+        0.003983539594568304,
+        0.05583943375750857,
+        0.7827316105030684,
+        10.971973260712788,
+        0.0
+      ],
+      "degenerate_component_lower_bound": 0.125,
+      "rules_out_degenerate_component_completeness": true,
+      "argument": "f8=0 forces theta1=0 on g=0 arc, where f1=1/8, larger than witness f1",
+      "witness_global_nondominance_claimed": false
+    },
+    "feasible_global_upper_bounds": [
+      11.0,
+      11.0,
+      11.0,
+      11.0,
+      11.0,
+      11.0,
+      11.0,
+      11.0
+    ],
+    "high_resolution_feasible_points": 68673,
+    "high_resolution_nondominated_points": 36849,
+    "exact_mathematical_endpoint_encoding": "cos(pi/2)=0 at poles and the prescribed f8 construction target; verified against unchanged production within recorded residual",
+    "points": 16384,
+    "maximum_realizability_residual": 5.551115123125783e-16,
+    "duplicates": 0,
+    "finite_sample_dominated_points": 0,
+    "nearest_L1_minimum": 4.908667674081361e-06,
+    "nearest_L1_median": 0.005844351559286312,
+    "nearest_L1_maximum": 0.8288949931761024,
+    "hv_reference_strictly_dominated_by_all_reference_points": true,
+    "resolution_sensitivity_scope": "reference discretization within the fixed high-resolution archive; does not prove global convergence of the four empirical approximations",
+    "analytic_front_description_complete": false
+  },
+  "reference_id": "55f868faa362f31c1b31092198cd99c779bd76532f0581fa859872d645efa25a",
+  "preparation_costs": {
+    "ledger": {
+      "limit": 1000000,
+      "evaluations": 72835,
+      "individual_functions": 582680,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.0625,
+      "ceiling": null,
+      "phases": {
+        "reference_high_resolution_verification": 68673,
+        "reference_coverage_counterexample": 1,
+        "reference_sensitivity_test_set": 4161
+      }
+    },
+    "cpu_seconds": 2.65625,
+    "wall_seconds": 2.6892449999941164,
+    "tests_and_statistics": "includes production verification and independent feasible sensitivity sets; no optimizers",
+    "prior_exploratory_preparation": {
+      "ledger": {
+        "limit": 1000000,
+        "evaluations": 72835,
+        "individual_functions": 582680,
+        "gradients": 0,
+        "solver_calls": 0,
+        "cpu_seconds": 0.078125,
+        "ceiling": null,
+        "phases": {
+          "reference_high_resolution_verification": 68673,
+          "reference_coverage_counterexample": 1,
+          "reference_sensitivity_test_set": 4161
+        }
+      },
+      "cpu_seconds": 1.375,
+      "wall_seconds": 1.3787862000026507,
+      "tests_and_statistics": "includes production verification and independent feasible sensitivity sets; no optimizers"
+    }
+  },
+  "record_sha256": "cc5472d6b3acf72a7250fa309c3e4f1c2fd8db878333e1d04c9bd3a393f24a3c"
+}

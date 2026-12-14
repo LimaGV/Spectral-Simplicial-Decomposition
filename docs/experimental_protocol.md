@@ -28,7 +28,7 @@ Required: NSGA-II, NSGA-III, MOEA/D-Tchebycheff and NBI, each in Full and DSE. B
 
 MOLA is conditional, disabled and not implemented in the active Python package. The author-maintained MATLAB distribution and original publication were located, but source/publication correspondence, license terms and independent numerical tests are not yet established for a reusable Python adapter.
 
-The prepared local campaign plan contains 2,002 **disabled** jobs: 1,980 stochastic jobs (11 instances x 3 algorithms x 2 conditions x 30 seeds) and 22 deterministic NBI jobs. A seed is retained as provenance for each deterministic NBI job; it does not create stochastic replications. `configs/campaign_template.yaml` is a non-runnable-by-default example behind all readiness gates. Generating the matrix performs no objective evaluations.
+The prepared local campaign plan contains 1,820 **disabled** jobs: 1,800 stochastic jobs (10 active synthetic instances x 3 algorithms x 2 conditions x 30 seeds) and 20 deterministic NBI jobs. A seed is retained as provenance for each deterministic NBI job; it does not create stochastic replications. `configs/campaign_template.yaml` is a non-runnable-by-default example behind all readiness gates. Generating the matrix performs no objective evaluations.
 
 For stochastic methods use exactly 30 newly generated seeds in `configs/experiment.yaml`, paired across conditions. The preparatory generator's fixed seed is 20261202. It checks disjointness against every historical CSV field with `seed` in its name and the historical pilot/final configuration. The local seed audit records the scanned values. Auxiliary direction/reference seeds are distinct roles, not extra campaign replicates. NBI is deterministic for a fixed lattice and initialization; duplicating it over 30 seeds must not be presented as independent stochastic evidence.
 
@@ -48,10 +48,12 @@ NBI's finite lattice can finish below the ceiling; this is visible in the result
 
 ## Indicators and inference
 
-Primary indicators: IGD+ and HV on a fixed common normalization per instance. The active metric implementation uses **exact moocore HV** and records its estimator/reference vector. Large exact eight-dimensional HV calculations may be costly; no unlabelled approximation is substituted. Reference sets and normalization for all eleven instances are not yet frozen. Existing smoke references are explicitly marked smoke-only.
+Primary indicators: IGD+ and HV on a fixed common normalization per instance. The active metric implementation uses **exact moocore HV** and records its estimator/reference vector. Large exact eight-dimensional HV calculations may be costly; no unlabelled approximation is substituted. The ten active synthetic instances share fixed frozen reference records and normalization. Four empirical-reference limitations retain the scientific readiness block. Original smoke references are preserved separately.
 
 Diagnostics: Manhattan nearest-neighbor spacing (sample standard deviation; undefined for fewer than two points) and normalized Shannon entropy of objective gains. Gain G_j = clip((y_j-FN_j)/(FU_j-FN_j),0,1); p_j=G_j/sum G. Entropy is -sum(p log p)/log(m). Zero total gain gives zero. Coincident extremes contribute zero gain while retaining m in the denominator. Entropy measures balance of gains across responses, not spatial frontier diversity.
 
 TOPSIS is exclusive to turning, initially with equal weights and fixed utopia/nadir range normalization. It must not rank algorithms across benchmarks. Current implementation exposes the metric; an applied decision table requires frozen physical references and is not yet produced.
 
 Report counts, convergence/degeneracy, feasible/non-dominated solutions and missing indicators openly. Historical Wilcoxon/Holm analyses remain in the archive; they do not constitute a new analysis plan or new evidence under this protocol. A confirmatory inference plan should be frozen with final references before executing or inspecting the new campaign.
+
+Turning is temporarily excluded from the active study and all current executions, while its general registration, configuration, data and frozen payoff are preserved. References and parameters for the ten synthetic instances are fixed by `frozen-synthetic-reference-v1`. Approximation limits for DTLZ5/6, WFG3 and MaF6 are explicit; shared-cost and NBI blockers remain. See [reference validation](../reports/validation/references_and_metrics/summary.md).

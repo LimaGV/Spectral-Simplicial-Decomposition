@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "policy": "frozen-synthetic-reference-v1",
+  "problem": "maf9",
+  "points": 17409,
+  "spec_sha256": "81ee885f9deca397dfcb19ef3137203f26ca547f88655533dcfefb2193f4c88a",
+  "metric_definition": "4663032528bfd955e343efb87853432526930fdd06b08cf07fa6adc5cba1ca54",
+  "versions": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "pymoo": "0.6.2",
+    "moocore": "0.3.2"
+  },
+  "data_sha256": "b5db604cb6558fbf2d24fae69c3995162bd4c4210748bcd0e5c2f9b3d39b8e3b",
+  "data_file": "reference-b5db604cb6558fbf2d24fae69c3995162bd4c4210748bcd0e5c2f9b3d39b8e3b.npz",
+  "ideal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "nadir": [
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735
+  ],
+  "FU": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "FN": [
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735,
+    1.8477590650225735
+  ],
+  "hv_reference_normalized": [
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1
+  ],
+  "hv_reference_raw": [
+    2.032534971524831,
+    2.032534971524831,
+    2.032534971524831,
+    2.032534971524831,
+    2.032534971524831,
+    2.032534971524831,
+    2.032534971524831,
+    2.032534971524831
+  ],
+  "evidence": {
+    "sampling_seed": 20261214,
+    "resolution_exponents": [
+      12,
+      14,
+      16
+    ],
+    "independent_of_campaign": true,
+    "optimizers_executed": false,
+    "reference_points_are_eight_original_objectives": true,
+    "reference_type": "sample_of_known_analytic_front",
+    "nadir_status": "analytic",
+    "limitations": "finite discretization of the known front, not an enumeration of a continuum",
+    "sampling": "equal-area triangle strata over the regular octagon, explicit edges and vertices",
+    "points": 17409,
+    "maximum_realizability_residual": 0.0,
+    "duplicates": 0,
+    "finite_sample_dominated_points": 0,
+    "nearest_L1_minimum": 0.0031369187168571178,
+    "nearest_L1_median": 0.022422723408883585,
+    "nearest_L1_maximum": 0.042748940422971976,
+    "hv_reference_strictly_dominated_by_all_reference_points": true,
+    "pareto_region_source": "canonical MaF9 polygon with the already-validated infeasible-region semantics; no domain modification",
+    "resolution_sensitivity_scope": "reference discretization within the fixed high-resolution archive; does not prove global convergence of the four empirical approximations",
+    "analytic_front_description_complete": true
+  },
+  "reference_id": "6e97db6b459debfa5d3edfd2b91859f0fec46b4952e18d040f06e2b9de908559",
+  "preparation_costs": {
+    "ledger": {
+      "limit": 1000000,
+      "evaluations": 86019,
+      "individual_functions": 688152,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.390625,
+      "ceiling": null,
+      "phases": {
+        "reference_high_resolution_verification": 66561,
+        "reference_selected_resolution_verification": 17409,
+        "reference_sensitivity_test_set": 2049
+      }
+    },
+    "cpu_seconds": 2.3125,
+    "wall_seconds": 2.3262380000014673,
+    "tests_and_statistics": "includes production verification and independent feasible sensitivity sets; no optimizers"
+  },
+  "record_sha256": "6a3c5abcd91542ed18347732e6f61fe08ab5ae5054a67585e3ff8d6512037a84"
+}

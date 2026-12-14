@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "policy": "frozen-synthetic-reference-v1",
+  "problem": "dtlz2",
+  "points": 16392,
+  "spec_sha256": "af3c2c1d10628325b69699b962e8f50ffdaeaeab6cfb7e9cc34711e977abf2c6",
+  "metric_definition": "4663032528bfd955e343efb87853432526930fdd06b08cf07fa6adc5cba1ca54",
+  "versions": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "pymoo": "0.6.2",
+    "moocore": "0.3.2"
+  },
+  "data_sha256": "d95c2e7071693baa7543a8e44d91e52e32510aba3c9934d1c3a059037720f0d0",
+  "data_file": "reference-d95c2e7071693baa7543a8e44d91e52e32510aba3c9934d1c3a059037720f0d0.npz",
+  "ideal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "nadir": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "FU": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "FN": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "hv_reference_normalized": [
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1
+  ],
+  "hv_reference_raw": [
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1
+  ],
+  "evidence": {
+    "sampling_seed": 20261214,
+    "resolution_exponents": [
+      12,
+      14,
+      16
+    ],
+    "independent_of_campaign": true,
+    "optimizers_executed": false,
+    "reference_points_are_eight_original_objectives": true,
+    "reference_type": "sample_of_known_analytic_front",
+    "nadir_status": "analytic",
+    "limitations": "finite discretization of the known front, not an enumeration of a continuum",
+    "sampling": "uniform sphere direction by normalized absolute standard normals plus analytical extrema",
+    "points": 16392,
+    "maximum_realizability_residual": 4.440892098500626e-16,
+    "duplicates": 0,
+    "finite_sample_dominated_points": 0,
+    "nearest_L1_minimum": 0.08777484355585646,
+    "nearest_L1_median": 0.3381039787652915,
+    "nearest_L1_maximum": 0.7476867849664582,
+    "hv_reference_strictly_dominated_by_all_reference_points": true,
+    "resolution_sensitivity_scope": "reference discretization within the fixed high-resolution archive; does not prove global convergence of the four empirical approximations",
+    "analytic_front_description_complete": true
+  },
+  "reference_id": "37a365c994ffecdd6b869f036e71c6625e5872cdf94e681a547ae4addfbc6c28",
+  "preparation_costs": {
+    "ledger": {
+      "limit": 1000000,
+      "evaluations": 82968,
+      "individual_functions": 663744,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.046875,
+      "ceiling": null,
+      "phases": {
+        "reference_high_resolution_verification": 65544,
+        "reference_selected_resolution_verification": 16392,
+        "reference_sensitivity_test_set": 1032
+      }
+    },
+    "cpu_seconds": 1.984375,
+    "wall_seconds": 2.076102799997898,
+    "tests_and_statistics": "includes production verification and independent feasible sensitivity sets; no optimizers"
+  },
+  "record_sha256": "e7d444bf4fa3705035c1a18c1fae7a955bfc3f4b2885da50aae57f7ecba6bfda"
+}

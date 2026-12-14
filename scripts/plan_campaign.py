@@ -9,7 +9,8 @@ from dse.environment import ROOT
 from dse.problems import NAMES
 
 
-def campaign_rows(protocol, names=NAMES):
+def campaign_rows(protocol, names=None):
+    names = protocol["active_instances"] if names is None else names
     rows = []
     for instance in sorted(names):
         for algorithm in protocol["algorithms"]:
@@ -25,11 +26,11 @@ def campaign_rows(protocol, names=NAMES):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", default="reports/validation/benchmark_extension/campaign_plan.csv")
+    parser.add_argument("--output", default="reports/validation/references_and_metrics/campaign_plan.csv")
     args = parser.parse_args()
     protocol = yaml.safe_load((ROOT / "configs/experiment.yaml").read_text())
     configured = yaml.safe_load((ROOT / "configs/benchmarks.yaml").read_text())["instances"]
-    if set(configured) != set(NAMES):
+    if not set(configured) <= set(NAMES) or set(configured) != set(protocol["active_instances"]):
         raise ValueError("Benchmark manifest differs from supported instances")
     rows = campaign_rows(protocol, configured)
     destination = ROOT / args.output

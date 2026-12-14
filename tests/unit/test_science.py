@@ -135,6 +135,10 @@ def test_metrics_against_hand_values_and_independent_igd():
     np.testing.assert_allclose(gain_entropy([[.5, .5], [1., 1.], [0., 1.]], [0., 0.], [1., 1.]),
                                [1., 0., 0.])
     assert gain_entropy(np.array([4., 4.]), [4., 4.], [4., 4.]) == 0
+
+
+def test_historical_topsis_definition():
+    f = np.array([[.2, .5], [.5, .2]])
     np.testing.assert_allclose(topsis([[0., 0.], [.5, .5], [1., 1.]], [0., 0.], [1., 1.],
                                      problem="turning"), [1., .5, 0.])
     with pytest.raises(ValueError):

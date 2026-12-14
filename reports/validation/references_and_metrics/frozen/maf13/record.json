@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "policy": "frozen-synthetic-reference-v1",
+  "problem": "maf13",
+  "points": 16388,
+  "spec_sha256": "a8b2fdfa4a4bba8459bad8f0391641c27c3e0d5cd7cfd686323b2441d92984b6",
+  "metric_definition": "4663032528bfd955e343efb87853432526930fdd06b08cf07fa6adc5cba1ca54",
+  "versions": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "pymoo": "0.6.2",
+    "moocore": "0.3.2"
+  },
+  "data_sha256": "ddf889b94efca811af463ba027e2c5a72aca8df697b483e1373ca83175cfe742",
+  "data_file": "reference-ddf889b94efca811af463ba027e2c5a72aca8df697b483e1373ca83175cfe742.npz",
+  "ideal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0625,
+    0.0625,
+    0.0625,
+    0.0625,
+    0.0625
+  ],
+  "nadir": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "FU": [
+    0.0,
+    0.0,
+    0.0,
+    0.0625,
+    0.0625,
+    0.0625,
+    0.0625,
+    0.0625
+  ],
+  "FN": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "hv_reference_normalized": [
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1
+  ],
+  "hv_reference_raw": [
+    1.1,
+    1.1,
+    1.1,
+    1.09375,
+    1.09375,
+    1.09375,
+    1.09375,
+    1.09375
+  ],
+  "evidence": {
+    "sampling_seed": 20261214,
+    "resolution_exponents": [
+      12,
+      14,
+      16
+    ],
+    "independent_of_campaign": true,
+    "optimizers_executed": false,
+    "reference_points_are_eight_original_objectives": true,
+    "reference_type": "sample_of_known_analytic_front",
+    "nadir_status": "analytic",
+    "limitations": "finite discretization of the known front, not an enumeration of a continuum",
+    "sampling": "uniform sphere direction by normalized absolute standard normals plus analytical extrema",
+    "points": 16388,
+    "maximum_realizability_residual": 6.85649453879833e-15,
+    "duplicates": 0,
+    "finite_sample_dominated_points": 0,
+    "nearest_L1_minimum": 3.179355958630309e-05,
+    "nearest_L1_median": 0.015208779312886084,
+    "nearest_L1_maximum": 0.08211046750626576,
+    "hv_reference_strictly_dominated_by_all_reference_points": true,
+    "embedding_proof": "residual-zero replacement dominates all residual-positive decisions; first three coordinates fill S\u00b2_+ and last five equal u\u00b2+v^10+w^10; ideal extras=1/16, nadir extras=1",
+    "resolution_sensitivity_scope": "reference discretization within the fixed high-resolution archive; does not prove global convergence of the four empirical approximations",
+    "analytic_front_description_complete": true
+  },
+  "reference_id": "5e5a7f0a769009dcab98eb4a08ac4859f50c3cafe89003be4f84a938921ea457",
+  "preparation_costs": {
+    "ledger": {
+      "limit": 1000000,
+      "evaluations": 82956,
+      "individual_functions": 663648,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.015625,
+      "ceiling": null,
+      "phases": {
+        "reference_high_resolution_verification": 65540,
+        "reference_selected_resolution_verification": 16388,
+        "reference_sensitivity_test_set": 1028
+      }
+    },
+    "cpu_seconds": 1.5,
+    "wall_seconds": 1.5388457000008202,
+    "tests_and_statistics": "includes production verification and independent feasible sensitivity sets; no optimizers"
+  },
+  "record_sha256": "55d519069f2aedf117b769987877bab8958d9bb10db31cc855d21bd6e14d6bc4"
+}

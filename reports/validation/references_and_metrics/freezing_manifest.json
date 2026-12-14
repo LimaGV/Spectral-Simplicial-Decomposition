@@ -1,0 +1,77 @@
+{
+  "instances": [
+    {
+      "instance": "dtlz2",
+      "reference_id": "37a365c994ffecdd6b869f036e71c6625e5872cdf94e681a547ae4addfbc6c28",
+      "model_queries": 0,
+      "cpu_seconds": 0.15625,
+      "wall_seconds": 0.18227249999472406
+    },
+    {
+      "instance": "dtlz5",
+      "reference_id": "bbd9b7f32e622897c4b219473ec8808d01b57d90cd4ca40e2f02fe6b21e45b98",
+      "model_queries": 0,
+      "cpu_seconds": 0.375,
+      "wall_seconds": 0.3884213000055752
+    },
+    {
+      "instance": "dtlz6",
+      "reference_id": "55f868faa362f31c1b31092198cd99c779bd76532f0581fa859872d645efa25a",
+      "model_queries": 0,
+      "cpu_seconds": 0.390625,
+      "wall_seconds": 0.42737299999862444
+    },
+    {
+      "instance": "wfg3",
+      "reference_id": "57e601944b3af80591c2b3c4c3c27a143fbb1c5001a78b30c7452988c44bfe79",
+      "model_queries": 0,
+      "cpu_seconds": 1.3125,
+      "wall_seconds": 1.35229590000381
+    },
+    {
+      "instance": "maf6",
+      "reference_id": "69a9c619be8245cdcfe50be1159a7c453183f8259f3a18ff86c305006526ad42",
+      "model_queries": 0,
+      "cpu_seconds": 0.140625,
+      "wall_seconds": 0.19406689999595983
+    },
+    {
+      "instance": "maf8",
+      "reference_id": "019fa8eccdf8d29fc81e201705280fadf45e930e77b522d1eb60a12e05841399",
+      "model_queries": 0,
+      "cpu_seconds": 0.203125,
+      "wall_seconds": 0.2369126999983564
+    },
+    {
+      "instance": "maf9",
+      "reference_id": "6e97db6b459debfa5d3edfd2b91859f0fec46b4952e18d040f06e2b9de908559",
+      "model_queries": 0,
+      "cpu_seconds": 0.203125,
+      "wall_seconds": 0.22016330000042217
+    },
+    {
+      "instance": "maf13",
+      "reference_id": "5e5a7f0a769009dcab98eb4a08ac4859f50c3cafe89003be4f84a938921ea457",
+      "model_queries": 0,
+      "cpu_seconds": 0.0625,
+      "wall_seconds": 0.1059053999997559
+    },
+    {
+      "instance": "dtlz7",
+      "reference_id": "5fc1f7f5db3ad6b7ac72fb60e083ea3f59fad96dbcd1e876475ce18288c6ba06",
+      "model_queries": 0,
+      "cpu_seconds": 0.1875,
+      "wall_seconds": 0.20910929999809014
+    },
+    {
+      "instance": "wfg4",
+      "reference_id": "e986249f426f707da6b2cb66dff22dd7b8ef7fc7641dde9036078a3841c405b2",
+      "model_queries": 0,
+      "cpu_seconds": 0.140625,
+      "wall_seconds": 0.17684899999585468
+    }
+  ],
+  "model_queries": 0,
+  "cpu_seconds": 3.171875,
+  "wall_seconds": 3.4936304000002565
+}
