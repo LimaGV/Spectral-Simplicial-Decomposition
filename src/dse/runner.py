@@ -60,6 +60,8 @@ def campaign_gate(config, allow_campaign=False):
         raise RuntimeError("Final campaign disabled: shared payoff preparation allocation is unresolved")
     protocol = yaml.safe_load((ROOT / "configs/experiment.yaml").read_text())
     readiness = json.loads((ROOT / "configs/readiness.json").read_text())
+    if config.get("payoff_policy") != protocol.get("payoff_policy", HISTORICAL_POLICY):
+        raise RuntimeError("Final campaign disabled: payoff policy differs from the frozen study protocol")
     if not allow_campaign or not protocol["campaign_enabled"] or not readiness["ready"]:
         raise RuntimeError("Final campaign disabled: " + "; ".join(readiness["blockers"]))
     if config["budget"] != 50000 or config["seed"] not in protocol["new_seeds"]:

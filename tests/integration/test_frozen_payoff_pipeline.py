@@ -152,6 +152,14 @@ def test_campaign_stays_blocked_even_if_general_readiness_is_bypassed():
             campaign_gate({"mode": "campaign", "payoff_policy": POLICY}, True)
 
 
+def test_legacy_policy_cannot_bypass_new_campaign_protocol_even_with_ready_flags():
+    protocol = {"campaign_enabled": True, "payoff_policy": POLICY, "new_seeds": [1]}
+    with patch("dse.runner.yaml.safe_load", return_value=protocol), \
+            patch("dse.runner.json.loads", return_value={"ready": True, "blockers": []}):
+        with pytest.raises(RuntimeError, match="payoff policy differs"):
+            campaign_gate({"mode": "campaign", "payoff_policy": HISTORICAL_POLICY, "budget": 50000, "seed": 1}, True)
+
+
 def test_historical_policy_remains_explicit_for_legacy_smoke_configs(tmp_path):
     cfg, _ = read_config(ROOT / "configs/smoke_test.yaml")
     assert cfg["payoff_policy"] == HISTORICAL_POLICY

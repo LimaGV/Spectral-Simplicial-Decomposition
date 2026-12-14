@@ -34,6 +34,6 @@ A checagem algébrica NBI encontrou 9 CHIMs degenerados em 49 contextos. Em MaF6
 
 MaF13 conserva cinco linhas coincidentes obrigatórias, pois f4..f8 têm um único minimizador comum. Como restam só três outras linhas, há no máximo quatro posições distintas e d<=3. Um simplexo não degenerado contém no máximo uma dessas cinco etiquetas; há no máximo C(3,d)<=3 geometrias de células que contêm essa posição. Cobrir as cinco etiquetas força uma repetição geométrica e Ω máxima=1. O polo comum de f2/f3 permite d=1, caso analítico adicional validado.
 
-Testes: 190 executados, 190 aprovados, 0 falhos e 0 ignorados. A CI portável é verificada após o envio da branch; a preparação completa registrada foi executada no Windows com os dados locais.
+Testes: 191 executados, 191 aprovados, 0 falhos e 0 ignorados. A CI portável é verificada após o envio da branch; a preparação completa registrada foi executada no Windows com os dados locais.
 
 Pendências: decidir e revisar a alocação da preparação compartilhada no orçamento por execução; congelar referências/normalização; resolver as pendências NBI. A busca é finita e não prova otimalidade sobre todas as payoffs admissíveis. O critério geométrico não garante qualidade dos otimizadores, e famílias sensíveis a arredondamentos exigem o uso do registro congelado. A campanha permanece desativada, results/final vazio e main sem merge automático.
