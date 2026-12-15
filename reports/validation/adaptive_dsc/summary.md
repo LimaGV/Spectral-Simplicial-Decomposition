@@ -25,7 +25,7 @@ DTLZ5 e WFG3 continuam com referências empíricas de completude/nadir não cert
 
 ## Validação final
 
-327 testes aprovados, 59 excluídos conforme escopo, zero falhas. Os nove pares de identidade Full/DSC passaram com população 48, 96 consultas por condição e métricas desativadas: DTLZ1/2 e WFG4 × NSGA-II/III e MOEA/D. [Recibos e hashes](trajectory_identity.json).
+330 testes aprovados, 59 excluídos conforme escopo, zero falhas. Os nove pares de identidade Full/DSC passaram com população 48, 96 consultas por condição e métricas desativadas: DTLZ1/2 e WFG4 × NSGA-II/III e MOEA/D. [Recibos e hashes](trajectory_identity.json).
 
 Os 8207 arquivos históricos protegidos mantiveram os mesmos hashes; `results/final` continua vazio. As 30 sementes definitivas foram preservadas na mesma ordem. [Preservação](preservation.json).
 

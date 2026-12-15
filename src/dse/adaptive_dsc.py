@@ -26,7 +26,7 @@ from .spectral import decompose
 POLICY = "adaptive-dsc-maximin-v1"
 ACTIVE = ("dtlz1", "dtlz2", "dtlz5", "wfg3", "wfg4", "maf8", "maf9", "maf13")
 ALGORITHMS = ("NSGA-II", "NSGA-III", "MOEA/D")
-DEFAULT_STORE = "reports/validation/adaptive_dsc/frozen_payoffs"
+DEFAULT_STORE = "reports/validation/adaptive_dsc/frozen_payoffs/portable-v1"
 TIE_POLICY = "certified-zero-residual-nearest-shape-center-then-lexicographic-v1"
 KERNELS = (
     "adaptive_dsc.py",
@@ -120,7 +120,10 @@ def certify(name, problem, objective, x, f):
         )
         proof = "zero minimum forces distance=0; f7 or f8 then forces t1 endpoint; full vector unique on that minimum"
     elif name == "maf8":
-        member = bool(np.array_equal(x, problem.vertices[objective]))
+        # Serialized sin/cos coordinates differ by a few ulps across libm
+        # implementations. This matches the analytic vertex encoding only;
+        # generation still uses the exact canonical vertex, never perturbations.
+        member = bool(np.allclose(x, problem.vertices[objective], atol=2e-14, rtol=0))
         proof = "nonnegative vertex distance; zero fixes unique decision, hence globally efficient"
     elif name == "maf9":
         a, b = problem.vertices[objective], problem.vertices[(objective + 1) % 8]

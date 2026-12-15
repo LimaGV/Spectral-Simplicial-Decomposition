@@ -1,6 +1,7 @@
 """Attach validation receipts to the prepared study without any model queries."""
 
 import json
+import hashlib
 from xml.etree import ElementTree
 
 import yaml
@@ -152,8 +153,12 @@ def main():
     for path in (REPORT / "tests.xml", REPORT / "tests_before_metadata.xml"):
         if path.exists():
             destination = raw / path.name
-            if not destination.exists():
-                path.rename(destination)
+            if destination.exists() and destination.read_bytes() != path.read_bytes():
+                digest = hashlib.sha256(destination.read_bytes()).hexdigest()[:12]
+                backup = destination.with_name(f"{destination.stem}-previous-{digest}.xml")
+                if not backup.exists():
+                    backup.write_bytes(destination.read_bytes())
+            path.replace(destination)
     print(json.dumps(manifest["tests"], indent=2))
 
 

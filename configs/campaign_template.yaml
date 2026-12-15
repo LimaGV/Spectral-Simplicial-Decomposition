@@ -7,5 +7,5 @@ seed: 254612928
 budget: 50000
 population: 48
 payoff_policy: adaptive-dsc-maximin-v1
-payoff_store: reports/validation/adaptive_dsc/frozen_payoffs
+payoff_store: reports/validation/adaptive_dsc/frozen_payoffs/portable-v1
 budget_policy: optimization-only-v1

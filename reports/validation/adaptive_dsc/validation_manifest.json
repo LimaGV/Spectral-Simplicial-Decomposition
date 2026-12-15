@@ -3,8 +3,8 @@
   "status": "VALIDATED_PREPARATION_CAMPAIGN_BLOCKED",
   "base_commit": "566da00",
   "tests": {
-    "total": 386,
-    "passed": 327,
+    "total": 389,
+    "passed": 330,
     "skipped": 59,
     "failures": 0,
     "junit": "raw/tests.xml"

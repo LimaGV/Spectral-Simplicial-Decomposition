@@ -1,0 +1,454 @@
+{
+  "policy": "adaptive-dsc-maximin-v1",
+  "problem": "maf9",
+  "selected": {
+    "origin": "pareto_edge_fraction_0_of_32",
+    "tie_order": 0,
+    "anchor_x": [
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        -0.7071067811865476
+      ],
+      [
+        6.123233995736766e-17,
+        -1.0
+      ],
+      [
+        -0.7071067811865475,
+        -0.7071067811865476
+      ],
+      [
+        -1.0,
+        -1.2246467991473532e-16
+      ],
+      [
+        -0.7071067811865477,
+        0.7071067811865475
+      ],
+      [
+        -1.8369701987210297e-16,
+        1.0
+      ]
+    ],
+    "payoff": [
+      [
+        0.0,
+        0.5411961001461969,
+        1.3065629648763766,
+        1.847759065022573,
+        1.8477590650225735,
+        1.3065629648763766,
+        0.5411961001461972,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.5411961001461971,
+        1.3065629648763764,
+        1.8477590650225735,
+        1.8477590650225737,
+        1.3065629648763766,
+        0.5411961001461971
+      ],
+      [
+        0.5411961001461969,
+        0.0,
+        0.0,
+        0.5411961001461968,
+        1.3065629648763764,
+        1.8477590650225733,
+        1.8477590650225735,
+        1.3065629648763768
+      ],
+      [
+        1.3065629648763761,
+        0.5411961001461969,
+        0.0,
+        0.0,
+        0.541196100146197,
+        1.3065629648763761,
+        1.847759065022574,
+        1.8477590650225737
+      ],
+      [
+        1.847759065022573,
+        1.3065629648763764,
+        0.5411961001461969,
+        0.0,
+        0.0,
+        0.5411961001461969,
+        1.3065629648763766,
+        1.8477590650225733
+      ],
+      [
+        1.847759065022573,
+        1.8477590650225733,
+        1.3065629648763764,
+        0.5411961001461969,
+        0.0,
+        0.0,
+        0.5411961001461971,
+        1.3065629648763764
+      ],
+      [
+        1.3065629648763766,
+        1.8477590650225733,
+        1.8477590650225735,
+        1.3065629648763761,
+        0.5411961001461969,
+        0.0,
+        0.0,
+        0.5411961001461969
+      ],
+      [
+        0.5411961001461972,
+        1.3065629648763764,
+        1.8477590650225735,
+        1.8477590650225733,
+        1.3065629648763766,
+        0.541196100146197,
+        0.0,
+        0.0
+      ]
+    ],
+    "anchors": [
+      {
+        "objective": 0,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "edge distance=0; each opposite-line pair has sum>=2*cos(pi/8); equality throughout polygon forbids any strict global dominator",
+        "accepted": true
+      },
+      {
+        "objective": 1,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "edge distance=0; each opposite-line pair has sum>=2*cos(pi/8); equality throughout polygon forbids any strict global dominator",
+        "accepted": true
+      },
+      {
+        "objective": 2,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "edge distance=0; each opposite-line pair has sum>=2*cos(pi/8); equality throughout polygon forbids any strict global dominator",
+        "accepted": true
+      },
+      {
+        "objective": 3,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "edge distance=0; each opposite-line pair has sum>=2*cos(pi/8); equality throughout polygon forbids any strict global dominator",
+        "accepted": true
+      },
+      {
+        "objective": 4,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "edge distance=0; each opposite-line pair has sum>=2*cos(pi/8); equality throughout polygon forbids any strict global dominator",
+        "accepted": true
+      },
+      {
+        "objective": 5,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "edge distance=0; each opposite-line pair has sum>=2*cos(pi/8); equality throughout polygon forbids any strict global dominator",
+        "accepted": true
+      },
+      {
+        "objective": 6,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "edge distance=0; each opposite-line pair has sum>=2*cos(pi/8); equality throughout polygon forbids any strict global dominator",
+        "accepted": true
+      },
+      {
+        "objective": 7,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "edge distance=0; each opposite-line pair has sum>=2*cos(pi/8); equality throughout polygon forbids any strict global dominator",
+        "accepted": true
+      }
+    ],
+    "distinct_anchors": 8,
+    "minimum_original_distance": 0.82842712474619,
+    "geometry": {
+      "dimension": 2,
+      "rank": 2,
+      "singular": [
+        5.656854249492381,
+        5.656854249492381,
+        1.0355993670376577e-15,
+        5.220467096179006e-16,
+        5.055154574269055e-16,
+        2.188837194256229e-16,
+        1.4410577477061536e-16,
+        1.0597566677066845e-17
+      ],
+      "energy": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 0.6931471805599453,
+      "effective_rank": 2.0,
+      "projection": [
+        [
+          -2.613125929752753,
+          1.0823922002923942
+        ],
+        [
+          -2.6131259297527536,
+          -1.0823922002923931
+        ],
+        [
+          -1.0823922002923942,
+          -2.6131259297527523
+        ],
+        [
+          1.0823922002923936,
+          -2.613125929752753
+        ],
+        [
+          2.613125929752753,
+          -1.0823922002923945
+        ],
+        [
+          2.613125929752753,
+          1.0823922002923931
+        ],
+        [
+          1.082392200292395,
+          2.6131259297527527
+        ],
+        [
+          -1.0823922002923936,
+          2.613125929752753
+        ]
+      ],
+      "normalized": [
+        [
+          -1.3065629648763766,
+          -0.541196100146197,
+          0.5411961001461969,
+          1.3065629648763764,
+          1.3065629648763766,
+          0.5411961001461971,
+          -0.5411961001461968,
+          -1.3065629648763764
+        ],
+        [
+          -1.3065629648763766,
+          -1.3065629648763764,
+          -0.5411961001461967,
+          0.5411961001461971,
+          1.3065629648763766,
+          1.306562964876377,
+          0.5411961001461968,
+          -0.5411961001461968
+        ],
+        [
+          -0.541196100146197,
+          -1.3065629648763764,
+          -1.3065629648763764,
+          -0.5411961001461971,
+          0.5411961001461969,
+          1.3065629648763764,
+          1.3065629648763761,
+          0.5411961001461972
+        ],
+        [
+          0.5411961001461968,
+          -0.541196100146197,
+          -1.3065629648763764,
+          -1.3065629648763766,
+          -0.5411961001461969,
+          0.5411961001461966,
+          1.306562964876377,
+          1.3065629648763768
+        ],
+        [
+          1.3065629648763764,
+          0.541196100146197,
+          -0.5411961001461971,
+          -1.3065629648763766,
+          -1.3065629648763766,
+          -0.5411961001461971,
+          0.5411961001461968,
+          1.3065629648763761
+        ],
+        [
+          1.3065629648763764,
+          1.3065629648763764,
+          0.5411961001461967,
+          -0.5411961001461969,
+          -1.3065629648763766,
+          -1.3065629648763764,
+          -0.5411961001461969,
+          0.5411961001461966
+        ],
+        [
+          0.5411961001461973,
+          1.3065629648763764,
+          1.3065629648763764,
+          0.5411961001461969,
+          -0.541196100146197,
+          -1.3065629648763764,
+          -1.3065629648763766,
+          -0.5411961001461971
+        ],
+        [
+          -0.5411961001461966,
+          0.541196100146197,
+          1.3065629648763764,
+          1.3065629648763766,
+          0.5411961001461972,
+          -0.5411961001461969,
+          -1.3065629648763766,
+          -1.3065629648763764
+        ]
+      ],
+      "status": "VALID",
+      "reason": "d<m-1: unchanged minimum-overlap simplicial selector",
+      "decomposed": true,
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      "n_groups": 3,
+      "overlaps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maximum_overlap": 0.0,
+      "minimum_edge": 2.1647844005847876
+    }
+  },
+  "normalization": {
+    "ideal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.8477590650225735,
+      1.8477590650225735,
+      1.8477590650225735,
+      1.8477590650225735,
+      1.8477590650225735,
+      1.8477590650225735,
+      1.8477590650225735,
+      1.8477590650225735
+    ]
+  },
+  "selection_criteria": [
+    "maximum_minimum_original_normalized_anchor_distance",
+    "documented_deterministic_tie"
+  ],
+  "tie_policy": "certified-zero-residual-nearest-shape-center-then-lexicographic-v1",
+  "maximin_certificate": {
+    "upper_bound": 0.8284271247461901,
+    "proof": "on canonical Pareto-edge family, ||delta F_normalized||=2||delta x||/(2*cos(pi/8)); boundary perimeter/8 bounds nearest pair; vertices attain bound",
+    "scope": "canonical certified Pareto-edge family"
+  },
+  "schema": 1,
+  "instance_identity": {
+    "spec": "81ee885f9deca397dfcb19ef3137203f26ca547f88655533dcfefb2193f4c88a",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "pymoo": "0.6.2"
+    },
+    "kernel": "2c604ff0d769303d7bca15a125c45ed556abc69161309e5afd4b1cdc612f3f21"
+  },
+  "normalization_record_sha256": "6a3c5abcd91542ed18347732e6f61fe08ab5ae5054a67585e3ff8d6512037a84",
+  "selection_id": "0e732c4bddf81f42de3a75f308620b12e4a1470623966ccb18e0cd6b3d24856b",
+  "costs": {
+    "ledger": {
+      "limit": 4096,
+      "evaluations": 264,
+      "individual_functions": 2112,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.03125,
+      "ceiling": null,
+      "phases": {
+        "efficient_anchor_candidate_verification": 264
+      }
+    },
+    "cpu_seconds": 2.203125,
+    "wall_seconds": 2.287309900002583,
+    "geometry": {
+      "cpu_seconds": 2.125,
+      "wall_seconds": 2.2023551000020234
+    },
+    "optimizer_queries": 0,
+    "indicator_queries": 0,
+    "shared_allocation": "once_per_benchmark_separate_not_amortized"
+  },
+  "record_sha256": "af5da01cdd7194dd1a5851b02468c2d3b6585db458e82670677c2fd60a78e960"
+}

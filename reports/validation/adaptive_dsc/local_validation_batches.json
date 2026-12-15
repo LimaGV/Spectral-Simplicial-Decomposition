@@ -1,0 +1,19 @@
+{
+  "historical_receipts": true,
+  "batches": [
+    {
+      "file": "raw/tests.xml",
+      "passed": 327,
+      "skipped": 59
+    },
+    {
+      "file": "raw/portable_tests.xml",
+      "passed": 11,
+      "skipped": 0
+    }
+  ],
+  "unique_tests": 389,
+  "unique_passed": 330,
+  "unique_skipped": 59,
+  "note": "One complete local suite plus focused regressions, duplicate cases replaced by latest successful result; not a second performance campaign"
+}

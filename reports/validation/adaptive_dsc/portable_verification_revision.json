@@ -1,0 +1,64 @@
+{
+  "reason": "cross-platform libm vertex encoding",
+  "encoding_atol": 2e-14,
+  "copies": [
+    {
+      "problem": "dtlz1",
+      "original_record_sha256": "c0fad24bda68539e1f4fcbea617979a9f52d71e8963c10b5729a3dda8f0ad187",
+      "portable_record_sha256": "4246b9a80ba8f0fd7e59faa11230756dfb7cc80e9bf6fdde862c3616a58b615f",
+      "scientific_payload_and_original_costs_identical": true,
+      "new_model_queries": 0
+    },
+    {
+      "problem": "dtlz2",
+      "original_record_sha256": "fed10643bec924466802a9f31f0b78908ba7f4f97266cd984616f161033e946a",
+      "portable_record_sha256": "e450cf083cc38b49ab2a81e46cf6bcaa90bf63a800774ba28eb870c3ea1d86d9",
+      "scientific_payload_and_original_costs_identical": true,
+      "new_model_queries": 0
+    },
+    {
+      "problem": "dtlz5",
+      "original_record_sha256": "08eb85b901136d92071777804981c216c2ab912a0b03ea8e1000c7d8b017d707",
+      "portable_record_sha256": "ad89f4cec547366f654b4ae44b8ba8c2f4c64a94140da9bdf4781294ea5396dd",
+      "scientific_payload_and_original_costs_identical": true,
+      "new_model_queries": 0
+    },
+    {
+      "problem": "wfg3",
+      "original_record_sha256": "113c4d6eb18c459499ad7fee20bd6130c44ebb69de78bf6bf46919422666c363",
+      "portable_record_sha256": "1ea493c069eff478207d22503d88d04f49cd35993f9e178e055e1055593fc4d3",
+      "scientific_payload_and_original_costs_identical": true,
+      "new_model_queries": 0
+    },
+    {
+      "problem": "wfg4",
+      "original_record_sha256": "b80a7870ceb7bd3563909b9d4af6057481fe72b10fb64274ff03ae18dff41edc",
+      "portable_record_sha256": "c69a6ea6038b4dcf65c0abab7dcb64b2f8f6a1cf65947b8a0f52195be0513ce8",
+      "scientific_payload_and_original_costs_identical": true,
+      "new_model_queries": 0
+    },
+    {
+      "problem": "maf8",
+      "original_record_sha256": "64bbe3d78dc7ed599b7e7fa51d2ed1907df48d8f373cd8c2154d417ff8bc4f92",
+      "portable_record_sha256": "66687afce2238736270087b2f9ad0af2a9709c127c65b811ef7afd07e05871f7",
+      "scientific_payload_and_original_costs_identical": true,
+      "new_model_queries": 0
+    },
+    {
+      "problem": "maf9",
+      "original_record_sha256": "5d6b6b80b4ebd89fae09b4dd6db899c15c7e87615e320a978ad8ca5ba1c8f3d9",
+      "portable_record_sha256": "af5da01cdd7194dd1a5851b02468c2d3b6585db458e82670677c2fd60a78e960",
+      "scientific_payload_and_original_costs_identical": true,
+      "new_model_queries": 0
+    },
+    {
+      "problem": "maf13",
+      "original_record_sha256": "64d7f019211abb8cec93bc7abc9df06a370f616b2549661d276d5fe804ea6d28",
+      "portable_record_sha256": "96d5b6da32c3b57cbeea6b10dd9fde8cc1d62777e3ecefe978219149fd19030b",
+      "scientific_payload_and_original_costs_identical": true,
+      "new_model_queries": 0
+    }
+  ],
+  "new_model_queries": 0,
+  "previous_registry_preserved": true
+}

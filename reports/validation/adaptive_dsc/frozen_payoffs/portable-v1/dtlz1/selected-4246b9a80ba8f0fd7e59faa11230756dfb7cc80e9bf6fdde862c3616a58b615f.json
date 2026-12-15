@@ -1,0 +1,565 @@
+{
+  "policy": "adaptive-dsc-maximin-v1",
+  "problem": "dtlz1",
+  "selected": {
+    "origin": "lexicographic_derangement",
+    "tie_order": 0,
+    "anchor_x": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    ],
+    "payoff": [
+      [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ]
+    ],
+    "anchors": [
+      {
+        "objective": 0,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance simplex has constant sum=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 1,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance simplex has constant sum=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 2,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance simplex has constant sum=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 3,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance simplex has constant sum=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 4,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance simplex has constant sum=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 5,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance simplex has constant sum=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 6,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance simplex has constant sum=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 7,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance simplex has constant sum=1/2",
+        "accepted": true
+      }
+    ],
+    "distinct_anchors": 8,
+    "minimum_original_distance": 1.4142135623730951,
+    "geometry": {
+      "dimension": 7,
+      "rank": 7,
+      "singular": [
+        3.0237157840738185,
+        3.023715784073818,
+        3.023715784073818,
+        3.023715784073818,
+        3.023715784073818,
+        3.0237157840738176,
+        3.0237157840738167,
+        2.0667102290889614e-16
+      ],
+      "energy": [
+        0.14285714285714293,
+        0.14285714285714288,
+        0.14285714285714288,
+        0.14285714285714288,
+        0.14285714285714288,
+        0.14285714285714282,
+        0.14285714285714274,
+        0.0
+      ],
+      "entropy": 1.9459101490553135,
+      "effective_rank": 7.000000000000001,
+      "projection": [
+        [
+          1.0690449676496974,
+          1.0690449676496976,
+          -8.531174005236121e-18,
+          1.5118578920369086,
+          -1.0690449676496974,
+          1.0690449676496974,
+          -1.0690449676496983
+        ],
+        [
+          1.5118578920369086,
+          -1.237089311343779e-16,
+          1.5118578920369095,
+          -1.6653345369377348e-16,
+          1.5118578920369083,
+          3.4747760909316886e-16,
+          1.0690449676496974
+        ],
+        [
+          -1.0690449676496974,
+          1.0690449676496978,
+          -6.7466498878033e-16,
+          -1.5118578920369086,
+          1.069044967649698,
+          1.069044967649696,
+          -1.0690449676496983
+        ],
+        [
+          4.3645284073881173e-16,
+          1.5118578920369081,
+          -1.5118578920369088,
+          4.440892098500626e-16,
+          -3.94490354696296e-16,
+          -1.5118578920369083,
+          1.0690449676496985
+        ],
+        [
+          -1.0690449676496976,
+          -1.0690449676496978,
+          3.245357333823108e-16,
+          1.511857892036909,
+          1.069044967649697,
+          -1.0690449676496983,
+          -1.0690449676496967
+        ],
+        [
+          -1.5118578920369088,
+          1.5384682502191123e-16,
+          1.5118578920369088,
+          -4.996003610813204e-16,
+          -1.511857892036909,
+          1.1246337263307784e-15,
+          1.0690449676496971
+        ],
+        [
+          1.0690449676496976,
+          -1.069044967649698,
+          -5.231488698915543e-16,
+          -1.5118578920369088,
+          -1.0690449676496976,
+          -1.0690449676496971,
+          -1.0690449676496967
+        ],
+        [
+          2.0119206504378037e-17,
+          -1.5118578920369086,
+          -1.5118578920369088,
+          3.608224830031759e-16,
+          7.434882455444894e-16,
+          1.5118578920369097,
+          1.0690449676496967
+        ]
+      ],
+      "normalized": [
+        [
+          -0.37796447300922714,
+          2.6457513110645903,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          2.6457513110645903,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          2.6457513110645903,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          2.6457513110645903,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          2.6457513110645903,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          2.6457513110645903,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          2.6457513110645903
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          2.6457513110645903,
+          -0.37796447300922714
+        ]
+      ],
+      "status": "VALID",
+      "reason": "d=m-1: one group; no decomposition",
+      "decomposed": false,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "n_groups": 1,
+      "overlaps": [],
+      "maximum_overlap": 0.0,
+      "minimum_edge": 4.2761798705987895
+    }
+  },
+  "normalization": {
+    "ideal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "selection_criteria": [
+    "maximum_minimum_original_normalized_anchor_distance",
+    "documented_deterministic_tie"
+  ],
+  "tie_policy": "certified-zero-residual-nearest-shape-center-then-lexicographic-v1",
+  "maximin_certificate": {
+    "upper_bound": 1.4142135623730951,
+    "proof": "simplex diameter sqrt(2), attained by all eight vertices; face minimizers cannot exceed it",
+    "scope": "all globally efficient individual minima"
+  },
+  "schema": 1,
+  "instance_identity": {
+    "spec": "15f58979cd0084fa5cda3b392b0f9d1f06b4569f6b3c372d0a396e00aab5bd04",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "pymoo": "0.6.2"
+    },
+    "kernel": "2c604ff0d769303d7bca15a125c45ed556abc69161309e5afd4b1cdc612f3f21"
+  },
+  "normalization_record_sha256": "e0551374e84ede21a3f4f0db3506c90ea30c100ffe312a056c76fd7df873d55a",
+  "selection_id": "5043084831d8b414e3acf487c5a207be784210466191e007601db5111e54169d",
+  "costs": {
+    "ledger": {
+      "limit": 4096,
+      "evaluations": 64,
+      "individual_functions": 512,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.0,
+      "ceiling": null,
+      "phases": {
+        "efficient_anchor_candidate_verification": 64
+      }
+    },
+    "cpu_seconds": 0.0,
+    "wall_seconds": 0.017868300001282478,
+    "geometry": {
+      "cpu_seconds": 0.0,
+      "wall_seconds": 0.00901270000031218
+    },
+    "optimizer_queries": 0,
+    "indicator_queries": 0,
+    "shared_allocation": "once_per_benchmark_separate_not_amortized"
+  },
+  "record_sha256": "4246b9a80ba8f0fd7e59faa11230756dfb7cc80e9bf6fdde862c3616a58b615f"
+}

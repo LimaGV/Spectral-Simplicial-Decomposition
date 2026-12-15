@@ -27,3 +27,20 @@ Testes curtos de equivalência de trajetória são testes de software, com métr
 DTLZ1 usa M=8, k=5, n=12, domínio [0,1]^12, g=100·sum((x_j−1/2)^2+1−cos(20π(x_j−1/2))) nas cinco últimas variáveis. A frente é F≥0, sum(F)=1/2, alcançada com essas cinco variáveis em 1/2. O oracle independente usa produtos escalares e a referência é amostrada diretamente no simplex, sem saídas de otimizadores. A realização inversa das decisões, os extremos, a normalização e identidades analíticas de IGD+/HV são conferidos separadamente.
 
 Fontes: [formulação DTLZ e frente analítica](https://pymoo.org/problems/many/dtlz.html), [DTLZ1 no MOEA Framework](https://moeaframework.org/javadoc/org/moeaframework/problem/DTLZ/DTLZ1.html), [MaF13 no MOEA Framework](https://moeaframework.org/javadoc/org/moeaframework/problem/MaF/MaF13.html). As provas específicas de seleção são desenvolvidas no código/relatório desta revisão, não atribuídas a essas bibliotecas.
+
+## Reprodução dos relatórios e validação
+
+Com as dependências travadas instaladas e o diretório do repositório como diretório atual:
+
+```powershell
+$env:DSE_VALIDATE_WITHOUT_NBI='1'
+$env:DSE_VALIDATE_WITHOUT_MOLA='1'
+$env:DSC_TRAJECTORY_RECEIPTS='reports/validation/adaptive_dsc/raw/trajectory_receipts'
+.\.venv\Scripts\python.exe scripts/prepare_adaptive_dsc.py --use-cached-external-oracle
+.\.venv\Scripts\python.exe -m pytest --junitxml=reports/validation/adaptive_dsc/tests.xml
+.\.venv\Scripts\python.exe scripts/finalize_adaptive_validation.py
+```
+
+A reconstrução reutiliza os registros imutáveis e a auditoria pública de candidatas; não depende de raw/ e não faz consultas aos modelos. Os testes de validação fazem suas próprias consultas curtas, fora da campanha. O oracle Java foi executado na preparação original e tem fixture independente publicada; sua execução nova exige os caches MOEA/JDK descritos no script. A evidência de preservação de 8.207 arquivos refere-se à execução local desta revisão: o clone público não inclui os dados históricos privados.
+
+A verificação portátil de MaF8 aceita diferença de representação de até 2e-14 entre as coordenadas trigonométricas do mesmo vértice analítico. A geração continua usando os vértices canônicos, sem deslocamentos. A CI inicial passou no Windows e identificou essa diferença de libm no Linux. O registro `frozen_payoffs/portable-v1` preserva exatamente as matrizes, âncoras, grupos e custos anteriores, acrescentando somente a nova identidade da verificação. O primeiro registro permanece preservado; a revisão não faz novas consultas de preparação.

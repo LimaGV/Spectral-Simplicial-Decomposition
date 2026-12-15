@@ -1,4 +1,5 @@
 import json
+from math import nextafter, inf
 from unittest.mock import patch
 
 import numpy as np
@@ -159,3 +160,14 @@ def test_maf9_vertices_exceed_midpoints_with_efficient_zero_minima():
         2 * np.tan(np.pi / 8), abs=1e-12
     )
     assert minimum_distance(f[:8], np.zeros(8), scale) > minimum_distance(f[8:], np.zeros(8), scale)
+
+
+@pytest.mark.parametrize(
+    "roundoff", [True, False], ids=["one_ulp_serialized_vertex", "dominated_displacement"]
+)
+def test_maf8_vertex_encoding_roundoff_does_not_admit_artificial_separation(roundoff):
+    p = problem("maf8")
+    x = p.vertices[0].copy()
+    x[0] = nextafter(float(x[0]), inf) if roundoff else x[0] + 1e-6
+    f = Ledger(1).evaluate(p, x, "vertex_encoding_validation")[0][0]
+    assert certify("maf8", p, 0, x, f)["accepted"] is roundoff

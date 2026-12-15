@@ -1,5 +1,5 @@
 policy: adaptive-dsc-maximin-v1
-payoff_store: reports/validation/adaptive_dsc/frozen_payoffs
+payoff_store: reports/validation/adaptive_dsc/frozen_payoffs/portable-v1
 report: reports/validation/adaptive_dsc/summary.md
 selection_space: original_objectives_with_fixed_benchmark_normalization
 selection_primary: maximum_minimum_pairwise_anchor_distance

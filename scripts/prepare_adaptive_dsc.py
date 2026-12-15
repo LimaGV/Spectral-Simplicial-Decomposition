@@ -283,13 +283,39 @@ def main():
     args = parser.parse_args()
     REPORT.mkdir(parents=True, exist_ok=True)
     validation = validate_dtlz1(not args.use_cached_external_oracle)
+    audit_path = REPORT / "candidate_audit.csv"
+    if audit_path.is_file():
+        with audit_path.open(newline="", encoding="utf-8") as stream:
+            public_candidates = list(csv.DictReader(stream))
+    else:
+        public_candidates = []
     records, candidates = {}, []
     for name in ACTIVE:
         reference, _ = load_reference(name, spec(name))
         pointer = ROOT / DEFAULT_STORE / name / "active.json"
         if pointer.exists():
             record = load(ROOT / DEFAULT_STORE, name, spec(name))
-            result = json.loads((REPORT / f"raw/{name}_preparation.json").read_text())
+            raw = REPORT / f"raw/{name}_preparation.json"
+            if raw.is_file():
+                result = json.loads(raw.read_text())
+            else:
+                # A clean public clone has frozen artifacts and the certified
+                # audit summary; it must not rerun models to rebuild reports.
+                cached = [r for r in public_candidates if r["problem"] == name]
+                if not cached:
+                    raise FileNotFoundError(f"Missing public candidate audit for {name}")
+                result = {
+                    "candidates": [
+                        dict(
+                            origin=r["origin"],
+                            tie_order=int(r["tie_order"]),
+                            anchors=[{"accepted": r["certified"] == "True"}] * 8,
+                            minimum_original_distance=float(r["minimum_original_distance"]),
+                            distinct_anchors=int(r["distinct_anchors"]),
+                        )
+                        for r in cached
+                    ]
+                }
         else:
             result = prepare(name, make_problem(spec(name)), reference["ideal"], reference["nadir"])
             atomic_json(REPORT / f"raw/{name}_preparation.json", result)
