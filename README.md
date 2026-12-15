@@ -14,7 +14,7 @@ uv run --frozen python scripts/run_smoke_test.py
 
 Python 3.12.15 is pinned in `.python-version`. All direct and transitive dependencies are locked in `uv.lock`; `requirements.lock.txt` is an additional hash-pinned export. The local `.venv` is never committed.
 
-The active runner supports NSGA-II, NSGA-III, MOEA/D with Tchebycheff, and an explicit NBI adapter. DSE uses the recovered payoff Z-score/SVD conventions and the exact historical minimum-overlap cover search. MOLA is excluded pending independent validation. Passing infrastructure checks does not certify the final scientific campaign.
+The active runner supports NSGA-II, NSGA-III, MOEA/D with Tchebycheff, and an explicit NBI adapter. DSE uses the recovered payoff Z-score/SVD conventions and the exact historical minimum-overlap cover search. MOLA has a conditional author-code adapter and separate pilots; it remains disabled in the final campaign. See [integration and reproduction](docs/mola_integration.md). Passing infrastructure checks does not certify the final scientific campaign.
 
 Eleven instance specifications are in `configs/problems`. All have eight objectives: DTLZ2, DTLZ5, DTLZ6, DTLZ7, WFG3, WFG4, MaF6, MaF8, MaF9, MaF13 and the historical three-variable turning RSM. The active study uses the ten synthetic instances; turning remains registered but temporarily inactive. Synthetic payoffs and metric references are frozen, with four empirical-reference limitations still requiring scientific review.
 

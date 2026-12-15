@@ -16,6 +16,8 @@ from .checkpoint import atomic_json, fingerprint, load, save
 from .environment import ROOT, capture, code_hash
 from .geometry import select_cover
 from .metrics import indicators, nondominated
+from .mola import MOLA, DEFAULT_SOURCE, provenance as mola_provenance
+from .resources import peak_rss_bytes
 from .reference_store import DEFAULT_REFERENCE_STORE, load_reference
 from .nbi import chim, solve
 from .optimizers import evolve, make_optimizer
@@ -30,14 +32,16 @@ def read_config(path, overrides=None):
     config.update({k: v for k, v in (overrides or {}).items() if v is not None})
     if config.get("schema") != 1 or config.get("condition") not in {"Full", "DSE"}:
         raise ValueError("Invalid schema or condition")
-    if config.get("algorithm") not in {"NSGA-II", "NSGA-III", "MOEA/D", "NBI"}:
+    if config.get("algorithm") not in {"NSGA-II", "NSGA-III", "MOEA/D", "NBI", "MOLA"}:
         raise ValueError("Unvalidated or unknown algorithm")
     if not isinstance(config.get("seed"), int) or config["seed"] < 0:
         raise ValueError("A nonnegative integer seed is required")
     if not isinstance(config.get("budget"), int) or config["budget"] <= 0:
         raise ValueError("A positive integer budget is required")
-    if config.get("mode") not in {"smoke", "campaign"}:
-        raise ValueError("Explicit smoke or campaign mode required")
+    if config.get("mode") not in {"smoke", "pilot", "campaign"}:
+        raise ValueError("Explicit smoke, pilot or campaign mode required")
+    if config["mode"] == "pilot" and config["algorithm"] != "MOLA":
+        raise ValueError("Pilot mode is reserved for the conditional MOLA validation")
     if config["mode"] == "smoke" and config["budget"] > 1000:
         raise ValueError("Smoke budget is capped at 1000 complete-vector queries")
     spec_path = ROOT / "configs/problems" / f'{config["problem"]}.yaml'
@@ -62,6 +66,8 @@ def read_config(path, overrides=None):
 def campaign_gate(config, allow_campaign=False):
     if config["mode"] != "campaign":
         return
+    if config.get("algorithm") == "MOLA":
+        raise RuntimeError("MOLA remains conditional and cannot run in the final campaign")
     protocol = yaml.safe_load((ROOT / "configs/experiment.yaml").read_text())
     readiness = json.loads((ROOT / "configs/readiness.json").read_text())
     if config.get("budget_policy", BUDGET_POLICY) != protocol.get("budget_policy", BUDGET_POLICY):
@@ -85,7 +91,7 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
     config, spec = read_config(config_path, overrides)
     campaign_gate(config, allow_campaign)
     output = Path(output).resolve()
-    if config["mode"] == "smoke" and "final" in {p.lower() for p in output.parts}:
+    if config["mode"] != "campaign" and "final" in {p.lower() for p in output.parts}:
         raise ValueError("Smoke results cannot be written into a final directory")
     provenance = capture()
     frozen, frozen_load_wall, frozen_load_cpu = None, 0., 0.
@@ -99,7 +105,8 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
         metric_reference, reference_path = load_reference(config["problem"], spec, config["metric_reference_store"])
     import hashlib
     reference_sha = hashlib.sha256(reference_path.read_bytes()).hexdigest() if reference_path else None
-    identity = fingerprint({"config": config, "spec": spec, "code": code_hash(),
+    mola_origin = mola_provenance(config.get("mola_source", DEFAULT_SOURCE)) if config["algorithm"] == "MOLA" else None
+    identity = fingerprint({"mola_author": mola_origin, "config": config, "spec": spec, "code": code_hash(),
         "packages": provenance["all_packages"], "python": provenance["python"],
         "reference_sha256": reference_sha,
         "metric_reference_record": metric_reference["record_sha256"] if metric_reference else None,
@@ -212,7 +219,7 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
                          spectrum=spectrum, points=points, diagnostics=diagnostics,
                          allocations=split_budget(config["budget"], len(groups)), group=0, optimizer=None,
                          decisions=[], solver_status=[], nbi_beta=0, current_group_start=None,
-                         per_group_optimization=[], shared_preparation=frozen["costs"] if frozen else None)
+                         per_group_optimization=[], mola_diagnostics=[], shared_preparation=frozen["costs"] if frozen else None)
             if needs_payoff:
                 np.savez_compressed(output / "decomposition.npz", anchor_x=ax, payoff=payoff,
                     normalized=spectrum.normalized if spectrum else np.empty(0),
@@ -272,18 +279,31 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
             else:
                 if state["optimizer"] is None:
                     started = (perf_counter(), process_time())
-                    state["optimizer"] = make_optimizer(config["algorithm"], state["problem"], group, ledger,
-                                                        config["population"], config["seed"] + i)
+                    if config["algorithm"] == "MOLA":
+                        state["optimizer"] = MOLA(state["problem"], group, ledger, config["population"], config["seed"] + i,
+                            source=config.get("mola_source", DEFAULT_SOURCE), **config.get("mola_parameters", {}))
+                    else:
+                        state["optimizer"] = make_optimizer(config["algorithm"], state["problem"], group, ledger,
+                                                            config["population"], config["seed"] + i)
+                    timings.elapsed("preparation_specific", started)
+                if config["algorithm"] == "MOLA":
+                    started = (perf_counter(), process_time())
+                    state["optimizer"].prepare()
                     timings.elapsed("preparation_specific", started)
                 optimization_clock = (perf_counter(), process_time())
                 try:
-                    decisions = evolve(state["optimizer"], state["allocations"][i], checkpoint)
+                    if config["algorithm"] == "MOLA":
+                        decisions = state["optimizer"].evolve(state["allocations"][i], checkpoint)
+                    else:
+                        decisions = evolve(state["optimizer"], state["allocations"][i], checkpoint)
                 finally:
                     flush_optimization()
                 if len(decisions):
                     state["decisions"].append(decisions)
                 reason = getattr(state["optimizer"], "budget_stop_reason", "allocation_completed")
                 state["solver_status"].append({"group": i, "status": reason})
+            if config["algorithm"] == "MOLA":
+                state["mola_diagnostics"].append(dict(group=i, **state["optimizer"].diagnostics()))
             used = ledger.evaluations - first["evaluations"]
             state["per_group_optimization"].append({"group": i, "objectives": list(group),
                 "allocated": state["allocations"][i], "consumed": used, "unused": state["allocations"][i] - used,
@@ -340,6 +360,8 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
             "optimization_allocations": state["allocations"], "optimization_by_group": state["per_group_optimization"],
             "counters": ledger.summary(), "counters_scope": "optimization_only", "physical_accounting": actual,
             "physical_evaluations_this_run": actual["physical_evaluations_this_run"],
+            "mola": state["mola_diagnostics"] if mola_origin else None, "mola_author": mola_origin,
+            "memory_peak_rss_bytes": peak_rss_bytes(),
             "individual_functions_this_run": actual["individual_functions_this_run"],
             "run_preparation_queries": accounting.preparation.evaluations,
             "frozen_verification_queries": accounting.verification.evaluations,
@@ -403,7 +425,7 @@ def main():
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--allow-campaign", action="store_true")
     parser.add_argument("--problem", choices=NAMES)
-    parser.add_argument("--algorithm", choices=["NSGA-II", "NSGA-III", "MOEA/D", "NBI"])
+    parser.add_argument("--algorithm", choices=["NSGA-II", "NSGA-III", "MOEA/D", "NBI", "MOLA"])
     parser.add_argument("--condition", choices=["Full", "DSE"])
     parser.add_argument("--seed", type=int)
     args = parser.parse_args()

@@ -47,3 +47,10 @@ reports/validation/benchmark_extension/raw/
 reports/validation/references_and_metrics/raw/
 
 reports/validation/optimization_budget/raw/
+
+/tmp/mola-upstream/
+/tmp/mola-matlab*
+/reports/validation/mola/raw/
+/reports/validation/mola/cases/
+/reports/validation/mola/initial_193.json
+/reports/validation/mola/prebatch_997.json

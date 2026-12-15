@@ -26,7 +26,7 @@ Turning responses are T, MTTF, WR, Ra, Rt, Kp, ROI and OEE. T, MTTF, ROI and OEE
 
 Required: NSGA-II, NSGA-III, MOEA/D-Tchebycheff and NBI, each in Full and DSE. Both MOEA/D conditions use the same `Tchebicheff` implementation. This internal scalarization never constructs DSE groups. Full optimizes eight original objectives. DSE uses only the effective-rank ceiling dimension and the historical lexicographic minimum-overlap rule.
 
-MOLA is conditional, disabled and not implemented in the active Python package. The author-maintained MATLAB distribution and original publication were located, but source/publication correspondence, license terms and independent numerical tests are not yet established for a reusable Python adapter.
+MOLA is conditional and disabled in the final campaign. A pinned author-Python adapter is available only for smoke/pilot validation, with original MATLAB source comparison, isolated seeds, evaluation limits and explicit integration patches. See [MOLA integration](mola_integration.md) and [the validation report](../reports/validation/mola/summary.md). The 1,820-job campaign plan is unchanged.
 
 The prepared local campaign plan contains 1,820 **disabled** jobs: 1,800 stochastic jobs (10 active synthetic instances x 3 algorithms x 2 conditions x 30 seeds) and 20 deterministic NBI jobs. A seed is retained as provenance for each deterministic NBI job; it does not create stochastic replications. `configs/campaign_template.yaml` is a non-runnable-by-default example behind all readiness gates. Generating the matrix performs no objective evaluations.
 

@@ -1,0 +1,16 @@
+{
+  "future_component": "MOLA only; no campaign executed",
+  "hypothetical_runs": 600,
+  "objective_vector_queries": 30000000,
+  "individual_objective_calculations": 240000000,
+  "anchor_verification_queries": 4800,
+  "shared_preparation": "once per each of ten instances; existing original costs, not multiplied by runs",
+  "observed_six_benchmarks_runs": 360,
+  "extrapolated_four_benchmarks_runs": 240,
+  "estimated_cpu_hours": 8.991364139329242,
+  "estimated_serial_wall_hours": 9.367264567613239,
+  "idealized_two_worker_wall_hours": 4.683632283806619,
+  "maximum_observed_process_peak_mib": 296.44140625,
+  "methodology": "six benchmarks: observed 50000-query times x 10; four: reduced times multiplied by observed full/reduced ratio for the same condition x 10",
+  "limitations": "estimate includes current checkpoint costs; ignores startup/scheduling/IO contention and cannot predict all other algorithms; shared historical costs kept separate"
+}

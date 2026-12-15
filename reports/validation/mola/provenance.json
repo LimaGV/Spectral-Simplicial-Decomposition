@@ -1,0 +1,56 @@
+{
+  "repository": "https://github.com/PEREIRAJLJ/lichtenberg-algorithms",
+  "commit": "0e69b6331904b28932ad8803d77ddf020c35de18",
+  "source_sha256_lf": "82c223ae7d0df8307f3a0745656cdcdd42e474d08cd06f191ffcd2507e92aaf7",
+  "figure_sha256": "e47bee9b0a92f12aa1f669283064ae3623018878c22135342a17410dde66ed9b",
+  "patch_policy": "author-python-evaluation-adapter-v2",
+  "license": "not declared in the Python repository",
+  "redistribution": "author source and data remain local",
+  "date": "2026-12-15",
+  "example_sha256_lf": "a5d7391d22776fbe6f7ad96a8745b4f6a8d0f97d5a73c10be0243040dabeb2c0",
+  "matlab_zip_sha256": "11233968dbd1b7b35b92d51def934a871d30621ba340c3d98ac3a27062d16af0",
+  "matlab_files_sha256": {
+    "MOLA.v5/MOLA.v5/constraint.m": "2d874165a47afc413ea1a27f6bdbad1b383560ae58f8139f36cf59cf4523fdeb",
+    "MOLA.v5/MOLA.v5/LA_optimization.m": "e514c57d40e1094b4079df510fa0b241488071d26a7a9b1650da09f42ab3fd63",
+    "MOLA.v5/MOLA.v5/LF3D.mat": "267403293002fad68b2484ca606e3742e29e198ab99a5d220475f044c4f0adf7",
+    "MOLA.v5/MOLA.v5/LFND.mat": "e47bee9b0a92f12aa1f669283064ae3623018878c22135342a17410dde66ed9b",
+    "MOLA.v5/MOLA.v5/MAIN.m": "0a5628d92d5663ca4bb4de6b3066ad26ac2f702460dc05345cd08de4843ccee8",
+    "MOLA.v5/MOLA.v5/objectives.m": "c89e093233fe108eab515348083e3d4c9ae199c4a7bad156fd6b2a7818148f99",
+    "license.txt": "f4eae802fb1dbaba358eddf4d5db8690ae10efcd7b19e176f393ac60c7f91fa9"
+  },
+  "matlab_license": "three redistribution conditions; applies to that package",
+  "matlab_executed": false,
+  "python_import_reproduction": {
+    "error": "ModuleNotFoundError",
+    "message": "No module named pandas",
+    "pandas_import_unused": true
+  },
+  "figure_shape": [
+    7792,
+    2
+  ],
+  "kernel_sha256": {
+    "anchors.py": "f931d1c804a97cbe5b9b32f85e5d41c264d59eb5657a4daa88a8d1950e28df27",
+    "problems.py": "5432c6c053276867f101c1b4cdd5e926526085db3bc935fcc5c1eb1b34312ab5",
+    "maf.py": "72ea69ad581c85890b596785befeb8f41c33a8df081555a8cfef46f4641c21a2",
+    "geometry.py": "5d5c446fcbb5cf2b2a5d43b3cfaf7a03f0d714c2208449dcd70a7c4c2f4ccfee",
+    "intersections.py": "10e24bb495c04a9d991070a21948b8444593c9cb0e68bc4f724e21b58fa54e1f",
+    "spectral.py": "2fbd0b10484ab38173718310caae2f076c8dbb80ee9a06f6ad11f9b040cb52a5",
+    "payoff_candidates.py": "49e08fcdc7d10a2acbf376ab23f1e785c86fa42ba70b1e8819a3b76f1455bf0e",
+    "payoff_selection.py": "962d2e9d31683ffda631f5603afc3e0de22689fba45d74361e531a28f8d92459",
+    "payoff_store.py": "98ff51d4c11b24a875d5595b4109ba08ea670829b849cc7e421ce3aea4182bee",
+    "budget.py": "38c899bede7380388c85b40134a62ba394626f2b84fd3a3f28929b1810777316",
+    "_legacy/problems.py": "15acd69b5f9004a56e86cf84332f48f35ac9d063c55164b2acfada66b60b1c87",
+    "_legacy/spectral.py": "259e92010fff43b16fb2f63439e0ecb02b812710f2f2e922051b656ef62fad6f",
+    "_legacy/desc.py": "af7b5bf9049959746ddea7a950f2de5699e252b9eadf7768c06f21a55149d386",
+    "_legacy/turning.py": "4033033ea504940431f44780f5569996ccd289fa796eeb3050e2b83d97404d54"
+  },
+  "readonly_protected_definitions": [
+    "benchmarks",
+    "payoffs",
+    "groups",
+    "spectral dimension",
+    "metric references",
+    "metrics"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "APROVADO COM RESSALVAS",
+  "date": "2026-12-15",
+  "scope": "technical integration of pinned author Python MOLA on the ten configured synthetic instances",
+  "final_campaign_enabled": false,
+  "conditional_algorithm": true,
+  "full_pilots": 36,
+  "reduced_cases": 36,
+  "remaining_reduced_cases": 24,
+  "optimization_queries_pilots": 1800000,
+  "physical_queries_pilots": 1800288,
+  "independent_output_audit_queries_pilots": 3622,
+  "physical_queries_reduced": 36180,
+  "physical_queries_remaining": 24120,
+  "failures": 0,
+  "warnings": 0,
+  "maximum_process_peak_rss_bytes": 310841344,
+  "tests": {
+    "tests": 322,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 17,
+    "passed": 305
+  },
+  "runtime_code_sha256": "63108e05718491c2ed0f3ad31f9b78fdb90015d29126895c0cc3a8c14d3261d1",
+  "caveats": [
+    "Python author repository has no declared redistribution license; source/data remain local",
+    "published high-dimensional figure lifting is retained, including low affine rank",
+    "MaF6 reference remains an unapproved empirical approximation; DTLZ5/6 and WFG3 also remain approximate",
+    "technical/finite-pilot approval does not guarantee global convergence or campaign scientific readiness",
+    "no execution of NBI or turning; no final campaign or parameter tuning"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "protected_files": 3548,
+  "counts": {
+    "archive": 2908,
+    "data": 95,
+    "results": 161,
+    "configs/problems": 11,
+    "reports/validation": 356
+  },
+  "ordered_path_content_digest": "73f22a9149a655c729c8fe242e747b160662cec69f89bb268964cbc50f68356e",
+  "preserved": true,
+  "altered_or_missing_count": 0,
+  "final_directory_files": 0
+}

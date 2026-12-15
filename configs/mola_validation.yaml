@@ -1,0 +1,20 @@
+schema: 1
+status: conditional
+campaign_enabled: false
+algorithm: MOLA
+population: 48
+parameter_basis: population from the unchanged study protocol; other settings from the author example
+mola_parameters:
+  refinement: 0.4
+  grids: 30
+  archive_size: 100
+  checkpoint_interval: 1000
+validation_seeds: [202612151, 202612152, 202612153]
+reduced_budget: 997
+pilot_budget: 50000
+pilot_instances: [dtlz2, dtlz7, wfg4, maf6, maf8, maf9]
+remaining_instances: [dtlz5, dtlz6, wfg3, maf13]
+conditions: [Full, DSE]
+budget_policy: optimization-only-v1
+workers: 2
+tuning: prohibited
