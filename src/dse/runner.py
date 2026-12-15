@@ -41,14 +41,18 @@ def read_config(path, overrides=None):
         raise ValueError("A positive integer budget is required")
     if config.get("mode") not in {"smoke", "pilot", "campaign"}:
         raise ValueError("Explicit smoke, pilot or campaign mode required")
-    if config["mode"] == "pilot" and config["algorithm"] != "MOLA":
-        raise ValueError("Pilot mode is reserved for the conditional MOLA validation")
+    if config["mode"] == "pilot" and config["algorithm"] not in {"NSGA-II", "NSGA-III", "MOEA/D", "MOLA"}:
+        raise ValueError("Pilot mode allows only the three evolutionary algorithms or conditional MOLA")
     if config["mode"] == "smoke" and config["budget"] > 1000:
         raise ValueError("Smoke budget is capped at 1000 complete-vector queries")
     spec_path = ROOT / "configs/problems" / f'{config["problem"]}.yaml'
     spec = yaml.safe_load(spec_path.read_text(encoding="utf-8"))
     if spec["name"] != config["problem"]:
         raise ValueError("Problem metadata mismatch")
+    config.setdefault("checkpoint_interval_evaluations", 1)
+    interval = config["checkpoint_interval_evaluations"]
+    if not isinstance(interval, int) or isinstance(interval, bool) or interval < 1:
+        raise ValueError("Positive integer checkpoint interval required")
     config.setdefault("budget_policy", BUDGET_POLICY)
     if config["budget_policy"] != BUDGET_POLICY or config["budget"] > 50000:
         raise ValueError("Invalid optimization budget policy or limit above 50000")
@@ -140,6 +144,12 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
 
     def checkpoint(optimizer=None):
         nonlocal optimization_clock, last_checkpoint_sha, last_checkpoint_physical
+        if optimizer is not None:
+            state["optimizer"] = optimizer
+            due_to_stop = stop_after is not None and state["ledger"].evaluations >= stop_after
+            progress = state["accounting"].summary()["physical_evaluations_this_run"] - (last_checkpoint_physical or 0)
+            if not due_to_stop and progress < config["checkpoint_interval_evaluations"]:
+                return
         was_optimizing = optimization_clock is not None
         flush_optimization()
         if optimizer is not None:
@@ -307,6 +317,7 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
                 state["mola_diagnostics"].append(dict(group=i, **state["optimizer"].diagnostics()))
             used = ledger.evaluations - first["evaluations"]
             state["per_group_optimization"].append({"group": i, "objectives": list(group),
+                "returned_decisions": len(decisions) if config["algorithm"] != "NBI" else None,
                 "allocated": state["allocations"][i], "consumed": used, "unused": state["allocations"][i] - used,
                 "solver_calls": ledger.solver_calls - first["solver_calls"],
                 "gradient_or_jacobian_callbacks": ledger.gradients - first["gradients"],
@@ -329,8 +340,17 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
             f, g, h = np.empty((0, 8)), np.empty((0, 0)), np.empty((0, 0))
             nd_x, nd_f = x, f
         np.savez_compressed(output / "solutions.npz", X=x, F=f, G=g, H=h, nd_X=nd_x, nd_F=nd_f)
-        np.savez_compressed(output / "history.npz", X=np.array([r[0] for r in ledger.history]),
-                            F=np.array([r[1] for r in ledger.history]), phase=np.array([r[4] for r in ledger.history]))
+        history_count = len(ledger.history)
+        history_groups = np.repeat(np.arange(len(state["per_group_optimization"])),
+                                   [g["consumed"] for g in state["per_group_optimization"]])
+        if len(history_groups) != history_count:
+            raise ArithmeticError("History/group counters differ")
+        np.savez_compressed(output / "history.npz",
+            X=np.asarray([r[0] for r in ledger.history]).reshape(history_count, state["problem"].n_var),
+            F=np.asarray([r[1] for r in ledger.history]).reshape(history_count, 8),
+            G=np.asarray([r[2] for r in ledger.history]).reshape(history_count, state["problem"].n_ieq_constr),
+            H=np.asarray([r[3] for r in ledger.history]).reshape(history_count, state["problem"].n_eq_constr),
+            phase=np.array([r[4] for r in ledger.history]), group=history_groups)
         operation_rows = [*accounting.preparation.history, *accounting.verification.history, *accounting.reevaluation.history]
         np.savez_compressed(output / "operational_history.npz", X=np.array([r[0] for r in operation_rows]),
                             F=np.array([r[1] for r in operation_rows]), phase=np.array([r[4] for r in operation_rows]))

@@ -1,0 +1,46 @@
+[
+  {
+    "budget": 1000,
+    "points": 58,
+    "wfg_hv": 0.2610010594190577,
+    "cpu_seconds": 0.1875,
+    "peak_jvm_bytes": 30780840,
+    "wall_seconds": 0.273782599999322,
+    "moocore_hv": 0.26100105941905777,
+    "moocore_wall_seconds": 0.0062633000015921425
+  },
+  {
+    "budget": 5000,
+    "points": 222,
+    "wfg_hv": 0.5621176625223443,
+    "cpu_seconds": 1.03125,
+    "peak_jvm_bytes": 164919536,
+    "wall_seconds": 0.31235000000015134,
+    "moocore_hv": 0.5621176625223446,
+    "moocore_wall_seconds": 1.0270006999999168
+  },
+  {
+    "budget": 10000,
+    "points": 467,
+    "wfg_hv": 0.7523383919050715,
+    "cpu_seconds": 0.484375,
+    "peak_jvm_bytes": 165461040,
+    "wall_seconds": 0.4384303999995609
+  },
+  {
+    "budget": 25000,
+    "points": 2655,
+    "wfg_hv": 0.9961907451815324,
+    "cpu_seconds": 18.21875,
+    "peak_jvm_bytes": 171309072,
+    "wall_seconds": 18.11116570000013
+  },
+  {
+    "budget": 50000,
+    "points": 5058,
+    "wfg_hv": 1.0510162601117583,
+    "cpu_seconds": 32.34375,
+    "peak_jvm_bytes": 174737880,
+    "wall_seconds": 32.270809499999814
+  }
+]

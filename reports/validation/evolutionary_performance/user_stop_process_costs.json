@@ -1,0 +1,66 @@
+[
+  {
+    "pid": 5488,
+    "parent": 4432,
+    "name": "python.exe",
+    "cpu_seconds": 0.0,
+    "peak_rss_bytes": 5525504,
+    "role": "interrupted_diagnostic"
+  },
+  {
+    "pid": 18396,
+    "parent": 5488,
+    "name": "python.exe",
+    "cpu_seconds": 2.171875,
+    "peak_rss_bytes": 101253120,
+    "role": "interrupted_diagnostic"
+  },
+  {
+    "pid": 28984,
+    "parent": 18396,
+    "name": "python.exe",
+    "cpu_seconds": 2.96875,
+    "peak_rss_bytes": 174309376,
+    "role": "interrupted_diagnostic"
+  },
+  {
+    "pid": 29464,
+    "parent": 28984,
+    "name": "java.exe",
+    "cpu_seconds": 287.15625,
+    "peak_rss_bytes": 85282816,
+    "role": "interrupted_diagnostic"
+  },
+  {
+    "pid": 22332,
+    "parent": 18396,
+    "name": "python.exe",
+    "cpu_seconds": 1.90625,
+    "peak_rss_bytes": 153518080,
+    "role": "interrupted_diagnostic"
+  },
+  {
+    "pid": 24924,
+    "parent": 22332,
+    "name": "java.exe",
+    "cpu_seconds": 13.90625,
+    "peak_rss_bytes": 82845696,
+    "role": "interrupted_diagnostic"
+  },
+  {
+    "pid": 2288,
+    "parent": 29480,
+    "name": "python.exe",
+    "cpu_seconds": 6.75,
+    "peak_rss_bytes": 977940480,
+    "role": "finishing_already_started_search"
+  },
+  {
+    "pid": 3296,
+    "parent": 29480,
+    "name": "python.exe",
+    "cpu_seconds": 5.109375,
+    "peak_rss_bytes": 930246656,
+    "role": "finishing_already_started_search"
+  }
+]

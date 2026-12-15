@@ -1,0 +1,911 @@
+{
+  "completed": 113,
+  "total": 180,
+  "failed": 0,
+  "cases": [
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz5",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz6",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "dtlz7",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg3",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-III",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "NSGA-III",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "MOEA/D",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "maf6",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "MOEA/D",
+      "condition": "DSE",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "maf6",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "maf6",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "maf6",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "search_completed"
+    },
+    {
+      "problem": "maf6",
+      "algorithm": "NSGA-II",
+      "condition": "DSE",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "search_completed"
+    }
+  ]
+}

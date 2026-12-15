@@ -54,3 +54,6 @@ reports/validation/optimization_budget/raw/
 /reports/validation/mola/cases/
 /reports/validation/mola/initial_193.json
 /reports/validation/mola/prebatch_997.json
+
+/reports/validation/evolutionary_performance/raw/
+/reports/validation/evolutionary_performance/cases/

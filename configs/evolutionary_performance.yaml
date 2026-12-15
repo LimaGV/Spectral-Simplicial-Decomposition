@@ -1,0 +1,17 @@
+schema: 1
+campaign_enabled: false
+algorithms: [NSGA-II, NSGA-III, MOEA/D]
+instances: [dtlz2, dtlz5, dtlz6, dtlz7, wfg3, wfg4, maf6, maf8, maf9, maf13]
+conditions: [Full, DSE]
+validation_seeds: [202612151, 202612152, 202612153]
+population: 48
+optimization_budget: 50000
+preflight_budget: 997
+checkpoint_interval_evaluations: 5000
+milestones: [1000, 5000, 10000, 25000, 50000]
+workers: 2
+budget_policy: optimization-only-v1
+archive_policy: unchanged final population A; untruncated history B for diagnosis only
+relative_gain_atol: 1.0e-10
+relative_gain_rtol: 1.0e-9
+hypervolume: exact frozen moocore definition

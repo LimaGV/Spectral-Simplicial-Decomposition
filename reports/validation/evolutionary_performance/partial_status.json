@@ -1,0 +1,49 @@
+{
+  "status": "PARTIAL_STOPPED_BY_USER",
+  "planned": 180,
+  "completed_searches": 115,
+  "not_completed_searches": 65,
+  "completed_history_analyses": 13,
+  "completed_searches_with_analysis_pending": 102,
+  "by_problem": {
+    "dtlz2": 18,
+    "dtlz5": 18,
+    "dtlz6": 18,
+    "dtlz7": 18,
+    "maf6": 7,
+    "wfg3": 18,
+    "wfg4": 18
+  },
+  "performance_counts_complete_paired_cohorts": {
+    "A": {
+      "igd_plus": {
+        "improves": 8,
+        "worsens": 11
+      },
+      "hypervolume": {
+        "improves": 8,
+        "worsens": 11
+      }
+    },
+    "B": {
+      "igd_plus": {
+        "improves": 1,
+        "worsens": 1
+      },
+      "hypervolume": {
+        "improves": 1,
+        "worsens": 1
+      }
+    }
+  },
+  "completed_optimization_queries": 5750000,
+  "completed_physical_queries": 5750920,
+  "completed_failures": 0,
+  "analysis_violations": 0,
+  "stopped": true,
+  "final_campaign_enabled": false,
+  "history_analysis_model_queries": 0,
+  "preflight": "60 passed",
+  "focused_tests": "17 passed before stop",
+  "full_suite_and_final_ci": "not executed after user stop"
+}

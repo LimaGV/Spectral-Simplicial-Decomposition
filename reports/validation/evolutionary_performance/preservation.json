@@ -1,0 +1,18 @@
+{
+  "files": 5788,
+  "counts": {
+    "archive": 2890,
+    "data": 95,
+    "results": 161,
+    "reports/validation": 2591,
+    "configs/problems": 11
+  },
+  "path_content_digest": "e7f95b8426b06b237a8fa5c59e303296c9fc875cb9d744eb6aa5f21749ba94d9",
+  "excluded_generated_files": [
+    "__pycache__",
+    "new evolutionary_performance outputs"
+  ],
+  "preserved": true,
+  "changed_count": 0,
+  "results_final_entries": 0
+}

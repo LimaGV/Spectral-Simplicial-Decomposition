@@ -15,6 +15,8 @@ def pytest_collection_modifyitems(items):
     industrial = {"test_dse_original_domain_total_budget_and_global_archive", "test_dse_resume_across_objective_groups"}
     for item in items:
         name = getattr(item, "originalname", None) or item.name.split("[")[0]
+        if os.environ.get("DSE_VALIDATE_WITHOUT_MOLA") == "1" and "mola" in item.nodeid.lower():
+            item.add_marker(pytest.mark.skip(reason="MOLA execution explicitly excluded from evolutionary performance validation"))
         if os.environ.get("DSE_VALIDATE_WITHOUT_NBI") == "1" and (
                 "nbi" in item.nodeid.lower() or name in {
                     "test_all_four_algorithms_full_and_dse_share_exactly_one_frozen_payoff",
@@ -42,3 +44,11 @@ def prevent_excluded_nbi_execution(monkeypatch):
             raise AssertionError("NBI must not execute during the MOLA validation")
         monkeypatch.setattr("dse.runner.solve", forbidden)
         monkeypatch.setattr("dse.nbi.solve", forbidden)
+
+
+@pytest.fixture(autouse=True)
+def prevent_excluded_mola_execution(monkeypatch):
+    if os.environ.get("DSE_VALIDATE_WITHOUT_MOLA") == "1":
+        def forbidden(*args, **kwargs):
+            raise AssertionError("MOLA must not execute during evolutionary performance validation")
+        monkeypatch.setattr("dse.mola.MOLA.__init__", forbidden)

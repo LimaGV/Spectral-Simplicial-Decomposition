@@ -16,6 +16,7 @@ jobs:
       MKL_NUM_THREADS: "1"
       PYTHONUTF8: "1"
       DSE_VALIDATE_WITHOUT_NBI: "1"
+      DSE_VALIDATE_WITHOUT_MOLA: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
@@ -23,7 +24,6 @@ jobs:
           version: "0.12.23"
           enable-cache: true
       - run: uv sync --frozen
-      - run: uv run --frozen python scripts/obtain_mola.py
       - run: uv run --frozen ruff check src scripts tests
       - run: uv run --frozen pytest --junitxml=reports/local/tests.xml
       - run: uv run --frozen python scripts/validate_environment.py

@@ -1,0 +1,31 @@
+{
+  "completed": 3,
+  "total": 180,
+  "failed": 0,
+  "cases": [
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612151,
+      "failure": null,
+      "phase": "completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612153,
+      "failure": null,
+      "phase": "completed"
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "NSGA-II",
+      "condition": "Full",
+      "seed": 202612152,
+      "failure": null,
+      "phase": "completed"
+    }
+  ]
+}

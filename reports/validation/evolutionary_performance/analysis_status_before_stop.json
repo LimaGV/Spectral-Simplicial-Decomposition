@@ -1,0 +1,71 @@
+{
+  "completed": 13,
+  "failed": 0,
+  "cases": [
+    {
+      "case": "dtlz2-MOEAD-DSE-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOEAD-DSE-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOEAD-Full-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOEAD-Full-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOEAD-Full-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOEAD-DSE-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-II-DSE-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-II-DSE-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-II-Full-202612151",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz2-NSGA-II-Full-202612152",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz2-NSGA-II-Full-202612153",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz2-NSGA-II-DSE-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-III-DSE-202612152",
+      "failure": null,
+      "reused": false
+    }
+  ]
+}
