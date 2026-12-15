@@ -1,0 +1,153 @@
+[
+  {
+    "problem": "dtlz2",
+    "dimension": 1,
+    "groups": 4,
+    "full_available": 50000,
+    "dse_available": 50000,
+    "allocations": [
+      12500,
+      12500,
+      12500,
+      12500
+    ],
+    "payoff_record": "ebb610cc1c9122d22d663d78bf3e06ca6358bcf642f797106303200d48a9ddd8"
+  },
+  {
+    "problem": "dtlz5",
+    "dimension": 1,
+    "groups": 7,
+    "full_available": 50000,
+    "dse_available": 50000,
+    "allocations": [
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7142
+    ],
+    "payoff_record": "04fc103b05ae6a285df0adc9c877b2f8a637f33f3adfc4309ed97bec6da5816b"
+  },
+  {
+    "problem": "dtlz6",
+    "dimension": 1,
+    "groups": 7,
+    "full_available": 50000,
+    "dse_available": 50000,
+    "allocations": [
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7142
+    ],
+    "payoff_record": "509c9240cf4dece38d1a3e0999f59153b4eab10a67d07cfac148b8433786ffc4"
+  },
+  {
+    "problem": "dtlz7",
+    "dimension": 1,
+    "groups": 7,
+    "full_available": 50000,
+    "dse_available": 50000,
+    "allocations": [
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7142
+    ],
+    "payoff_record": "d2fb48f590d58e80e786b25977a7128744096afd41e9527e99b764c23581f718"
+  },
+  {
+    "problem": "maf13",
+    "dimension": 1,
+    "groups": 6,
+    "full_available": 50000,
+    "dse_available": 50000,
+    "allocations": [
+      8334,
+      8334,
+      8333,
+      8333,
+      8333,
+      8333
+    ],
+    "payoff_record": "c4942738fe4b4c86827641cd2cbd70ef23f2e3559b25a357e376f5ae62e4a2d3"
+  },
+  {
+    "problem": "maf6",
+    "dimension": 1,
+    "groups": 4,
+    "full_available": 50000,
+    "dse_available": 50000,
+    "allocations": [
+      12500,
+      12500,
+      12500,
+      12500
+    ],
+    "payoff_record": "cf135764afb2fd5221c952251a9ae4f60890fab8e72b7a8e46dafe06171028cc"
+  },
+  {
+    "problem": "maf8",
+    "dimension": 3,
+    "groups": 2,
+    "full_available": 50000,
+    "dse_available": 50000,
+    "allocations": [
+      25000,
+      25000
+    ],
+    "payoff_record": "4d36746f5c02c2de169816f4f1712b9d3d9215b532fd09fb2dc76b9089422d0f"
+  },
+  {
+    "problem": "maf9",
+    "dimension": 2,
+    "groups": 3,
+    "full_available": 50000,
+    "dse_available": 50000,
+    "allocations": [
+      16667,
+      16667,
+      16666
+    ],
+    "payoff_record": "8b56f4b4686e4751f39ea6038c5e27ca52e8730b8304be78f5adabeedb457bb3"
+  },
+  {
+    "problem": "wfg3",
+    "dimension": 1,
+    "groups": 7,
+    "full_available": 50000,
+    "dse_available": 50000,
+    "allocations": [
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7142
+    ],
+    "payoff_record": "93e6da8ac1e8dfa2471f9bd20e1e2fe74d5755a59d43552e1623174d8fd3227b"
+  },
+  {
+    "problem": "wfg4",
+    "dimension": 1,
+    "groups": 4,
+    "full_available": 50000,
+    "dse_available": 50000,
+    "allocations": [
+      12500,
+      12500,
+      12500,
+      12500
+    ],
+    "payoff_record": "68581fa1271db34e3eb29a4b7f65a626e8b36926034e82622f65e7ed5a98e92d"
+  }
+]

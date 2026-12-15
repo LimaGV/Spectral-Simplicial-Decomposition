@@ -76,19 +76,27 @@ def make_optimizer(name, problem, subset, ledger, population, seed):
 def evolve(algorithm, allocation, checkpoint=None):
     """Resume an ask/tell trajectory, truncating only its final batch before evaluation."""
     if allocation < algorithm.pop_size:
-        raise ValueError("Allocation cannot initialize a population")
+        algorithm.budget_stop_reason = "insufficient_allocation_for_initial_population"
+        return np.empty((0, algorithm.problem.n_var))
     while algorithm.evaluator.n_eval < allocation:
+        if not algorithm.has_next():
+            algorithm.budget_stop_reason = "optimizer_terminated_early"
+            break
         infills = algorithm.ask()
         if infills is None or not len(infills):
-            raise RuntimeError("Optimizer stopped before the requested allocation")
+            algorithm.budget_stop_reason = "optimizer_stopped_early"
+            break
         count = min(len(infills), allocation - algorithm.evaluator.n_eval)
         if isinstance(algorithm, ParallelMOEAD) and algorithm.indices is not None:
             algorithm.indices = algorithm.indices[:count]
         infills = infills[:count]
+        algorithm.problem.phase = "optimization_initialization" if algorithm.evaluator.n_eval == 0 else "optimization"
         algorithm.evaluator.eval(algorithm.problem, infills)
         algorithm.tell(infills=infills)
         if checkpoint is not None:
             checkpoint(algorithm)
-    if algorithm.evaluator.n_eval != allocation:
-        raise ArithmeticError("Evolutionary evaluation accounting mismatch")
-    return algorithm.pop.get("X")
+    if algorithm.evaluator.n_eval > allocation:
+        raise ArithmeticError("Evolutionary evaluation ceiling exceeded")
+    if algorithm.evaluator.n_eval == allocation:
+        algorithm.budget_stop_reason = "allocation_completed"
+    return algorithm.pop.get("X") if algorithm.pop is not None else np.empty((0, algorithm.problem.n_var))

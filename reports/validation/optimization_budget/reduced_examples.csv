@@ -1,0 +1,13 @@
+problem,algorithm,condition,optimization_evaluations,physical_evaluations_this_run,individual_functions_this_run,optimization_allocations
+dtlz2,NSGA-II,Full,67,75,600,[67]
+dtlz2,NSGA-II,DSE,67,75,600,"[17, 17, 17, 16]"
+dtlz2,NSGA-III,Full,67,75,600,[67]
+dtlz2,NSGA-III,DSE,67,75,600,"[17, 17, 17, 16]"
+dtlz2,MOEA/D,Full,67,75,600,[67]
+dtlz2,MOEA/D,DSE,67,75,600,"[17, 17, 17, 16]"
+dtlz5,NSGA-II,Full,67,75,600,[67]
+dtlz5,NSGA-II,DSE,67,75,600,"[10, 10, 10, 10, 9, 9, 9]"
+dtlz5,NSGA-III,Full,67,75,600,[67]
+dtlz5,NSGA-III,DSE,67,75,600,"[10, 10, 10, 10, 9, 9, 9]"
+dtlz5,MOEA/D,Full,67,75,600,[67]
+dtlz5,MOEA/D,DSE,67,75,600,"[10, 10, 10, 10, 9, 9, 9]"

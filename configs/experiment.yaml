@@ -51,7 +51,7 @@ workers_maximum: 2
 fresh_decomposition_per_run: false
 payoff_policy: geometric-payoff-selection-v2
 frozen_payoff_store: data/payoffs/geometric-payoff-selection-v2-dtlz7-wfg4
-shared_preparation_accounting: instrumented_unallocated_campaign_blocked
+shared_preparation_accounting: once_per_instance_separate_not_amortized
 references_outside_run_budget: true
 campaign_plan: reports/validation/references_and_metrics/campaign_plan.csv
 active_instances:
@@ -68,3 +68,7 @@ active_instances:
 temporarily_excluded_instances:
 - turning
 metric_reference_store: data/references/frozen/reference-metrics-v1
+budget_policy: optimization-only-v1
+budget_scope: optimization_only
+operational_costs_outside_optimization_budget: true
+population_initialization_counts_as_optimization: true

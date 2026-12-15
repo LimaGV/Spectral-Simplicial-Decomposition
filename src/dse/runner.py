@@ -11,13 +11,13 @@ from time import perf_counter, process_time
 import numpy as np
 import yaml
 
-from .budget import Ledger
+from .execution_budget import BUDGET_POLICY, ExecutionAccounting, StageTimes, split_budget
 from .checkpoint import atomic_json, fingerprint, load, save
 from .environment import ROOT, capture, code_hash
 from .geometry import select_cover
 from .metrics import indicators, nondominated
 from .reference_store import DEFAULT_REFERENCE_STORE, load_reference
-from .nbi import solve
+from .nbi import chim, solve
 from .optimizers import evolve, make_optimizer
 from .payoff_candidates import HISTORICAL_POLICY, POLICY
 from .payoff_store import DEFAULT_STORE, load_selected, restore_for_run
@@ -44,13 +44,14 @@ def read_config(path, overrides=None):
     spec = yaml.safe_load(spec_path.read_text(encoding="utf-8"))
     if spec["name"] != config["problem"]:
         raise ValueError("Problem metadata mismatch")
+    config.setdefault("budget_policy", BUDGET_POLICY)
+    if config["budget_policy"] != BUDGET_POLICY or config["budget"] > 50000:
+        raise ValueError("Invalid optimization budget policy or limit above 50000")
     config.setdefault("payoff_policy", POLICY)
     if config["payoff_policy"] not in {HISTORICAL_POLICY, POLICY}:
         raise ValueError("Unknown payoff policy")
     if config["payoff_policy"] == POLICY:
         config.setdefault("payoff_store", DEFAULT_STORE)
-        if config["budget"] < 8:
-            raise ValueError("Frozen payoff verification requires eight queries")
     active = yaml.safe_load((ROOT / "configs/benchmarks.yaml").read_text())["instances"]
     if config["problem"] not in active:
         raise ValueError("Problem is temporarily inactive in the current study")
@@ -61,10 +62,10 @@ def read_config(path, overrides=None):
 def campaign_gate(config, allow_campaign=False):
     if config["mode"] != "campaign":
         return
-    if config.get("payoff_policy") == POLICY:
-        raise RuntimeError("Final campaign disabled: shared payoff preparation allocation is unresolved")
     protocol = yaml.safe_load((ROOT / "configs/experiment.yaml").read_text())
     readiness = json.loads((ROOT / "configs/readiness.json").read_text())
+    if config.get("budget_policy", BUDGET_POLICY) != protocol.get("budget_policy", BUDGET_POLICY):
+        raise RuntimeError("Final campaign disabled: optimization budget policy differs")
     if config.get("payoff_policy") != protocol.get("payoff_policy", HISTORICAL_POLICY):
         raise RuntimeError("Final campaign disabled: payoff policy differs from the frozen study protocol")
     if not allow_campaign or not protocol["campaign_enabled"] or not readiness["ready"]:
@@ -80,34 +81,30 @@ def _last_evaluations(ledger, x):
 
 
 def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=None, overrides=None):
+    entry = (perf_counter(), process_time())
     config, spec = read_config(config_path, overrides)
     campaign_gate(config, allow_campaign)
     output = Path(output).resolve()
     if config["mode"] == "smoke" and "final" in {p.lower() for p in output.parts}:
         raise ValueError("Smoke results cannot be written into a final directory")
     provenance = capture()
-    frozen = None
-    frozen_load_wall, frozen_load_cpu = 0., 0.
+    frozen, frozen_load_wall, frozen_load_cpu = None, 0., 0.
     if config["payoff_policy"] == POLICY:
-        load_started, load_cpu = perf_counter(), process_time()
+        started = (perf_counter(), process_time())
         store = Path(config["payoff_store"])
         frozen = load_selected(store if store.is_absolute() else ROOT / store, config["problem"], spec)
-        frozen_load_wall, frozen_load_cpu = perf_counter() - load_started, process_time() - load_cpu
+        frozen_load_wall, frozen_load_cpu = perf_counter() - started[0], process_time() - started[1]
     metric_reference, reference_path = None, None
     if config.get("compute_metrics", True):
         metric_reference, reference_path = load_reference(config["problem"], spec, config["metric_reference_store"])
-    reference_sha = None
-    if reference_path and reference_path.exists():
-        import hashlib
-        reference_sha = hashlib.sha256(reference_path.read_bytes()).hexdigest()
     import hashlib
-    from ._legacy.turning import DATA
-    data_sha = hashlib.sha256(DATA.read_bytes()).hexdigest() if config["problem"] == "turning" else None
+    reference_sha = hashlib.sha256(reference_path.read_bytes()).hexdigest() if reference_path else None
     identity = fingerprint({"config": config, "spec": spec, "code": code_hash(),
-                            "packages": provenance["all_packages"], "python": provenance["python"],
-                            "reference_sha256": reference_sha, "data_sha256": data_sha,
-                            "metric_reference_record": metric_reference["record_sha256"] if metric_reference else None,
-                            "selected_payoff": frozen["record_sha256"] if frozen else None})
+        "packages": provenance["all_packages"], "python": provenance["python"],
+        "reference_sha256": reference_sha,
+        "metric_reference_record": metric_reference["record_sha256"] if metric_reference else None,
+        "selected_payoff": frozen["record_sha256"] if frozen else None,
+        "budget_policy": BUDGET_POLICY})
     if (output / "result.json").exists():
         result = json.loads((output / "result.json").read_text())
         if resume and result["identity"] == identity:
@@ -123,30 +120,85 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
         raise RuntimeError("Run is locked. Inspect the recorded PID before recovering a stale lock.") from None
     with os.fdopen(descriptor, "w") as stream:
         stream.write(json.dumps({"pid": os.getpid(), "identity": identity}))
-    wall, cpu = perf_counter(), process_time()
-    state = None
+    prelude = (perf_counter() - entry[0], process_time() - entry[1])
+    state, optimization_clock, unsafe_receipt = None, None, None
+    last_checkpoint_sha, last_checkpoint_physical = None, None
+
+    def flush_optimization():
+        nonlocal optimization_clock
+        if optimization_clock is not None:
+            state["timings"].elapsed("optimization", optimization_clock)
+            optimization_clock = None
+
+    def checkpoint(optimizer=None):
+        nonlocal optimization_clock, last_checkpoint_sha, last_checkpoint_physical
+        was_optimizing = optimization_clock is not None
+        flush_optimization()
+        if optimizer is not None:
+            state["optimizer"] = optimizer
+        started = (perf_counter(), process_time())
+        snapshot = dict(state)
+        snapshot["wall_accumulated"] += perf_counter() - entry[0]
+        snapshot["cpu_accumulated"] += process_time() - entry[1]
+        save(output, identity, snapshot)
+        meta = json.loads((output / "checkpoint.json").read_text())
+        last_checkpoint_sha = meta["sha256"]
+        last_checkpoint_physical = state["accounting"].summary()["physical_evaluations_this_run"]
+        state["timings"].elapsed("checkpoint_io", started)
+        if stop_after is not None and state["ledger"].evaluations >= stop_after:
+            raise InterruptedError("Intentional infrastructure checkpoint interruption")
+        if was_optimizing:
+            optimization_clock = (perf_counter(), process_time())
+
     try:
         if resume and (output / "checkpoint.json").exists():
+            started = (perf_counter(), process_time())
             state = load(output, identity)
-            state["wall_accumulated"] += frozen_load_wall
-            state["cpu_accumulated"] += frozen_load_cpu
+            meta = json.loads((output / "checkpoint.json").read_text())
+            last_checkpoint_sha = meta["sha256"]
+            last_checkpoint_physical = state["accounting"].summary()["physical_evaluations_this_run"]
+            receipt_path = output / "timing_receipt.json"
+            if receipt_path.exists():
+                receipt = json.loads(receipt_path.read_text())
+                if receipt["checkpoint_sha256"] == last_checkpoint_sha:
+                    if not receipt["resume_safe"]:
+                        unsafe_receipt = receipt
+                        raise RuntimeError("Physical queries advanced beyond the saved checkpoint; refusing an unaccounted rollback")
+                    state["timings"].values = receipt["timings"]
+                    state["wall_accumulated"] = receipt["wall_time"]
+                    state["cpu_accumulated"] = receipt["cpu_time"]
+            state["timings"].add("preparation_specific", *prelude)
+            state["timings"].elapsed("preparation_specific", started)
             state["frozen_load_wall_total"] += frozen_load_wall
             state["frozen_load_cpu_total"] += frozen_load_cpu
         else:
+            if resume and (output / "error.json").exists():
+                raise RuntimeError("No durable checkpoint exists for this failed attempt; refusing an unaccounted restart")
+            accounting, timings = ExecutionAccounting(config["budget"]), StageTimes()
+            timings.add("preparation_specific", *prelude)
+            state = {"accounting": accounting, "ledger": accounting.optimization, "timings": timings,
+                     "wall_accumulated": 0., "cpu_accumulated": 0.,
+                     "frozen_load_wall_total": frozen_load_wall, "frozen_load_cpu_total": frozen_load_cpu}
+            started = (perf_counter(), process_time())
             problem = make_problem(spec)
-            ledger = Ledger(config["budget"])
-            prep_wall, prep_cpu = perf_counter(), process_time()
-            needs_payoff = frozen is not None or config["condition"] == "DSE" or config["algorithm"] == "NBI"
             ax, payoff, diagnostics, spectrum, points = None, None, [], None, None
             groups, fractions = (tuple(range(8)),), ()
+            needs_payoff = frozen is not None or config["condition"] == "DSE" or config["algorithm"] == "NBI"
+            anchor_wall, anchor_cpu, spectral_wall, spectral_cpu = 0., 0., 0., 0.
             if needs_payoff:
                 if frozen is not None:
-                    ax, payoff, frozen_spectrum, frozen_points, frozen_groups, frozen_fractions, diagnostics = restore_for_run(frozen, problem, ledger)
+                    verify_start = (perf_counter(), process_time())
+                    ax, payoff, frozen_spectrum, frozen_points, frozen_groups, frozen_fractions, diagnostics = restore_for_run(frozen, problem, accounting.verification)
+                    restored = (perf_counter(), process_time())
+                    model_end = accounting.verification.last_evaluation_end
+                    anchor_wall, anchor_cpu = model_end[0] - verify_start[0], model_end[1] - verify_start[1]
+                    spectral_wall, spectral_cpu = restored[0] - model_end[0], restored[1] - model_end[1]
                     if config["condition"] == "DSE":
                         spectrum, points, groups, fractions = frozen_spectrum, frozen_points, frozen_groups, frozen_fractions
                 else:
-                    ax, payoff, diagnostics = anchor_decisions(config["problem"], problem, ledger)
+                    ax, payoff, diagnostics = anchor_decisions(config["problem"], problem, accounting.preparation)
                 if config["condition"] == "DSE" and frozen is None:
+                    spectral_start = (perf_counter(), process_time())
                     spectrum = decompose(payoff)
                     if not spectrum.rank:
                         raise ValueError("Zero-rank payoff: no DSE decomposition can be selected")
@@ -154,145 +206,194 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
                     groups, fractions = select_cover(points)
                     if not groups:
                         raise ValueError("No full objective cover exists")
-            count = len(groups)
-            quotient, remainder = divmod(ledger.remaining, count)
-            allocations = [quotient + int(i < remainder) for i in range(count)]
-            state = {"problem": problem, "ledger": ledger, "groups": groups,
-                     "fractions": fractions, "anchor_x": ax, "payoff": payoff,
-                     "spectrum": spectrum, "points": points, "diagnostics": diagnostics,
-                     "allocations": allocations, "group": 0, "optimizer": None,
-                     "decisions": [], "solver_status": [], "nbi_beta": 0,
-                     "preparation_time": perf_counter() - prep_wall + frozen_load_wall,
-                     "preparation_cpu": process_time() - prep_cpu + frozen_load_cpu,
-                     "wall_accumulated": frozen_load_wall, "cpu_accumulated": frozen_load_cpu,
-                     "frozen_load_wall_total": frozen_load_wall, "frozen_load_cpu_total": frozen_load_cpu}
-            state["shared_preparation"] = frozen["costs"] if frozen else None
+                    spectral_wall, spectral_cpu = perf_counter() - spectral_start[0], process_time() - spectral_start[1]
+            accounting.seed_optimization_cache(problem)
+            state.update(problem=problem, groups=groups, fractions=fractions, anchor_x=ax, payoff=payoff,
+                         spectrum=spectrum, points=points, diagnostics=diagnostics,
+                         allocations=split_budget(config["budget"], len(groups)), group=0, optimizer=None,
+                         decisions=[], solver_status=[], nbi_beta=0, current_group_start=None,
+                         per_group_optimization=[], shared_preparation=frozen["costs"] if frozen else None)
             if needs_payoff:
                 np.savez_compressed(output / "decomposition.npz", anchor_x=ax, payoff=payoff,
-                                    normalized=spectrum.normalized if spectrum else np.empty(0),
-                                    basis=spectrum.basis if spectrum else np.empty(0),
-                                    singular=spectrum.singular if spectrum else np.empty(0),
-                                    energy=spectrum.energy if spectrum else np.empty(0),
-                                    points=points if points is not None else np.empty(0))
-            atomic_json(output / "config.json", {"run": config, "instance": spec,
-                                                   "environment": provenance, "identity": identity})
-            atomic_json(output / "geometry.json", {
-                "groups": [list(g) for g in groups], "pair_overlap_fractions": list(fractions),
+                    normalized=spectrum.normalized if spectrum else np.empty(0),
+                    basis=spectrum.basis if spectrum else np.empty(0),
+                    singular=spectrum.singular if spectrum else np.empty(0), energy=spectrum.energy if spectrum else np.empty(0),
+                    points=points if points is not None else np.empty(0))
+            atomic_json(output / "config.json", {"run": config, "instance": spec, "environment": provenance, "identity": identity})
+            atomic_json(output / "geometry.json", {"groups": [list(g) for g in groups], "pair_overlap_fractions": list(fractions),
                 "anchor_diagnostics": diagnostics, "zero_based_labels": True,
                 "effective_rank": spectrum.effective_rank if spectrum else None,
                 "dimension": spectrum.dimensions["ceil"] if spectrum else None,
                 "numerical_rank": spectrum.rank if spectrum else None,
                 "singular_values": spectrum.singular.tolist() if spectrum else None,
-                "exhaustive_candidates": True, "overlap_tolerance": 1e-8,
-                "payoff_policy": config["payoff_policy"],
+                "payoff_policy": config["payoff_policy"], "budget_policy": BUDGET_POLICY,
                 "selected_payoff_id": frozen["selection_id"] if frozen else None,
                 "selected_payoff_record": frozen["record_sha256"] if frozen else None})
+            timings.add("anchor_verification", anchor_wall, anchor_cpu)
+            timings.add("spectral_simplicial", spectral_wall, spectral_cpu)
+            timings.add("preparation_specific", perf_counter() - started[0] - anchor_wall - spectral_wall,
+                        process_time() - started[1] - anchor_cpu - spectral_cpu)
 
-        def checkpoint(optimizer=None):
-            if optimizer is not None:
-                state["optimizer"] = optimizer
-            checkpoint_state = dict(state)
-            checkpoint_state["wall_accumulated"] += perf_counter() - wall
-            checkpoint_state["cpu_accumulated"] += process_time() - cpu
-            save(output, identity, checkpoint_state)
-            if stop_after is not None and state["ledger"].evaluations >= stop_after:
-                raise InterruptedError("Intentional infrastructure checkpoint interruption")
-
+        accounting, ledger, timings = state["accounting"], state["ledger"], state["timings"]
         checkpoint()
         while state["group"] < len(state["groups"]):
-            i = state["group"]
-            group = state["groups"][i]
+            i, group = state["group"], state["groups"][state["group"]]
+            if state["current_group_start"] is None:
+                state["current_group_start"] = ledger.summary()
+            first = state["current_group_start"]
+            ledger.ceiling = first["evaluations"] + state["allocations"][i]
             if config["algorithm"] == "NBI":
-                state["ledger"].ceiling = state.get("nbi_group_ceiling")
-                if state["ledger"].ceiling is None:
-                    state["ledger"].ceiling = state["ledger"].evaluations + state["allocations"][i]
-                    state["nbi_group_ceiling"] = state["ledger"].ceiling
-                from pymoo.util.ref_dirs import get_reference_directions
-                betas = get_reference_directions("das-dennis", len(group),
-                                                 n_partitions=config.get("nbi_partitions", 1))
-                for b in range(state["nbi_beta"], len(betas)):
-                    decision, status = solve(state["problem"], group, state["anchor_x"],
-                                             state["payoff"], betas[b], state["ledger"],
-                                             maxiter=config.get("nbi_maxiter", 100))
+                if "nbi_betas" not in state:
+                    started = (perf_counter(), process_time())
+                    from pymoo.util.ref_dirs import get_reference_directions
+                    state["nbi_betas"] = get_reference_directions("das-dennis", len(group), n_partitions=config.get("nbi_partitions", 1))
+                    try:
+                        state["nbi_chim"] = chim(state["payoff"][np.ix_(group, group)])
+                        state["nbi_chim_error"] = None
+                    except ValueError as error:
+                        state["nbi_chim"], state["nbi_chim_error"] = None, str(error)
+                    timings.elapsed("preparation_specific", started)
+                for b in range(state["nbi_beta"], len(state["nbi_betas"])):
+                    if state["nbi_chim_error"] is not None:
+                        decision, status = None, {"status": "degenerate_chim", "message": state["nbi_chim_error"]}
+                    else:
+                        optimization_clock = (perf_counter(), process_time())
+                        try:
+                            decision, status = solve(state["problem"], group, state["anchor_x"], state["payoff"],
+                                state["nbi_betas"][b], ledger, maxiter=config.get("nbi_maxiter", 100), prepared_chim=state["nbi_chim"])
+                        finally:
+                            flush_optimization()
                     state["solver_status"].append(dict(group=i, beta=b, **status))
                     if decision is not None:
                         state["decisions"].append(np.atleast_2d(decision))
                     state["nbi_beta"] = b + 1
                     checkpoint()
+                reason = "degenerate_chim" if state["nbi_chim_error"] else "nbi_subproblems_completed"
             else:
                 if state["optimizer"] is None:
-                    state["optimizer"] = make_optimizer(config["algorithm"], state["problem"],
-                                                        group, state["ledger"],
+                    started = (perf_counter(), process_time())
+                    state["optimizer"] = make_optimizer(config["algorithm"], state["problem"], group, ledger,
                                                         config["population"], config["seed"] + i)
-                decisions = evolve(state["optimizer"], state["allocations"][i], checkpoint)
-                state["decisions"].append(decisions)
-                state["solver_status"].append({"group": i, "status": "allocation_completed"})
-            state["optimizer"] = None
-            state["ledger"].ceiling = None
-            state.pop("nbi_group_ceiling", None)
+                    timings.elapsed("preparation_specific", started)
+                optimization_clock = (perf_counter(), process_time())
+                try:
+                    decisions = evolve(state["optimizer"], state["allocations"][i], checkpoint)
+                finally:
+                    flush_optimization()
+                if len(decisions):
+                    state["decisions"].append(decisions)
+                reason = getattr(state["optimizer"], "budget_stop_reason", "allocation_completed")
+                state["solver_status"].append({"group": i, "status": reason})
+            used = ledger.evaluations - first["evaluations"]
+            state["per_group_optimization"].append({"group": i, "objectives": list(group),
+                "allocated": state["allocations"][i], "consumed": used, "unused": state["allocations"][i] - used,
+                "solver_calls": ledger.solver_calls - first["solver_calls"],
+                "gradient_or_jacobian_callbacks": ledger.gradients - first["gradients"],
+                "jacobians": ledger.jacobians - first["jacobians"], "cache_hits": ledger.cache_hits - first["cache_hits"],
+                "status": reason})
+            state["optimizer"], state["current_group_start"], ledger.ceiling = None, None, None
             state["group"] += 1
             state["nbi_beta"] = 0
+            for key in ("nbi_betas", "nbi_chim", "nbi_chim_error"):
+                state.pop(key, None)
             checkpoint()
-        ledger = state["ledger"]
+        ledger.closed = True
+        checkpoint()
+        started = (perf_counter(), process_time())
         x = np.vstack(state["decisions"]) if state["decisions"] else np.empty((0, spec["n_variables"]))
         if len(x):
-            f, g, h = _last_evaluations(ledger, x)
+            f, g, h = accounting.final_vectors(state["problem"], x)
             nd_x, nd_f = nondominated(x, f, g, h)
         else:
             f, g, h = np.empty((0, 8)), np.empty((0, 0)), np.empty((0, 0))
             nd_x, nd_f = x, f
         np.savez_compressed(output / "solutions.npz", X=x, F=f, G=g, H=h, nd_X=nd_x, nd_F=nd_f)
         np.savez_compressed(output / "history.npz", X=np.array([r[0] for r in ledger.history]),
-                            F=np.array([r[1] for r in ledger.history]),
-                            phase=np.array([r[4] for r in ledger.history]))
+                            F=np.array([r[1] for r in ledger.history]), phase=np.array([r[4] for r in ledger.history]))
+        operation_rows = [*accounting.preparation.history, *accounting.verification.history, *accounting.reevaluation.history]
+        np.savez_compressed(output / "operational_history.npz", X=np.array([r[0] for r in operation_rows]),
+                            F=np.array([r[1] for r in operation_rows]), phase=np.array([r[4] for r in operation_rows]))
+        timings.elapsed("postprocessing", started)
+        checkpoint()
+        started = (perf_counter(), process_time())
         metrics = dict(igd_plus=None, hypervolume=None, spacing=None, gain_entropy=None)
-        if config.get("compute_metrics", True) and reference_path and reference_path.exists():
+        if config.get("compute_metrics", True) and reference_path is not None:
             with np.load(reference_path, allow_pickle=False) as ref:
                 metrics = indicators(nd_f, ref["F"], metric_reference["ideal"], metric_reference["nadir"], metric_reference["hv_reference_normalized"])
+        timings.elapsed("metrics", started)
+        actual = accounting.summary()
+        shared = state["shared_preparation"]
+        shared_queries = shared["ledger"]["evaluations"] if shared else 0
+        wall_time = state["wall_accumulated"] + perf_counter() - entry[0]
+        cpu_time = state["cpu_accumulated"] + process_time() - entry[1]
+        phases = dict(timings.values)
+        phases["orchestration_other"] = {"wall_seconds": max(0., wall_time - sum(v["wall_seconds"] for v in phases.values())),
+                                         "cpu_seconds": max(0., cpu_time - sum(v["cpu_seconds"] for v in phases.values()))}
+        phases["execution_complete"] = {"wall_seconds": wall_time, "cpu_seconds": cpu_time}
         spectrum = state["spectrum"]
-        result = {"metric_reference_id": metric_reference["reference_id"] if metric_reference else None,
-                  "metric_reference_record": metric_reference["record_sha256"] if metric_reference else None,
-                  "metric_normalization": {k: metric_reference[k] for k in ("ideal", "nadir", "hv_reference_normalized")} if metric_reference else None,
-                  "identity": identity, "problem": config["problem"], "algorithm": config["algorithm"],
-                  "condition": config["condition"], "seed": config["seed"], "mode": config["mode"],
-                  "n_objectives": 8, "n_variables": spec["n_variables"],
-                  "effective_rank": spectrum.effective_rank if spectrum else None,
-                  "spectral_dimension": spectrum.dimensions["ceil"] if spectrum else None,
-                  "n_simplices": len(state["groups"]) if spectrum else None,
-                  "objective_groups": [list(g) for g in state["groups"]],
-                  "maximum_overlap": max(state["fractions"], default=0.) if spectrum else None,
-                  "budget_total": ledger.limit, "evaluations_consumed": ledger.evaluations,
-                  "counters": ledger.summary(), "preparation_time": state["preparation_time"],
-                  "preparation_cpu": state["preparation_cpu"],
-                  "wall_time": state["wall_accumulated"] + perf_counter() - wall,
-                  "cpu_time": state["cpu_accumulated"] + process_time() - cpu,
-                  "nondominated_count": len(nd_f), "solver_status": state["solver_status"],
-                  "reused_decomposition": bool(frozen and config["condition"] == "DSE"),
-                  "additional_reevaluations": ledger.phases.get("frozen_payoff_verification", 0),
-                  "additional_output_reevaluations": 0,
-                  "payoff_policy": config["payoff_policy"],
-                  "selected_payoff_id": frozen["selection_id"] if frozen else None,
-                  "selected_payoff_record": frozen["record_sha256"] if frozen else None,
-                  "frozen_verification_queries": ledger.phases.get("frozen_payoff_verification", 0),
-                  "shared_preparation": state["shared_preparation"],
-                  "payoff_migration_source": frozen.get("migration_source") if frozen else None,
-                  "shared_migration_verification": frozen.get("migration_verification") if frozen else None,
-                  "shared_preparation_queries": state["shared_preparation"]["ledger"]["evaluations"] if state["shared_preparation"] else 0,
-                  "inclusive_queries_if_full_shared_charge": ledger.evaluations + (state["shared_preparation"]["ledger"]["evaluations"] if state["shared_preparation"] else 0),
-                  "shared_preparation_allocation": "unresolved; campaign blocked" if frozen else "historical per-run preparation",
-                  "frozen_load_wall_total": state["frozen_load_wall_total"],
-                  "frozen_load_cpu_total": state["frozen_load_cpu_total"],
-                  "reevaluation_policy": "charged frozen-anchor checks; outputs reuse charged full vectors" if frozen else "reuse full vectors already charged to ledger",
-                  "scientific_final": config["mode"] == "campaign", **metrics}
+        preparation_fields = ("preparation_specific", "anchor_verification", "spectral_simplicial")
+        result = {"identity": identity, "problem": config["problem"], "algorithm": config["algorithm"],
+            "condition": config["condition"], "seed": config["seed"], "mode": config["mode"],
+            "budget_policy": BUDGET_POLICY, "budget_scope": "optimization_only", "budget_total": ledger.limit,
+            "optimization_budget": ledger.limit, "evaluations_consumed": ledger.evaluations,
+            "optimization_evaluations": ledger.evaluations, "optimization_unused": ledger.limit - ledger.evaluations,
+            "optimization_allocations": state["allocations"], "optimization_by_group": state["per_group_optimization"],
+            "counters": ledger.summary(), "counters_scope": "optimization_only", "physical_accounting": actual,
+            "physical_evaluations_this_run": actual["physical_evaluations_this_run"],
+            "individual_functions_this_run": actual["individual_functions_this_run"],
+            "run_preparation_queries": accounting.preparation.evaluations,
+            "frozen_verification_queries": accounting.verification.evaluations,
+            "additional_output_reevaluations": accounting.reevaluation.evaluations,
+            "additional_reevaluations": accounting.verification.evaluations + accounting.reevaluation.evaluations,
+            "n_objectives": 8, "n_variables": spec["n_variables"],
+            "effective_rank": spectrum.effective_rank if spectrum else None,
+            "spectral_dimension": spectrum.dimensions["ceil"] if spectrum else None,
+            "n_simplices": len(state["groups"]) if spectrum else None,
+            "objective_groups": [list(g) for g in state["groups"]], "maximum_overlap": max(state["fractions"], default=0.),
+            "nondominated_count": len(nd_f), "solver_status": state["solver_status"],
+            "phase_times": phases, "wall_time": wall_time, "cpu_time": cpu_time,
+            "preparation_time": sum(phases[k]["wall_seconds"] for k in preparation_fields),
+            "preparation_cpu": sum(phases[k]["cpu_seconds"] for k in preparation_fields),
+            "timing_convention": "exclusive measured phases plus execution total; frozen spectral phase includes residual/dimension/simplex validation; checkpoints excluded from optimization; final result write not included",
+            "shared_preparation": shared, "shared_preparation_queries": shared_queries,
+            "shared_preparation_scope": "realized once per instance; historical provenance; no new physical queries and no amortization",
+            "shared_preparation_reference": frozen["record_sha256"] if frozen else None,
+            "standalone_application_evaluations_estimate": shared_queries + actual["physical_evaluations_this_run"],
+            "standalone_application_time_estimate": {"cpu_seconds": cpu_time + (shared["cpu_seconds"] if shared else 0.),
+                                                      "wall_seconds": wall_time + (shared["wall_seconds"] if shared else 0.)},
+            "shared_preparation_timing_detail": "original artifact costs retained; historical spectral/simplicial sub-times not separately available",
+            "reused_decomposition": bool(frozen and config["condition"] == "DSE"),
+            "frozen_load_wall_total": state["frozen_load_wall_total"], "frozen_load_cpu_total": state["frozen_load_cpu_total"],
+            "payoff_policy": config["payoff_policy"], "selected_payoff_id": frozen["selection_id"] if frozen else None,
+            "selected_payoff_record": frozen["record_sha256"] if frozen else None,
+            "payoff_migration_source": frozen.get("migration_source") if frozen else None,
+            "shared_migration_verification": frozen.get("migration_verification") if frozen else None,
+            "reevaluation_policy": "after search only; full-vector cache first, unique physical misses outside optimization budget",
+            "metric_reference_id": metric_reference["reference_id"] if metric_reference else None,
+            "metric_reference_record": metric_reference["record_sha256"] if metric_reference else None,
+            "metric_normalization": {k: metric_reference[k] for k in ("ideal", "nadir", "hv_reference_normalized")} if metric_reference else None,
+            "scientific_final": config["mode"] == "campaign", **metrics}
         atomic_json(output / "result.json", result)
         return result
     except BaseException as exc:
+        if state is not None:
+            flush_optimization()
+            actual = unsafe_receipt["physical_accounting"] if unsafe_receipt else state["accounting"].summary()
+            if last_checkpoint_sha is not None and unsafe_receipt is None:
+                atomic_json(output / "timing_receipt.json", {"checkpoint_sha256": last_checkpoint_sha,
+                    "resume_safe": actual["physical_evaluations_this_run"] == last_checkpoint_physical,
+                    "timings": state["timings"].values,
+                    "wall_time": state["wall_accumulated"] + perf_counter() - entry[0],
+                    "cpu_time": state["cpu_accumulated"] + process_time() - entry[1], "physical_accounting": actual})
+        else:
+            actual = None
         atomic_json(output / "error.json", {"type": type(exc).__name__, "message": str(exc),
-                                            "traceback": traceback.format_exc(),
-                                            "evaluations": state["ledger"].summary() if state else None})
+            "traceback": traceback.format_exc(), "physical_accounting": actual,
+            "evaluations": state["ledger"].summary() if state else None})
         raise
     finally:
         lock.unlink(missing_ok=True)
+
 
 
 def main():

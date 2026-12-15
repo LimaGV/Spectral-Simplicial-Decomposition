@@ -117,7 +117,8 @@ def test_all_four_algorithms_full_and_dse_share_exactly_one_frozen_payoff(tmp_pa
             digests.add(result["selected_payoff_record"])
             assert result["frozen_verification_queries"] == 8
             assert result["shared_preparation_queries"] == 16
-            assert result["inclusive_queries_if_full_shared_charge"] == result["evaluations_consumed"] + 16
+            assert result["standalone_application_evaluations_estimate"] == result["physical_evaluations_this_run"] + 16
+            assert result["physical_evaluations_this_run"] == result["optimization_evaluations"] + 8
             assert result["evaluations_consumed"] <= 64
             if algorithm != "NBI":
                 assert result["evaluations_consumed"] == 64
@@ -146,9 +147,9 @@ def test_resume_does_not_repeat_frozen_verification_or_shared_preparation(tmp_pa
         np.testing.assert_array_equal(a["F"], b["F"])
 
 
-def test_campaign_stays_blocked_even_if_general_readiness_is_bypassed():
+def test_campaign_stays_blocked_by_remaining_scientific_readiness():
     with patch("dse.runner.load_selected", side_effect=AssertionError("not a selection action")):
-        with pytest.raises(RuntimeError, match="shared payoff preparation allocation"):
+        with pytest.raises(RuntimeError, match="Final campaign disabled"):
             campaign_gate({"mode": "campaign", "payoff_policy": POLICY}, True)
 
 
@@ -194,7 +195,7 @@ def test_public_snapshot_activation_retains_exact_hash_and_shared_cost(tmp_path)
     assert load_selected(tmp_path, "dtlz5", spec)["selection_id"] == record["selection_id"]
 
 
-@pytest.mark.parametrize("policy,budget", [("unknown-policy", 64), (POLICY, 7)])
+@pytest.mark.parametrize("policy,budget", [("unknown-policy", 64), (POLICY, 0)])
 def test_invalid_policy_or_insufficient_runtime_budget(tmp_path, policy, budget):
     path = config(tmp_path / "bad.yaml", tmp_path / "unused", payoff_policy=policy, budget=budget)
     with pytest.raises(ValueError):

@@ -1,0 +1,10 @@
+{
+  "policy": "optimization-only-v1",
+  "removed_only_shared_allocation_blocker": true,
+  "ready": false,
+  "remaining_blockers": [
+    "fixed independent reference sets/common normalization, including MaF6 off-arc and MaF13 full embedding",
+    "NBI solver coverage, degeneracy, high-dimensional equality feasibility and comparable budget policy"
+  ],
+  "NBI_execution": "deferred by explicit MOLA-task exclusion"
+}

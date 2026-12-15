@@ -27,3 +27,5 @@ No project LICENSE has been selected. Obtain the owner's license decision before
 The DTLZ7/WFG4 extension and explicit migration of the nine previous frozen payoffs are documented in [benchmark extension validation](reports/validation/benchmark_extension/summary.md). The campaign remains disabled.
 
 The active study now contains ten synthetic benchmarks; turning remains registered but temporarily inactive. Fixed reference artifacts and metric parameters are documented in [references and metrics](reports/validation/references_and_metrics/summary.md). Some references are explicitly empirical approximations; campaign readiness remains gated.
+
+Full and DSE each have 50,000 complete-vector evaluations available exclusively for optimization. Preparation, frozen-anchor verification and postprocessing have separate physical counters and timings. Shared payoff costs are retained once per instance, without amortization. See [optimization budget validation](reports/validation/optimization_budget/summary.md). Equality of optimization budgets does not imply equal total computational cost.

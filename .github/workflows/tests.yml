@@ -15,6 +15,7 @@ jobs:
       OPENBLAS_NUM_THREADS: "1"
       MKL_NUM_THREADS: "1"
       PYTHONUTF8: "1"
+      DSE_VALIDATE_WITHOUT_NBI: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6

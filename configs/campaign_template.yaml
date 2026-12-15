@@ -8,3 +8,4 @@ budget: 50000
 population: 48
 payoff_policy: geometric-payoff-selection-v2
 payoff_store: data/payoffs/geometric-payoff-selection-v2-dtlz7-wfg4
+budget_policy: optimization-only-v1

@@ -32,7 +32,7 @@ def test_campaign_has_1820_disabled_jobs_and_unchanged_restrictions():
         manifest = list(csv.DictReader(stream))
     assert len(manifest) == 1820 and all(r["enabled"] == "False" for r in manifest)
     readiness = json.loads((ROOT / "configs/readiness.json").read_text())
-    assert readiness["ready"] is False and len(readiness["blockers"]) == 3
+    assert readiness["ready"] is False and len(readiness["blockers"]) == 2
     with pytest.raises(RuntimeError):
         campaign_gate({"mode": "campaign", "payoff_policy": POLICY}, True)
 

@@ -10,7 +10,7 @@ For column j, z_ij = (P_ij - mean(P_:j)) / std(P_:j), with population standard d
 
 ## Spectral dimension
 
-The optional outer policy `geometric-payoff-selection-v2` compares bounded, certified payoff candidates using spectral dimension, maximum overlap, group count and negative minimum global edge, in that order. It calls the unchanged spectral and inner combinatorial methods for each candidate. The winner is frozen once per instance and reused independently of optimization algorithm or run seed. The historical anchor policy remains available for regression. See [candidate generation and validation](../reports/validation/payoff_selection_v2/payoff_selection_method.md) and the explicit shared-preparation budget limitation.
+The optional outer policy `geometric-payoff-selection-v2` compares bounded, certified payoff candidates using spectral dimension, maximum overlap, group count and negative minimum global edge, in that order. It calls the unchanged spectral and inner combinatorial methods for each candidate. The winner is frozen once per instance and reused independently of optimization algorithm or run seed. The historical anchor policy remains available for regression. See [candidate generation and validation](../reports/validation/payoff_selection_v2/payoff_selection_method.md) and the separate shared-preparation accounting.
 
 Z = U Sigma V^T. The numerical rank counts sigma_k > 1e-10 sigma_1. Let p_k = sigma_k^2 / sum_l sigma_l^2 over numerical nonzero singular values. Then
 
@@ -57,7 +57,7 @@ The global archive removes duplicate decisions, rejects infeasible points (inequ
 create hard ledger for this execution
 if DSE or NBI: obtain original individual anchors; charge model queries
 if DSE: Z-score -> SVD -> effective dimension -> exhaustive minimum-overlap cover
-split remaining budget among objective groups, preserving the sum
+split the full optimization-only budget by quotient/remainder among frozen objective groups
 optimize each group in the original domain; checkpoint actual state
 collect completed group decisions and the full vectors already charged
 filter feasibility, duplicate decisions, global Pareto dominance
@@ -76,8 +76,10 @@ The adapter follows the Das-Dennis quasi-normal form. For a group of k objective
 
 plus the original domain and constraints. Unit scaling of the quasi-normal changes t's units, not the line. This is explicitly a quasi-normal choice; it is not the unique orthogonal normal used by a separate recovered C-NBI implementation.
 
-SLSQP handles systems with no more equalities than decision variables plus t. Overdetermined systems use trust-constr with dense SVD factorization. Neither method guarantees feasibility or global convergence. Finite differences are implemented through the same ledger, including the base point and every perturbed objective-vector evaluation; scalar and constraint Jacobian calls are counted separately from solver invocations. Acceptance requires solver success, box/domain feasibility and NBI residual <=1e-7, checked with another counted query. Degenerate CHIM, nonconvergence and budget exhaustion are recorded; no fallback optimizer is substituted. Accepted points may still be dominated and are subject to global filtering.
+SLSQP handles systems with no more equalities than decision variables plus t. Overdetermined systems use trust-constr with dense SVD factorization. Neither method guarantees feasibility or global convergence. Finite differences are implemented through the same ledger, including the base point and every perturbed objective-vector evaluation; scalar and constraint Jacobian calls are counted separately from solver invocations. Acceptance requires solver success, box/domain feasibility and NBI residual <=1e-7, checked through the full-vector cache or a new optimization query when necessary. Degenerate CHIM, nonconvergence and budget exhaustion are recorded; no fallback optimizer is substituted. Accepted points may still be dominated and are subject to global filtering.
 
 DTLZ5 Full has an affine-rank-deficient canonical CHIM and therefore produces a declared degeneracy, not fabricated points. Some local CHIMs can also be degenerate. Turning Full has eight NBI equations but only four variables including t, requiring explicit feasibility investigation. The initial finite beta lattice does not guarantee use of all 50,000 queries; the campaign remains blocked pending a comparable, reviewed NBI allocation policy. No budget padding is used.
 
 Reference: [Das and Dennis, SIAM J. Optimization 8(3), 631-657 (1998)](https://doi.org/10.1137/S1052623496307510); [author technical report](https://repository.rice.edu/bitstream/1911/101880/1/TR96-19.pdf).
+
+Optimization budget policy: Full and DSE each receive 50,000 complete eight-objective queries for search, including initialization and new finite-difference/constraint queries. Frozen groups receive quotient/remainder allocations computed dynamically. Preparation/verification/final reevaluation are separate. NBI caches full vectors; a cache hit has no new physical charge. Final reevaluation happens only after search is sealed and cannot guide new iterations. [Accounting evidence](../reports/validation/optimization_budget/summary.md).

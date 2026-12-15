@@ -17,6 +17,8 @@ from dse.runner import run
 if __name__ == "__main__":
     destination = ROOT / "results/pilot" / datetime.now(timezone.utc).strftime("smoke_%Y%m%dT%H%M%S%fZ")
     names = ["smoke_test", "smoke_nsgaiii", "smoke_moead", "smoke_nbi"]
+    if os.environ.get("DSE_VALIDATE_WITHOUT_NBI") == "1":
+        names.remove("smoke_nbi")
     active = yaml.safe_load((ROOT / "configs/benchmarks.yaml").read_text())["instances"]
     if "turning" in active and DATA.exists():
         names.append("smoke_dse")

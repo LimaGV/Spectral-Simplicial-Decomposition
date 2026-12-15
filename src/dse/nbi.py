@@ -28,12 +28,12 @@ def chim(payoff):
     return ideal, scale, phi, direction / np.linalg.norm(direction)
 
 
-def solve(problem, subset, anchor_x, payoff, beta, ledger, maxiter=100):
+def solve(problem, subset, anchor_x, payoff, beta, ledger, maxiter=100, *, prepared_chim=None):
     subset = np.asarray(subset)
     local_x = np.asarray(anchor_x)[subset]
     local_p = np.asarray(payoff)[np.ix_(subset, subset)]
     try:
-        ideal, scale, phi, normal = chim(local_p)
+        ideal, scale, phi, normal = chim(local_p) if prepared_chim is None else prepared_chim
     except ValueError as exc:
         return None, {"status": "degenerate_chim", "message": str(exc)}
     beta = np.asarray(beta, dtype=float)
@@ -42,14 +42,15 @@ def solve(problem, subset, anchor_x, payoff, beta, ledger, maxiter=100):
     base = phi @ beta
     ledger.solver_calls += 1
 
-    def values(z):
-        f, g, h = ledger.evaluate(problem, z[:-1], "nbi_solver")
+    def values(z, phase="nbi_solver"):
+        f, g, h = ledger.evaluate(problem, z[:-1], phase)
         eq = (f[0, subset] - ideal) / scale - base - z[-1] * normal
         return eq, g[0], h[0]
 
     def finite_jac(z, part):
         ledger.gradients += 1
-        center = values(z)[part]
+        ledger.jacobians = getattr(ledger, "jacobians", 0) + 1
+        center = values(z, "nbi_finite_difference")[part]
         jac = np.zeros((len(center), len(z)))
         for j in range(problem.n_var):
             step = np.sqrt(np.finfo(float).eps) * max(1., abs(z[j]))
@@ -57,7 +58,7 @@ def solve(problem, subset, anchor_x, payoff, beta, ledger, maxiter=100):
                 step = -step
             probe = z.copy()
             probe[j] += step
-            jac[:, j] = (values(probe)[part] - center) / step
+            jac[:, j] = (values(probe, "nbi_finite_difference")[part] - center) / step
         if part == 0:
             jac[:, -1] = -normal
         return jac
@@ -94,7 +95,7 @@ def solve(problem, subset, anchor_x, payoff, beta, ledger, maxiter=100):
         result = minimize(lambda z: -z[-1], x0, method=method,
                           jac=objective_jac,
                           bounds=bounds, constraints=constraints, options=options)
-        eq, g, h = values(result.x)  # Independent acceptance query is counted.
+        eq, g, h = values(result.x, "nbi_acceptance")  # Any new model vector is an optimization query.
     except BudgetExhausted:
         return None, {"status": "budget_exhausted", "solver": method}
     residual = float(np.max(np.abs(eq)))
