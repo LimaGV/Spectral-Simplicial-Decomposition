@@ -1,0 +1,51 @@
+{
+  "status": "VALIDATED",
+  "objectives": 8,
+  "variables": 12,
+  "distance_variables": 5,
+  "function_cases": 163,
+  "reference_points": 16812,
+  "costs": {
+    "ledger": {
+      "limit": 16975,
+      "evaluations": 16975,
+      "individual_functions": 135800,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.015625,
+      "ceiling": null,
+      "phases": {
+        "dtlz1_function_validation": 163,
+        "independent_reference_realizability": 16812
+      }
+    },
+    "external_model": {
+      "executed": true,
+      "source": "MOEA Framework 5.1 DTLZ1(12,8)",
+      "jar_sha256": "5defb9682b8e12e9d1e6486b5d59a324e597b926faf7b58100f931c7acde5489",
+      "points": 163,
+      "maximum_absolute_difference": 5.684341886080802e-14,
+      "separate_external_model_evaluations": 163
+    },
+    "cpu_seconds": 0.15625,
+    "wall_seconds": 1.1147945999982767
+  },
+  "scalar_oracle_maximum_absolute_difference": 1.1368683772161603e-13,
+  "external_oracle": {
+    "executed": true,
+    "source": "MOEA Framework 5.1 DTLZ1(12,8)",
+    "jar_sha256": "5defb9682b8e12e9d1e6486b5d59a324e597b926faf7b58100f931c7acde5489",
+    "points": 163,
+    "maximum_absolute_difference": 5.684341886080802e-14,
+    "separate_external_model_evaluations": 163
+  },
+  "metric_checks": {
+    "axes_igd_plus": 0.0,
+    "axes_hv": 1.1435888099999918,
+    "axes_hv_analytic": 1.1435888100000016,
+    "center_igd_plus": 0.3307189138830738,
+    "center_hv": 0.8166518036622626
+  },
+  "reference_id": "ea21dba084987246dffffbb5b892bf649f0754d737d569925c3ad963e183cc4f",
+  "reference_record_sha256": "e0551374e84ede21a3f4f0db3506c90ea30c100ffe312a056c76fd7df873d55a"
+}

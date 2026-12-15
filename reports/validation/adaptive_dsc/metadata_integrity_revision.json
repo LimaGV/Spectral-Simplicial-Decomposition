@@ -1,0 +1,62 @@
+{
+  "copies": [
+    {
+      "problem": "dtlz1",
+      "old_draft_record_sha256": "ebb9cd3eec26e61194de131dba06795f4fc876d009b694c0de4b66084b6c234d",
+      "current_record_sha256": "c0fad24bda68539e1f4fcbea617979a9f52d71e8963c10b5729a3dda8f0ad187",
+      "new_model_queries": 0,
+      "scientific_payload_and_costs_identical": true
+    },
+    {
+      "problem": "dtlz2",
+      "old_draft_record_sha256": "ee10790575d9b2ab44ca29e0b2f5b69c4ff06769c29614879839b6593a518555",
+      "current_record_sha256": "fed10643bec924466802a9f31f0b78908ba7f4f97266cd984616f161033e946a",
+      "new_model_queries": 0,
+      "scientific_payload_and_costs_identical": true
+    },
+    {
+      "problem": "dtlz5",
+      "old_draft_record_sha256": "df2168b9513856e90f63742537bc42d9770d5f3ad8cb13a23a9bcba33ad49992",
+      "current_record_sha256": "08eb85b901136d92071777804981c216c2ab912a0b03ea8e1000c7d8b017d707",
+      "new_model_queries": 0,
+      "scientific_payload_and_costs_identical": true
+    },
+    {
+      "problem": "wfg3",
+      "old_draft_record_sha256": "302934bd3d54c24d841b39a56fd14c30607d1a0d386b216f6e2938779fbe080e",
+      "current_record_sha256": "113c4d6eb18c459499ad7fee20bd6130c44ebb69de78bf6bf46919422666c363",
+      "new_model_queries": 0,
+      "scientific_payload_and_costs_identical": true
+    },
+    {
+      "problem": "wfg4",
+      "old_draft_record_sha256": "0e4d37aff74cdded4c7fdac34c31f128ea3a9fe463e27bfa994bccc4f59559ca",
+      "current_record_sha256": "b80a7870ceb7bd3563909b9d4af6057481fe72b10fb64274ff03ae18dff41edc",
+      "new_model_queries": 0,
+      "scientific_payload_and_costs_identical": true
+    },
+    {
+      "problem": "maf8",
+      "old_draft_record_sha256": "4293e2dc252c9785b38ce1ae1a7f32ff08320f292f524dd3d2368e29c4b7b716",
+      "current_record_sha256": "64bbe3d78dc7ed599b7e7fa51d2ed1907df48d8f373cd8c2154d417ff8bc4f92",
+      "new_model_queries": 0,
+      "scientific_payload_and_costs_identical": true
+    },
+    {
+      "problem": "maf9",
+      "old_draft_record_sha256": "5922d193cd9ddcd91eb30a7bbbb807eb203d1d0c530a847b96b8378eaf286ffc",
+      "current_record_sha256": "5d6b6b80b4ebd89fae09b4dd6db899c15c7e87615e320a978ad8ca5ba1c8f3d9",
+      "new_model_queries": 0,
+      "scientific_payload_and_costs_identical": true
+    },
+    {
+      "problem": "maf13",
+      "old_draft_record_sha256": "5fbdf51a1c776d9617df25ddd1db1614bd5a030e1477604426e58cc5d6555cc5",
+      "current_record_sha256": "64d7f019211abb8cec93bc7abc9df06a370f616b2549661d276d5fe804ea6d28",
+      "new_model_queries": 0,
+      "scientific_payload_and_costs_identical": true
+    }
+  ],
+  "new_model_queries": 0,
+  "reason": "Pin package versions and reject changed normalization/certificate metadata; no mathematical or optimizer changes"
+}

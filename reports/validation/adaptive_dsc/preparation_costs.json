@@ -1,0 +1,10 @@
+{
+  "accepted_shared_payoff_model_queries": 760,
+  "accepted_independent_reference_and_function_validation_model_queries": 16975,
+  "interrupted_development_attempts_original_model_queries": 17255,
+  "external_oracle_model_queries": 163,
+  "timing_scope": "payoff CPU/wall covers candidate generation, verification and spectral/cover selection; command startup and reference loading excluded",
+  "reference_timing_scope": "Python parent CPU only, Java compiler/oracle child CPU unmeasured; measured wall includes children",
+  "test_queries_scope": "software tests separate from scientific preparation and campaign; latest identity pass receipt is not whole-suite query total",
+  "scientific_preparation_original_model_queries_including_interrupted_attempts": 34990
+}

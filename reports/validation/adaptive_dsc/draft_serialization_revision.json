@@ -1,0 +1,54 @@
+{
+  "copies": [
+    {
+      "problem": "dtlz1",
+      "old_draft_record_sha256": "96f2cc29e4cc11b6847f88bf5ca9e6e3752c4632bfa075ee0f1efc1c11fcc4c5",
+      "current_record_sha256": "ebb9cd3eec26e61194de131dba06795f4fc876d009b694c0de4b66084b6c234d",
+      "new_model_queries": 0,
+      "reason": "Python numpy.bool scalar cast to bool for JSON; mathematical payload unchanged"
+    },
+    {
+      "problem": "dtlz2",
+      "old_draft_record_sha256": "b85e230fbcbe4786dffa6655c268fa82b27fe49caf4670281c36e9b13bd7dc7f",
+      "current_record_sha256": "ee10790575d9b2ab44ca29e0b2f5b69c4ff06769c29614879839b6593a518555",
+      "new_model_queries": 0,
+      "reason": "Python numpy.bool scalar cast to bool for JSON; mathematical payload unchanged"
+    },
+    {
+      "problem": "dtlz5",
+      "old_draft_record_sha256": "372bf73db861081622b6bec93589de1326151a953bf7ba4146ad7977c74a6eda",
+      "current_record_sha256": "df2168b9513856e90f63742537bc42d9770d5f3ad8cb13a23a9bcba33ad49992",
+      "new_model_queries": 0,
+      "reason": "Python numpy.bool scalar cast to bool for JSON; mathematical payload unchanged"
+    },
+    {
+      "problem": "wfg3",
+      "old_draft_record_sha256": "b38f787d791f0d8e0eae78e35808eb56933362f416aa690ce988ed6e318737a3",
+      "current_record_sha256": "302934bd3d54c24d841b39a56fd14c30607d1a0d386b216f6e2938779fbe080e",
+      "new_model_queries": 0,
+      "reason": "Python numpy.bool scalar cast to bool for JSON; mathematical payload unchanged"
+    },
+    {
+      "problem": "wfg4",
+      "old_draft_record_sha256": "eb5d37e99c0a8b5aa4e1614dda1e7fa54fd440a8ba93765c14e6ef7add9b77c8",
+      "current_record_sha256": "0e4d37aff74cdded4c7fdac34c31f128ea3a9fe463e27bfa994bccc4f59559ca",
+      "new_model_queries": 0,
+      "reason": "Python numpy.bool scalar cast to bool for JSON; mathematical payload unchanged"
+    },
+    {
+      "problem": "maf8",
+      "old_draft_record_sha256": "e77c40b7eae484e831917b245ffdaa78e6d56d128d5f9dde9ae6736508c56c21",
+      "current_record_sha256": "4293e2dc252c9785b38ce1ae1a7f32ff08320f292f524dd3d2368e29c4b7b716",
+      "new_model_queries": 0,
+      "reason": "Python numpy.bool scalar cast to bool for JSON; mathematical payload unchanged"
+    },
+    {
+      "problem": "maf9",
+      "old_draft_record_sha256": "ccba86e7929724fc1f4b6b96990088d17bff36b3423e1fb9393eaea7195738cd",
+      "current_record_sha256": "5922d193cd9ddcd91eb30a7bbbb807eb203d1d0c530a847b96b8378eaf286ffc",
+      "new_model_queries": 0,
+      "reason": "Python numpy.bool scalar cast to bool for JSON; mathematical payload unchanged"
+    }
+  ],
+  "new_model_queries": 0
+}

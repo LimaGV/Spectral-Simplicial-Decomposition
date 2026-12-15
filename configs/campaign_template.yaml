@@ -1,11 +1,11 @@
 schema: 1
 mode: campaign
-problem: dtlz2
+problem: dtlz1
 algorithm: NSGA-II
 condition: Full
 seed: 254612928
 budget: 50000
 population: 48
-payoff_policy: geometric-payoff-selection-v2
-payoff_store: data/payoffs/geometric-payoff-selection-v2-dtlz7-wfg4
+payoff_policy: adaptive-dsc-maximin-v1
+payoff_store: reports/validation/adaptive_dsc/frozen_payoffs
 budget_policy: optimization-only-v1

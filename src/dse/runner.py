@@ -12,6 +12,7 @@ from time import perf_counter, process_time
 import numpy as np
 import yaml
 
+from .adaptive_dsc import POLICY as ADAPTIVE_POLICY, DEFAULT_STORE as ADAPTIVE_STORE, ALGORITHMS as ADAPTIVE_ALGORITHMS, load as load_adaptive, restore as restore_adaptive
 from .execution_budget import BUDGET_POLICY, ExecutionAccounting, StageTimes, split_budget
 from .checkpoint import atomic_json, fingerprint, load, save
 from .environment import ROOT, capture, code_hash
@@ -31,7 +32,7 @@ from .spectral import decompose
 def read_config(path, overrides=None):
     config = yaml.safe_load(Path(path).read_text(encoding="utf-8"))
     config.update({k: v for k, v in (overrides or {}).items() if v is not None})
-    if config.get("schema") != 1 or config.get("condition") not in {"Full", "DSE"}:
+    if config.get("schema") != 1 or config.get("condition") not in {"Full", "DSE", "DSC"}:
         raise ValueError("Invalid schema or condition")
     if config.get("algorithm") not in {"NSGA-II", "NSGA-III", "MOEA/D", "NBI", "MOLA"}:
         raise ValueError("Unvalidated or unknown algorithm")
@@ -56,11 +57,17 @@ def read_config(path, overrides=None):
     config.setdefault("budget_policy", BUDGET_POLICY)
     if config["budget_policy"] != BUDGET_POLICY or config["budget"] > 50000:
         raise ValueError("Invalid optimization budget policy or limit above 50000")
-    config.setdefault("payoff_policy", POLICY)
-    if config["payoff_policy"] not in {HISTORICAL_POLICY, POLICY}:
+    config.setdefault("payoff_policy", POLICY if config["condition"] == "DSE" else ADAPTIVE_POLICY)
+    if config["payoff_policy"] not in {HISTORICAL_POLICY, POLICY, ADAPTIVE_POLICY}:
         raise ValueError("Unknown payoff policy")
     if config["payoff_policy"] == POLICY:
         config.setdefault("payoff_store", DEFAULT_STORE)
+    if config["payoff_policy"] == ADAPTIVE_POLICY:
+        config.setdefault("payoff_store", ADAPTIVE_STORE)
+        if config["algorithm"] not in ADAPTIVE_ALGORITHMS or config["condition"] not in {"Full", "DSC"}:
+            raise ValueError("Adaptive DSC allows only the three active algorithms and Full/DSC")
+    elif config["condition"] == "DSC":
+        raise ValueError("DSC requires the adaptive payoff policy")
     active = yaml.safe_load((ROOT / "configs/benchmarks.yaml").read_text())["instances"]
     if config["problem"] not in active:
         raise ValueError("Problem is temporarily inactive in the current study")
@@ -71,8 +78,8 @@ def read_config(path, overrides=None):
 def campaign_gate(config, allow_campaign=False):
     if config["mode"] != "campaign":
         return
-    if config.get("algorithm") == "MOLA":
-        raise RuntimeError("MOLA remains conditional and cannot run in the final campaign")
+    if config.get("algorithm") in {"MOLA", "NBI"}:
+        raise RuntimeError("MOLA and NBI are inactive in the current final campaign")
     protocol = yaml.safe_load((ROOT / "configs/experiment.yaml").read_text())
     readiness = json.loads((ROOT / "configs/readiness.json").read_text())
     if config.get("budget_policy", BUDGET_POLICY) != protocol.get("budget_policy", BUDGET_POLICY):
@@ -100,10 +107,11 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
         raise ValueError("Smoke results cannot be written into a final directory")
     provenance = capture()
     frozen, frozen_load_wall, frozen_load_cpu = None, 0., 0.
-    if config["payoff_policy"] == POLICY:
+    if config["payoff_policy"] in {POLICY, ADAPTIVE_POLICY}:
         started = (perf_counter(), process_time())
         store = Path(config["payoff_store"])
-        frozen = load_selected(store if store.is_absolute() else ROOT / store, config["problem"], spec)
+        loader = load_adaptive if config["payoff_policy"] == ADAPTIVE_POLICY else load_selected
+        frozen = loader(store if store.is_absolute() else ROOT / store, config["problem"], spec)
         frozen_load_wall, frozen_load_cpu = perf_counter() - started[0], process_time() - started[1]
     metric_reference, reference_path = None, None
     if config.get("compute_metrics", True):
@@ -201,21 +209,21 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
             problem = make_problem(spec)
             ax, payoff, diagnostics, spectrum, points = None, None, [], None, None
             groups, fractions = (tuple(range(8)),), ()
-            needs_payoff = frozen is not None or config["condition"] == "DSE" or config["algorithm"] == "NBI"
+            needs_payoff = frozen is not None or config["condition"] in {"DSE", "DSC"} or config["algorithm"] == "NBI"
             anchor_wall, anchor_cpu, spectral_wall, spectral_cpu = 0., 0., 0., 0.
             if needs_payoff:
                 if frozen is not None:
                     verify_start = (perf_counter(), process_time())
-                    ax, payoff, frozen_spectrum, frozen_points, frozen_groups, frozen_fractions, diagnostics = restore_for_run(frozen, problem, accounting.verification)
+                    ax, payoff, frozen_spectrum, frozen_points, frozen_groups, frozen_fractions, diagnostics = (restore_adaptive if config["payoff_policy"] == ADAPTIVE_POLICY else restore_for_run)(frozen, problem, accounting.verification)
                     restored = (perf_counter(), process_time())
                     model_end = accounting.verification.last_evaluation_end
                     anchor_wall, anchor_cpu = model_end[0] - verify_start[0], model_end[1] - verify_start[1]
                     spectral_wall, spectral_cpu = restored[0] - model_end[0], restored[1] - model_end[1]
-                    if config["condition"] == "DSE":
+                    if config["condition"] in {"DSE", "DSC"}:
                         spectrum, points, groups, fractions = frozen_spectrum, frozen_points, frozen_groups, frozen_fractions
                 else:
                     ax, payoff, diagnostics = anchor_decisions(config["problem"], problem, accounting.preparation)
-                if config["condition"] == "DSE" and frozen is None:
+                if config["condition"] in {"DSE", "DSC"} and frozen is None:
                     spectral_start = (perf_counter(), process_time())
                     spectrum = decompose(payoff)
                     if not spectrum.rank:
@@ -405,7 +413,7 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
             "standalone_application_time_estimate": {"cpu_seconds": cpu_time + (shared["cpu_seconds"] if shared else 0.),
                                                       "wall_seconds": wall_time + (shared["wall_seconds"] if shared else 0.)},
             "shared_preparation_timing_detail": "original artifact costs retained; historical spectral/simplicial sub-times not separately available",
-            "reused_decomposition": bool(frozen and config["condition"] == "DSE"),
+            "reused_decomposition": bool(frozen and config["condition"] in {"DSE", "DSC"}),
             "frozen_load_wall_total": state["frozen_load_wall_total"], "frozen_load_cpu_total": state["frozen_load_cpu_total"],
             "payoff_policy": config["payoff_policy"], "selected_payoff_id": frozen["selection_id"] if frozen else None,
             "selected_payoff_record": frozen["record_sha256"] if frozen else None,

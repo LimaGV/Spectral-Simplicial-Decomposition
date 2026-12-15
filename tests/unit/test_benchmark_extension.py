@@ -20,7 +20,7 @@ def instance(name):
 
 
 def test_only_two_instances_added_and_outer_inner_kernels_unchanged():
-    assert NAMES == (*BASE_NAMES, "dtlz7", "wfg4") and len(BASE_NAMES) == 9
+    assert NAMES == (*BASE_NAMES, "dtlz7", "wfg4", "dtlz1") and len(BASE_NAMES) == 9
     pin = json.loads((ROOT / "configs/payoff_migration_a9c1ccb.json").read_text())
     for path in ("payoff_selection.py", "geometry.py", "intersections.py", "spectral.py"):
         assert hashlib.sha256((ROOT / "src/dse" / path).read_bytes()).hexdigest() == pin["kernel_files"][path]

@@ -9,6 +9,7 @@ import pytest
 import yaml
 
 from dse.environment import ROOT
+from dse.payoff_archive import migrate_snapshot
 from dse.execution_budget import BUDGET_POLICY, split_budget
 from dse.payoff_candidates import POLICY
 from dse.runner import run
@@ -21,7 +22,7 @@ def frozen_config(tmp_path, algorithm="NSGA-II", condition="DSE", name="dtlz5"):
     record = json.loads((ROOT / f"reports/validation/benchmark_extension/frozen_benchmarks/{name}.json").read_text())
     spec = yaml.safe_load((ROOT / f"configs/problems/{name}.yaml").read_text())
     store = tmp_path / "store"
-    module.import_snapshot(store, name, spec, record)
+    record = migrate_snapshot(store, name, spec, record)
     config = dict(schema=1, mode="smoke", problem=name, algorithm=algorithm, condition=condition,
                   seed=197313, budget=67, population=8, payoff_policy=POLICY, payoff_store=str(store),
                   compute_metrics=False, nbi_partitions=1, nbi_maxiter=2)

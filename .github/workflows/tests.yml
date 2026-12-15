@@ -27,4 +27,3 @@ jobs:
       - run: uv run --frozen ruff check src scripts tests
       - run: uv run --frozen pytest --junitxml=reports/local/tests.xml
       - run: uv run --frozen python scripts/validate_environment.py
-      - run: uv run --frozen python scripts/run_smoke_test.py

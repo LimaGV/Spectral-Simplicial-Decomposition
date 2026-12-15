@@ -123,6 +123,6 @@ def load_reference(name, spec, store=DEFAULT_REFERENCE_STORE):
             raise ValueError("Frozen metric pointer identity differs")
     else:
         # Read-only public copies are the exact same artifacts, never regenerated.
-        directory = PUBLIC / name
+        directory = (ROOT / "reports/validation/adaptive_dsc/frozen_references" if name == "dtlz1" else PUBLIC) / name
         record = check_record(json.loads((directory / "record.json").read_text()), name, spec)
     return record, check_data(record, directory / record["data_file"])

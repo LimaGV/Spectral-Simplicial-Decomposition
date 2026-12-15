@@ -85,9 +85,9 @@ def test_campaign_gate_and_config_rejections(tmp_path):
         read_config(path)
 
 
-def test_eleven_instance_specs_and_seed_disjointness():
+def test_twelve_registered_specs_and_seed_disjointness():
     specs = list((ROOT / "configs/problems").glob("*.yaml"))
-    assert len(specs) == 11
+    assert len(specs) == 12
     for path in specs:
         spec = yaml.safe_load(path.read_text())
         assert spec["n_objectives"] == 8

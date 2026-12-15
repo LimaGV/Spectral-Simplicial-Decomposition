@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "policy": "frozen-synthetic-reference-v1",
+  "problem": "dtlz1",
+  "points": 16812,
+  "spec_sha256": "15f58979cd0084fa5cda3b392b0f9d1f06b4569f6b3c372d0a396e00aab5bd04",
+  "metric_definition": "4663032528bfd955e343efb87853432526930fdd06b08cf07fa6adc5cba1ca54",
+  "versions": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "pymoo": "0.6.2",
+    "moocore": "0.3.2"
+  },
+  "data_sha256": "6aec43164ddc4720bad94329823f343960e1afff736c5aa5cb90da6979f213fc",
+  "data_file": "reference-6aec43164ddc4720bad94329823f343960e1afff736c5aa5cb90da6979f213fc.npz",
+  "ideal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "nadir": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "FU": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "FN": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "hv_reference_normalized": [
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1,
+    1.1
+  ],
+  "hv_reference_raw": [
+    0.55,
+    0.55,
+    0.55,
+    0.55,
+    0.55,
+    0.55,
+    0.55,
+    0.55
+  ],
+  "evidence": {
+    "reference_type": "independent_analytic_simplex_sample",
+    "analytic_front_description_complete": true,
+    "nadir_status": "analytic_exact",
+    "complete_finite_front": false,
+    "point_source": "fixed exponential simplex sample plus all vertices and 15 interior points per edge",
+    "generator_seed": 2026121516,
+    "independent_of_payoffs_and_optimizers": true,
+    "maximum_realizability_residual": 1.6653345369377348e-16,
+    "finite_sampling_limitation": "IGD+ targets this fixed finite sample, not a continuous integral"
+  },
+  "reference_id": "ea21dba084987246dffffbb5b892bf649f0754d737d569925c3ad963e183cc4f",
+  "preparation_costs": {
+    "ledger": {
+      "limit": 16975,
+      "evaluations": 16975,
+      "individual_functions": 135800,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.015625,
+      "ceiling": null,
+      "phases": {
+        "dtlz1_function_validation": 163,
+        "independent_reference_realizability": 16812
+      }
+    },
+    "external_model": {
+      "executed": true,
+      "source": "MOEA Framework 5.1 DTLZ1(12,8)",
+      "jar_sha256": "5defb9682b8e12e9d1e6486b5d59a324e597b926faf7b58100f931c7acde5489",
+      "points": 163,
+      "maximum_absolute_difference": 5.684341886080802e-14,
+      "separate_external_model_evaluations": 163
+    },
+    "cpu_seconds": 0.15625,
+    "wall_seconds": 1.1147945999982767
+  },
+  "record_sha256": "e0551374e84ede21a3f4f0db3506c90ea30c100ffe312a056c76fd7df873d55a"
+}

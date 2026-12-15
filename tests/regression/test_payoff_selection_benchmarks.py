@@ -7,6 +7,7 @@ import yaml
 from dse._legacy.turning import DATA
 from dse.budget import Ledger
 from dse.environment import ROOT
+from dse.payoff_archive import migrate_snapshot
 from dse.payoff_candidates import Settings
 from dse.payoff_selection import prepare_selection
 from dse.payoff_store import DEFAULT_STORE, _check_record, load_selected, restore_for_run
@@ -66,10 +67,13 @@ def test_maf13_shared_pole_is_an_admissible_one_dimensional_payoff():
 
 
 @pytest.mark.parametrize("name", ["dtlz2", "dtlz5", "dtlz6", "wfg3", "maf6", "maf8", "maf9", "maf13"])
-def test_recorded_selected_benchmark_payoffs_restore_on_this_platform(name):
+def test_recorded_selected_benchmark_payoffs_restore_on_this_platform(name, tmp_path):
     path = ROOT / f"reports/validation/benchmark_extension/frozen_benchmarks/{name}.json"
     record = json.loads(path.read_text())
     spec = yaml.safe_load((ROOT / f"configs/problems/{name}.yaml").read_text())
+    with pytest.raises(ValueError, match="differ"):
+        _check_record(record, name, spec)
+    record = migrate_snapshot(tmp_path, name, spec, record)
     _check_record(record, name, spec)
     ledger = Ledger(8)
     _, payoff, _, _, groups, _, _ = restore_for_run(record, make_problem(spec), ledger)

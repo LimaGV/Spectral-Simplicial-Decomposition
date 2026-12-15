@@ -1,3 +1,5 @@
+**Escopo ativo revisado em 15/12/2026, depois dos pilotos:** oito benchmarks, três algoritmos, Full × DSC, 1.440 execuções desativadas. A seleção da payoff usa distância mínima original normalizada; dimensão espectral é uma propriedade medida. Ver [método](docs/adaptive_dsc.md) e [relatório](reports/validation/adaptive_dsc/summary.md). As descrições anteriores abaixo permanecem como histórico quando divergirem do protocolo revisado.
+
 # Spectral Simplicial Decomposition (DSE)
 
 Reproducible experimental infrastructure for **Decomposição Simplicial em Espaço Espectral para Otimização com Muitos Objetivos**.

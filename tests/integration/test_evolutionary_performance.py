@@ -6,6 +6,7 @@ import pytest
 import yaml
 
 from dse.environment import ROOT
+from dse.payoff_archive import migrate_snapshot
 from dse.evolutionary_analysis import analyze_run
 from dse.payoff_candidates import POLICY
 from dse.reference_store import load_reference
@@ -19,7 +20,7 @@ def configuration(tmp_path, algorithm, *, interval=5000, name="maf9"):
     record = json.loads((ROOT / f"reports/validation/benchmark_extension/frozen_benchmarks/{name}.json").read_text())
     spec = yaml.safe_load((ROOT / f"configs/problems/{name}.yaml").read_text())
     store = tmp_path / "payoffs"
-    driver.import_snapshot(store, name, spec, record)
+    record = migrate_snapshot(store, name, spec, record)
     cfg = dict(schema=1, mode="smoke", problem=name, algorithm=algorithm, condition="DSE", seed=202612151,
                budget=193, population=8, payoff_policy=POLICY, payoff_store=str(store), compute_metrics=True,
                checkpoint_interval_evaluations=interval)

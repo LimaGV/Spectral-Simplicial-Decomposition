@@ -1,0 +1,605 @@
+{
+  "policy": "adaptive-dsc-maximin-v1",
+  "problem": "dtlz2",
+  "selected": {
+    "origin": "lexicographic_derangement",
+    "tie_order": 0,
+    "anchor_x": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    ],
+    "payoff": [
+      [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        6.123233995736766e-17,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        6.123233995736766e-17,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        6.123233995736766e-17,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        6.123233995736766e-17,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        6.123233995736766e-17,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        6.123233995736766e-17,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "anchors": [
+      {
+        "objective": 0,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance nonnegative sphere has squared norm=1",
+        "accepted": true
+      },
+      {
+        "objective": 1,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance nonnegative sphere has squared norm=1",
+        "accepted": true
+      },
+      {
+        "objective": 2,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance nonnegative sphere has squared norm=1",
+        "accepted": true
+      },
+      {
+        "objective": 3,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance nonnegative sphere has squared norm=1",
+        "accepted": true
+      },
+      {
+        "objective": 4,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance nonnegative sphere has squared norm=1",
+        "accepted": true
+      },
+      {
+        "objective": 5,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance nonnegative sphere has squared norm=1",
+        "accepted": true
+      },
+      {
+        "objective": 6,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance nonnegative sphere has squared norm=1",
+        "accepted": true
+      },
+      {
+        "objective": 7,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "g>=0; zero-distance nonnegative sphere has squared norm=1",
+        "accepted": true
+      }
+    ],
+    "distinct_anchors": 8,
+    "minimum_original_distance": 1.414213562373095,
+    "geometry": {
+      "dimension": 7,
+      "rank": 7,
+      "singular": [
+        3.0237157840738185,
+        3.023715784073818,
+        3.023715784073818,
+        3.023715784073818,
+        3.023715784073818,
+        3.0237157840738176,
+        3.0237157840738167,
+        2.0667102290889614e-16
+      ],
+      "energy": [
+        0.14285714285714293,
+        0.14285714285714288,
+        0.14285714285714288,
+        0.14285714285714288,
+        0.14285714285714288,
+        0.14285714285714282,
+        0.14285714285714274,
+        0.0
+      ],
+      "entropy": 1.9459101490553135,
+      "effective_rank": 7.000000000000001,
+      "projection": [
+        [
+          1.0690449676496974,
+          1.0690449676496976,
+          -8.531174005236121e-18,
+          1.5118578920369086,
+          -1.0690449676496974,
+          1.0690449676496974,
+          -1.0690449676496983
+        ],
+        [
+          1.5118578920369086,
+          -1.237089311343779e-16,
+          1.5118578920369095,
+          -1.6653345369377348e-16,
+          1.5118578920369083,
+          3.4747760909316886e-16,
+          1.0690449676496974
+        ],
+        [
+          -1.0690449676496974,
+          1.0690449676496978,
+          -6.7466498878033e-16,
+          -1.5118578920369086,
+          1.069044967649698,
+          1.069044967649696,
+          -1.0690449676496983
+        ],
+        [
+          4.3645284073881173e-16,
+          1.5118578920369081,
+          -1.5118578920369088,
+          4.440892098500626e-16,
+          -3.94490354696296e-16,
+          -1.5118578920369083,
+          1.0690449676496985
+        ],
+        [
+          -1.0690449676496976,
+          -1.0690449676496978,
+          3.245357333823108e-16,
+          1.511857892036909,
+          1.069044967649697,
+          -1.0690449676496983,
+          -1.0690449676496967
+        ],
+        [
+          -1.5118578920369088,
+          1.5384682502191123e-16,
+          1.5118578920369088,
+          -4.996003610813204e-16,
+          -1.511857892036909,
+          1.1246337263307784e-15,
+          1.0690449676496971
+        ],
+        [
+          1.0690449676496976,
+          -1.069044967649698,
+          -5.231488698915543e-16,
+          -1.5118578920369088,
+          -1.0690449676496976,
+          -1.0690449676496971,
+          -1.0690449676496967
+        ],
+        [
+          2.0119206504378037e-17,
+          -1.5118578920369086,
+          -1.5118578920369088,
+          3.608224830031759e-16,
+          7.434882455444894e-16,
+          1.5118578920369097,
+          1.0690449676496967
+        ]
+      ],
+      "normalized": [
+        [
+          -0.37796447300922714,
+          2.6457513110645903,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          2.6457513110645903,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          2.6457513110645903,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          2.6457513110645903,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          2.6457513110645903,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          2.6457513110645903,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          -0.37796447300922714
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.37796447300922714,
+          2.6457513110645903
+        ],
+        [
+          -0.37796447300922714,
+          -0.37796447300922714,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          -0.3779644730092272,
+          2.6457513110645903,
+          -0.37796447300922714
+        ]
+      ],
+      "status": "VALID",
+      "reason": "d=m-1: one group; no decomposition",
+      "decomposed": false,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "n_groups": 1,
+      "overlaps": [],
+      "maximum_overlap": 0.0,
+      "minimum_edge": 4.2761798705987895
+    }
+  },
+  "normalization": {
+    "ideal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "selection_criteria": [
+    "maximum_minimum_original_normalized_anchor_distance",
+    "documented_deterministic_tie"
+  ],
+  "tie_policy": "certified-zero-residual-nearest-shape-center-then-lexicographic-v1",
+  "maximin_certificate": {
+    "upper_bound": 1.4142135623730951,
+    "proof": "positive unit sphere diameter sqrt(2), attained by the eight axes",
+    "scope": "all globally efficient individual minima"
+  },
+  "schema": 1,
+  "instance_identity": {
+    "spec": "af3c2c1d10628325b69699b962e8f50ffdaeaeab6cfb7e9cc34711e977abf2c6",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "pymoo": "0.6.2"
+    },
+    "kernel": "fe42d866f45544307ae5c0065339c0698ac7c8733c3494d4c6ddf6d39051fa57"
+  },
+  "normalization_record_sha256": "e7d444bf4fa3705035c1a18c1fae7a955bfc3f4b2885da50aae57f7ecba6bfda",
+  "selection_id": "673e861abacb5ede606f63b06b1dac55c2dc536586d7d71a1ec830bace9ad481",
+  "costs": {
+    "ledger": {
+      "limit": 4096,
+      "evaluations": 64,
+      "individual_functions": 512,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.015625,
+      "ceiling": null,
+      "phases": {
+        "efficient_anchor_candidate_verification": 64
+      }
+    },
+    "cpu_seconds": 0.015625,
+    "wall_seconds": 0.009490300002653385,
+    "geometry": {
+      "cpu_seconds": 0.0,
+      "wall_seconds": 0.0003440000000409782
+    },
+    "optimizer_queries": 0,
+    "indicator_queries": 0,
+    "shared_allocation": "once_per_benchmark_separate_not_amortized"
+  },
+  "record_sha256": "fed10643bec924466802a9f31f0b78908ba7f4f97266cd984616f161033e946a"
+}

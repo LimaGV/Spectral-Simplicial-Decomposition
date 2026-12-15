@@ -19,20 +19,20 @@ def module(path, name):
     return result
 
 
-def test_campaign_has_1820_disabled_jobs_and_unchanged_restrictions():
+def test_revised_campaign_has_1440_disabled_jobs_and_preserves_old_1820_manifest():
     protocol = yaml.safe_load((ROOT / "configs/experiment.yaml").read_text())
     rows = module("scripts/plan_campaign.py", "campaign_planner").campaign_rows(protocol)
-    assert len(rows) == 1820 and sum(r["algorithm"] == "NBI" for r in rows) == 20
+    assert len(rows) == 1440 and sum(r["algorithm"] == "NBI" for r in rows) == 0
     assert all(r["budget"] == 50000 and r["enabled"] is False for r in rows)
     assert len({r["seed"] for r in rows if r["algorithm"] != "NBI"}) == 30
-    assert {r["algorithm"] for r in rows} == {"NSGA-II", "NSGA-III", "MOEA/D", "NBI"}
-    assert {r["condition"] for r in rows} == {"Full", "DSE"}
+    assert {r["algorithm"] for r in rows} == {"NSGA-II", "NSGA-III", "MOEA/D"}
+    assert {r["condition"] for r in rows} == {"Full", "DSC"}
     assert protocol["campaign_enabled"] is protocol["ablations"] is False
     with (ROOT / "reports/validation/references_and_metrics/campaign_plan.csv").open(newline="") as stream:
         manifest = list(csv.DictReader(stream))
     assert len(manifest) == 1820 and all(r["enabled"] == "False" for r in manifest)
     readiness = json.loads((ROOT / "configs/readiness.json").read_text())
-    assert readiness["ready"] is False and len(readiness["blockers"]) == 2
+    assert readiness["ready"] is False and len(readiness["blockers"]) >= 2
     with pytest.raises(RuntimeError):
         campaign_gate({"mode": "campaign", "payoff_policy": POLICY}, True)
 

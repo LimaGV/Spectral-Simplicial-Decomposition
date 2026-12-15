@@ -1,0 +1,27 @@
+{
+  "attempts": [
+    {
+      "stage": "DTLZ1 first validation",
+      "status": "interrupted_by_rounding_assertion",
+      "maximum_sum_error": 2.220446049250313e-16,
+      "initial_atol": 2e-16,
+      "adopted_atol": 1e-14,
+      "original_model_queries": 16975,
+      "individual_functions": 135800,
+      "external_model_queries": 0,
+      "cpu_seconds": null,
+      "reason": "two reference sums exceeded sub-ulp assertion; no model/formula change"
+    },
+    {
+      "stage": "MaF13 first preparation",
+      "status": "interrupted_by_numpy_bool_JSON_serialization",
+      "original_model_queries": 280,
+      "individual_functions": 2240,
+      "external_model_queries": 0,
+      "cpu_seconds": null,
+      "reason": "35 candidate matrices evaluated; writer rejected numpy.bool; no optimizer or metric call"
+    }
+  ],
+  "additional_original_model_queries_not_in_final_artifact_costs": 17255,
+  "note": "Failed development attempts retained separately from costs of accepted immutable artifacts; unavailable CPU is null"
+}

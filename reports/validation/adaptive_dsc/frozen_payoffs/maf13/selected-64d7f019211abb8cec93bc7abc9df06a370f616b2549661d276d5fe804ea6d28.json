@@ -1,0 +1,505 @@
+{
+  "policy": "adaptive-dsc-maximin-v1",
+  "problem": "maf13",
+  "selected": {
+    "origin": "nearest_shape_center",
+    "tie_order": 0,
+    "anchor_x": [
+      [
+        0.0,
+        0.5,
+        0.9510565162951536,
+        0.5877852522924732,
+        1.2246467991473532e-16
+      ],
+      [
+        0.5,
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      [
+        0.5,
+        1.0,
+        -1.9021130325903073,
+        -1.1755705045849467,
+        -4.898587196589413e-16
+      ],
+      [
+        0.0,
+        0.5,
+        0.9510565162951536,
+        0.5877852522924732,
+        1.2246467991473532e-16
+      ],
+      [
+        0.0,
+        0.5,
+        0.9510565162951536,
+        0.5877852522924732,
+        1.2246467991473532e-16
+      ],
+      [
+        0.0,
+        0.5,
+        0.9510565162951536,
+        0.5877852522924732,
+        1.2246467991473532e-16
+      ],
+      [
+        0.0,
+        0.5,
+        0.9510565162951536,
+        0.5877852522924732,
+        1.2246467991473532e-16
+      ],
+      [
+        0.0,
+        0.5,
+        0.9510565162951536,
+        0.5877852522924732,
+        1.2246467991473532e-16
+      ]
+    ],
+    "payoff": [
+      [
+        0.0,
+        0.7071067811865476,
+        0.7071067811865476,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004
+      ],
+      [
+        0.7071067811865476,
+        0.0,
+        0.7071067811865476,
+        0.5312500000000001,
+        0.5312500000000001,
+        0.5312500000000001,
+        0.5312500000000001,
+        0.5312500000000001
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476,
+        4.329780281177467e-17,
+        0.5312500000000001,
+        0.5312500000000001,
+        0.5312500000000001,
+        0.5312500000000001,
+        0.5312500000000001
+      ],
+      [
+        0.0,
+        0.7071067811865476,
+        0.7071067811865476,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004
+      ],
+      [
+        0.0,
+        0.7071067811865476,
+        0.7071067811865476,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004
+      ],
+      [
+        0.0,
+        0.7071067811865476,
+        0.7071067811865476,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004
+      ],
+      [
+        0.0,
+        0.7071067811865476,
+        0.7071067811865476,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004
+      ],
+      [
+        0.0,
+        0.7071067811865476,
+        0.7071067811865476,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004,
+        0.06250000000000004
+      ]
+    ],
+    "anchors": [
+      {
+        "objective": 0,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative residuals; residual-zero first-three sphere forbids dominance; extra>=u+(1-u)^5/16>=1/16 uniquely at a=0,b=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 1,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative residuals; residual-zero first-three sphere forbids dominance; extra>=u+(1-u)^5/16>=1/16 uniquely at a=0,b=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 2,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative residuals; residual-zero first-three sphere forbids dominance; extra>=u+(1-u)^5/16>=1/16 uniquely at a=0,b=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 3,
+        "lower_bound": 0.0625,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative residuals; residual-zero first-three sphere forbids dominance; extra>=u+(1-u)^5/16>=1/16 uniquely at a=0,b=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 4,
+        "lower_bound": 0.0625,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative residuals; residual-zero first-three sphere forbids dominance; extra>=u+(1-u)^5/16>=1/16 uniquely at a=0,b=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 5,
+        "lower_bound": 0.0625,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative residuals; residual-zero first-three sphere forbids dominance; extra>=u+(1-u)^5/16>=1/16 uniquely at a=0,b=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 6,
+        "lower_bound": 0.0625,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative residuals; residual-zero first-three sphere forbids dominance; extra>=u+(1-u)^5/16>=1/16 uniquely at a=0,b=1/2",
+        "accepted": true
+      },
+      {
+        "objective": 7,
+        "lower_bound": 0.0625,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative residuals; residual-zero first-three sphere forbids dominance; extra>=u+(1-u)^5/16>=1/16 uniquely at a=0,b=1/2",
+        "accepted": true
+      }
+    ],
+    "distinct_anchors": 3,
+    "minimum_original_distance": 0.0,
+    "geometry": {
+      "dimension": 2,
+      "rank": 2,
+      "singular": [
+        7.406560798180414,
+        3.0237157840738167,
+        1.1026683546891294e-15,
+        3.3507577577112794e-16,
+        6.928394299008787e-18,
+        6.41666537650907e-33,
+        6.8190470038351926e-49,
+        4.7391197163700345e-66
+      ],
+      "energy": [
+        0.8571428571428573,
+        0.14285714285714268,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "entropy": 0.41011631828840867,
+      "effective_rank": 1.5069930657725372,
+      "projection": [
+        [
+          1.511857892036909,
+          -5.860968330576941e-16
+        ],
+        [
+          -4.535573676110726,
+          -2.138089935299393
+        ],
+        [
+          -4.535573676110726,
+          2.138089935299397
+        ],
+        [
+          1.511857892036909,
+          -5.860968330576941e-16
+        ],
+        [
+          1.511857892036909,
+          -5.860968330576941e-16
+        ],
+        [
+          1.511857892036909,
+          -5.860968330576941e-16
+        ],
+        [
+          1.511857892036909,
+          -5.860968330576941e-16
+        ],
+        [
+          1.511857892036909,
+          -5.860968330576941e-16
+        ]
+      ],
+      "normalized": [
+        [
+          -0.5773502691896257,
+          0.37796447300922725,
+          0.37796447300922725,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257
+        ],
+        [
+          1.7320508075688774,
+          -2.6457513110645903,
+          0.37796447300922725,
+          1.7320508075688772,
+          1.7320508075688772,
+          1.7320508075688772,
+          1.7320508075688772,
+          1.7320508075688772
+        ],
+        [
+          1.7320508075688774,
+          0.37796447300922725,
+          -2.6457513110645903,
+          1.7320508075688772,
+          1.7320508075688772,
+          1.7320508075688772,
+          1.7320508075688772,
+          1.7320508075688772
+        ],
+        [
+          -0.5773502691896257,
+          0.37796447300922725,
+          0.37796447300922725,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257
+        ],
+        [
+          -0.5773502691896257,
+          0.37796447300922725,
+          0.37796447300922725,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257
+        ],
+        [
+          -0.5773502691896257,
+          0.37796447300922725,
+          0.37796447300922725,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257
+        ],
+        [
+          -0.5773502691896257,
+          0.37796447300922725,
+          0.37796447300922725,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257
+        ],
+        [
+          -0.5773502691896257,
+          0.37796447300922725,
+          0.37796447300922725,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257
+        ]
+      ],
+      "status": "VALID",
+      "reason": "d<m-1: unchanged minimum-overlap simplicial selector",
+      "decomposed": true,
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          2,
+          7
+        ]
+      ],
+      "n_groups": 6,
+      "overlaps": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "maximum_overlap": 1.0,
+      "minimum_edge": 4.27617987059879
+    }
+  },
+  "normalization": {
+    "ideal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625,
+      0.0625
+    ],
+    "nadir": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "selection_criteria": [
+    "maximum_minimum_original_normalized_anchor_distance",
+    "documented_deterministic_tie"
+  ],
+  "tie_policy": "certified-zero-residual-nearest-shape-center-then-lexicographic-v1",
+  "maximin_certificate": {
+    "upper_bound": 0.0,
+    "proof": "five identical extra objectives have unique residual-zero global optimum; primary optimum=0; deterministic shape tie applied",
+    "scope": "all globally efficient individual minima"
+  },
+  "schema": 1,
+  "instance_identity": {
+    "spec": "a8b2fdfa4a4bba8459bad8f0391641c27c3e0d5cd7cfd686323b2441d92984b6",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "pymoo": "0.6.2"
+    },
+    "kernel": "fe42d866f45544307ae5c0065339c0698ac7c8733c3494d4c6ddf6d39051fa57"
+  },
+  "normalization_record_sha256": "55d519069f2aedf117b769987877bab8958d9bb10db31cc855d21bd6e14d6bc4",
+  "selection_id": "d6e53de84e57742efef33be37010204294c3b28b9addac8f705fe5f174eb5975",
+  "costs": {
+    "ledger": {
+      "limit": 4096,
+      "evaluations": 280,
+      "individual_functions": 2240,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.0,
+      "ceiling": null,
+      "phases": {
+        "efficient_anchor_candidate_verification": 280
+      }
+    },
+    "cpu_seconds": 0.03125,
+    "wall_seconds": 0.03334750000067288,
+    "geometry": {
+      "cpu_seconds": 0.015625,
+      "wall_seconds": 0.004138400003284914
+    },
+    "optimizer_queries": 0,
+    "indicator_queries": 0,
+    "shared_allocation": "once_per_benchmark_separate_not_amortized"
+  },
+  "record_sha256": "64d7f019211abb8cec93bc7abc9df06a370f616b2549661d276d5fe804ea6d28"
+}

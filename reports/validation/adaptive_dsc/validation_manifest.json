@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-15",
+  "status": "VALIDATED_PREPARATION_CAMPAIGN_BLOCKED",
+  "base_commit": "566da00",
+  "tests": {
+    "total": 386,
+    "passed": 327,
+    "skipped": 59,
+    "failures": 0,
+    "junit": "raw/tests.xml"
+  },
+  "trajectory_pairs_identical": 9,
+  "benchmarks_prepared": 8,
+  "new_performance_pilots": 0,
+  "campaign_runs": 0,
+  "campaign_enabled": false,
+  "planned_runs": 1440,
+  "planned_optimization_queries": 72000000,
+  "seeds_unchanged": true,
+  "seeds_sha256": "72e80e97037bb5472674c6b569dfaa961e03148c65247b96a76b08bf9465de22",
+  "historical_files_preserved": 8207,
+  "results_final_entries": 0,
+  "main_merge_performed": false,
+  "preparation_costs": {
+    "accepted_shared_payoff_model_queries": 760,
+    "accepted_independent_reference_and_function_validation_model_queries": 16975,
+    "interrupted_development_attempts_original_model_queries": 17255,
+    "external_oracle_model_queries": 163,
+    "timing_scope": "payoff CPU/wall covers candidate generation, verification and spectral/cover selection; command startup and reference loading excluded",
+    "reference_timing_scope": "Python parent CPU only, Java compiler/oracle child CPU unmeasured; measured wall includes children",
+    "test_queries_scope": "software tests separate from scientific preparation and campaign; latest identity pass receipt is not whole-suite query total",
+    "scientific_preparation_original_model_queries_including_interrupted_attempts": 34990
+  },
+  "archive_compatibility": "strict old-source loading rejects stale records; explicit pinned current-source copies preserve payload and original cost",
+  "scope_limits": [
+    "DTLZ5/WFG3 empirical reference completeness and nadir unapproved",
+    "MaF9 maximin proof stated for certified Pareto-edge family; no unsupported universal optimizer claim",
+    "a short trajectory identity test is not a performance pilot"
+  ]
+}

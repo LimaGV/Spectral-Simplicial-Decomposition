@@ -1,3 +1,5 @@
+**Escopo ativo revisado em 15/12/2026, depois dos pilotos:** oito benchmarks, três algoritmos, Full × DSC, 1.440 execuções desativadas. A seleção da payoff usa distância mínima original normalizada; dimensão espectral é uma propriedade medida. Ver [método adaptativo](adaptive_dsc.md) e [relatório](../reports/validation/adaptive_dsc/summary.md). As descrições anteriores abaixo permanecem como histórico quando divergirem do protocolo revisado.
+
 # Implemented methodology
 
 The principal rule is the historical **minimum-overlap** variant in `minimize_overlap.py`, not the earlier strict-disjoint arm C. The source snapshot and namespaced port are distinguishable by SHA-256 in `legacy_port_manifest.json`. DSE is the current project name; DESC denotes historical artifacts.

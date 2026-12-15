@@ -26,14 +26,14 @@ def campaign_rows(protocol, names=None):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", default="reports/validation/references_and_metrics/campaign_plan.csv")
+    parser.add_argument("--output", default=None)
     args = parser.parse_args()
     protocol = yaml.safe_load((ROOT / "configs/experiment.yaml").read_text())
     configured = yaml.safe_load((ROOT / "configs/benchmarks.yaml").read_text())["instances"]
     if not set(configured) <= set(NAMES) or set(configured) != set(protocol["active_instances"]):
         raise ValueError("Benchmark manifest differs from supported instances")
     rows = campaign_rows(protocol, configured)
-    destination = ROOT / args.output
+    destination = ROOT / (args.output or protocol["campaign_plan"])
     destination.parent.mkdir(parents=True, exist_ok=True)
     with destination.open("x", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")

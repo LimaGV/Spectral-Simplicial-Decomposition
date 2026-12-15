@@ -1,3 +1,19 @@
+# Protocolo ativo — DSC adaptativo (revisão de 15/12/2026)
+
+Esta revisão ocorreu depois dos 115 pilotos concluídos no commit `566da00`. Não é uma seleção de escopo anterior aos pilotos. O delineamento e os desempates estão em [DSC adaptativo](adaptive_dsc.md); resultados, certificados e custos estão no [relatório consolidado](../reports/validation/adaptive_dsc/summary.md).
+
+Escopo: DTLZ1 (M=8, k=5, n=12), DTLZ2, DTLZ5, WFG3, WFG4, MaF8, MaF9, MaF13. DTLZ6/7, MaF6 e torneamento ficam fora da campanha, com implementações, configurações, dados e resultados anteriores preservados. MOLA e NBI permanecem no repositório, desativados neste escopo.
+
+A payoff maximiza a menor distância entre âncoras individualmente ótimas e globalmente Pareto eficientes, nos oito objetivos com normalização fixa por benchmark. A escolha precede Z-score/SVD, sem consultar dimensão, sobreposição, IGD+ ou HV. Coincidências inevitáveis são mantidas e têm desempate determinístico documentado. A dimensão espectral é medida; d=7 implica um único grupo com todos os objetivos. Para d<7 vale o seletor simplicial histórico: cobertura robusta, menor sobreposição, menor número de grupos, maior menor aresta.
+
+São 1.440 execuções desativadas: 8 benchmarks × 3 algoritmos (NSGA-II, NSGA-III, MOEA/D-Tchebicheff) × Full/DSC × 30 sementes definitivas já estabelecidas. População 48; 50.000 avaliações vetoriais exclusivas de otimização por execução, incluindo inicialização; total planejado de 72 milhões. Custos de preparação, verificação e pós-processamento são separados, sem amortização implícita. IGD+ e HV são principais; spacing e entropia normalizada dos ganhos são complementares.
+
+Nenhum novo piloto de desempenho ou campanha definitiva foi autorizado nesta revisão. Testes curtos de identidade das trajetórias usam sementes auxiliares e métricas desativadas. `campaign_enabled: false`; referências aproximadas DTLZ5/WFG3 e registro do plano confirmatório continuam bloqueando a prontidão. O manifesto ativo é `reports/validation/adaptive_dsc/campaign_plan.csv`; os manifestos anteriores permanecem históricos.
+
+## Protocolo anterior preservado como histórico
+
+O texto abaixo descreve decisões de etapas anteriores. Não define o escopo ativo após 15/12/2026.
+
 # Closed initial scientific protocol
 
 **Não haverá ablações na campanha inicial.** No scientific campaign was launched during environment preparation.

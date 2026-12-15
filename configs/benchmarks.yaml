@@ -1,16 +1,21 @@
 instances:
+- dtlz1
 - dtlz2
 - dtlz5
-- dtlz6
 - wfg3
-- maf6
+- wfg4
 - maf8
 - maf9
 - maf13
-- dtlz7
-- wfg4
 objectives: 8
 other_problems_allowed: false
-dimensions_status: explicit preparation defaults; see per-instance files
+dimensions_status: explicit; historical configurations preserved
 temporarily_excluded:
-  turning: preserved in general registry; excluded from this study and its campaign
+  dtlz6: preserved in registry and historical artifacts; inactive after 2026-12-15
+    revision
+  dtlz7: preserved in registry and historical artifacts; inactive after 2026-12-15
+    revision
+  maf6: preserved in registry and historical artifacts; inactive after 2026-12-15
+    revision
+  turning: preserved in registry and historical artifacts; inactive after 2026-12-15
+    revision

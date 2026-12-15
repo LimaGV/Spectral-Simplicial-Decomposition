@@ -11,6 +11,7 @@ from moocore import is_nondominated
 from dse.checkpoint import fingerprint
 from dse.budget import Ledger
 from dse.environment import ROOT
+from dse.payoff_archive import migrate_snapshot
 from dse.metrics import indicators
 from dse.reference_store import PUBLIC, SYNTHETIC_NAMES, activate, check_record, freeze, load_reference
 from dse.runner import read_config, run
@@ -109,7 +110,7 @@ def test_inactive_application_registration_and_configuration_are_preserved():
     assert cfg["problem"] == "turning"
     with pytest.raises(ValueError, match="inactive"):
         read_config(ROOT / "configs/smoke_dse.yaml")
-    assert len(SYNTHETIC_NAMES) == 10 and "turning" not in SYNTHETIC_NAMES
+    assert len(SYNTHETIC_NAMES) == 11 and "turning" not in SYNTHETIC_NAMES
 
 
 def test_full_dse_share_exact_metric_record_and_fixed_normalization(tmp_path):
@@ -119,12 +120,12 @@ def test_full_dse_share_exact_metric_record_and_fixed_normalization(tmp_path):
     payoff = json.loads((ROOT / "reports/validation/benchmark_extension/frozen_benchmarks/dtlz2.json").read_text())
     spec = instance_spec("dtlz2")
     store = tmp_path / "payoffs"
-    driver.import_snapshot(store, "dtlz2", spec, payoff)
+    migrate_snapshot(store, "dtlz2", spec, payoff)
     record, path = load_reference("dtlz2", spec)
     results = []
     for condition in ("Full", "DSE"):
         config = dict(schema=1, mode="smoke", problem="dtlz2", algorithm="NSGA-II", condition=condition,
-                      seed=197313, budget=48, population=8, payoff_store=str(store), compute_metrics=True)
+                      seed=197313, budget=48, population=8, payoff_policy="geometric-payoff-selection-v2", payoff_store=str(store), compute_metrics=True)
         file = tmp_path / "run.yaml"
         file.write_text(yaml.safe_dump(config))
         result = run(file, tmp_path / condition)

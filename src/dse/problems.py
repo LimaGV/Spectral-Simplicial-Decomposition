@@ -1,4 +1,4 @@
-"""Only the eleven authorized instances; original model/domain preserved."""
+"""Historical registry plus certified DTLZ1; original model/domain preserved."""
 
 import numpy as np
 from pymoo.problems import get_problem
@@ -9,13 +9,15 @@ from .anchors import analytic_anchors, verify_anchors
 from ._legacy.turning import SIGN, Turning, quadratic_anchor
 
 BASE_NAMES = ("dtlz2", "dtlz5", "dtlz6", "wfg3", "maf6", "maf8", "maf9", "maf13", "turning")
-NAMES = (*BASE_NAMES, "dtlz7", "wfg4")
+NAMES = (*BASE_NAMES, "dtlz7", "wfg4", "dtlz1")
 
 
 def make_problem(spec):
     name = spec["name"]
     if name not in NAMES or spec["n_objectives"] != 8:
-        raise ValueError("Only the eleven authorized eight-objective instances are allowed")
+        raise ValueError("Only registered eight-objective instances are allowed")
+    if name == "dtlz1" and (spec["n_variables"] != 12 or spec.get("k") != 5):
+        raise ValueError("DTLZ1 requires n_var=12 and k=5")
     if name == "dtlz7" and (spec["n_variables"] != 27 or spec.get("k") != 20):
         raise ValueError("DTLZ7 requires 27 variables and k=20")
     if name == "wfg4" and (spec["n_variables"] != 24 or spec.get("k") != 14 or spec.get("l") != 10):
@@ -42,6 +44,12 @@ def anchor_decisions(name, problem, ledger, *, maxiter=150):
     """Canonical historical anchors where available; numerical anchors remain provisional."""
     m = problem.n_obj
     diagnostics = []
+    if name == "dtlz1":
+        from .dtlz1_validation import front_decisions
+        x = front_decisions(.5 * np.eye(8))[np.roll(np.arange(8), -1)]
+        payoff, g, h = ledger.evaluate(problem, x, "payoff")
+        verify_anchors(problem, x, payoff, np.zeros(8), g, h)
+        return x, payoff, [{"global_certificate": True, "proof": "nonnegative simplex, g=0"} for _ in range(8)]
     if name in {"wfg3", "maf6", "maf8", "maf9", "maf13", "dtlz7", "wfg4"}:
         x, lower, diagnostics = analytic_anchors(name, problem)
         payoff, g, h = ledger.evaluate(problem, x, "payoff")

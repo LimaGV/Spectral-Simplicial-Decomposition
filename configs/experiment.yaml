@@ -39,36 +39,41 @@ seed_audit: all seed-named CSV columns and historical configuration
 historical_seed_count: 36
 conditions:
 - Full
-- DSE
+- DSC
 algorithms:
 - NSGA-II
 - NSGA-III
 - MOEA/D
-- NBI
 ablations: false
 workers_default: 1
 workers_maximum: 2
 fresh_decomposition_per_run: false
-payoff_policy: geometric-payoff-selection-v2
-frozen_payoff_store: data/payoffs/geometric-payoff-selection-v2-dtlz7-wfg4
+payoff_policy: adaptive-dsc-maximin-v1
+frozen_payoff_store: reports/validation/adaptive_dsc/frozen_payoffs
 shared_preparation_accounting: once_per_instance_separate_not_amortized
 references_outside_run_budget: true
-campaign_plan: reports/validation/references_and_metrics/campaign_plan.csv
+campaign_plan: reports/validation/adaptive_dsc/campaign_plan.csv
 active_instances:
+- dtlz1
 - dtlz2
 - dtlz5
-- dtlz6
 - wfg3
-- maf6
+- wfg4
 - maf8
 - maf9
 - maf13
-- dtlz7
-- wfg4
 temporarily_excluded_instances:
+- dtlz6
+- dtlz7
+- maf6
 - turning
 metric_reference_store: data/references/frozen/reference-metrics-v1
 budget_policy: optimization-only-v1
 budget_scope: optimization_only
 operational_costs_outside_optimization_budget: true
 population_initialization_counts_as_optimization: true
+scope_revision_date: '2026-12-15'
+scope_revision_after_pilots_commit: 566da00
+planned_runs: 1440
+planned_optimization_evaluations: 72000000
+population: 48

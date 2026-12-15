@@ -1,0 +1,457 @@
+{
+  "policy": "adaptive-dsc-maximin-v1",
+  "problem": "maf8",
+  "selected": {
+    "origin": "unique_efficient_objective_vectors",
+    "tie_order": 0,
+    "anchor_x": [
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        -0.7071067811865476
+      ],
+      [
+        6.123233995736766e-17,
+        -1.0
+      ],
+      [
+        -0.7071067811865475,
+        -0.7071067811865476
+      ],
+      [
+        -1.0,
+        -1.2246467991473532e-16
+      ],
+      [
+        -0.7071067811865477,
+        0.7071067811865475
+      ],
+      [
+        -1.8369701987210297e-16,
+        1.0
+      ]
+    ],
+    "payoff": [
+      [
+        0.0,
+        0.7653668647301797,
+        1.4142135623730951,
+        1.8477590650225735,
+        2.0,
+        1.8477590650225735,
+        1.4142135623730954,
+        0.7653668647301798
+      ],
+      [
+        0.7653668647301797,
+        0.0,
+        0.7653668647301797,
+        1.414213562373095,
+        1.8477590650225735,
+        2.0,
+        1.8477590650225737,
+        1.4142135623730951
+      ],
+      [
+        1.4142135623730951,
+        0.7653668647301797,
+        0.0,
+        0.7653668647301795,
+        1.414213562373095,
+        1.8477590650225735,
+        2.0,
+        1.8477590650225737
+      ],
+      [
+        1.8477590650225735,
+        1.414213562373095,
+        0.7653668647301795,
+        0.0,
+        0.7653668647301797,
+        1.414213562373095,
+        1.8477590650225737,
+        2.0
+      ],
+      [
+        2.0,
+        1.8477590650225735,
+        1.414213562373095,
+        0.7653668647301797,
+        0.0,
+        0.7653668647301795,
+        1.414213562373095,
+        1.8477590650225733
+      ],
+      [
+        1.8477590650225735,
+        2.0,
+        1.8477590650225735,
+        1.414213562373095,
+        0.7653668647301795,
+        0.0,
+        0.7653668647301796,
+        1.4142135623730951
+      ],
+      [
+        1.4142135623730954,
+        1.8477590650225737,
+        2.0,
+        1.8477590650225737,
+        1.414213562373095,
+        0.7653668647301796,
+        0.0,
+        0.7653668647301795
+      ],
+      [
+        0.7653668647301798,
+        1.4142135623730951,
+        1.8477590650225737,
+        2.0,
+        1.8477590650225733,
+        1.4142135623730951,
+        0.7653668647301795,
+        0.0
+      ]
+    ],
+    "anchors": [
+      {
+        "objective": 0,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative vertex distance; zero fixes unique decision, hence globally efficient",
+        "accepted": true
+      },
+      {
+        "objective": 1,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative vertex distance; zero fixes unique decision, hence globally efficient",
+        "accepted": true
+      },
+      {
+        "objective": 2,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative vertex distance; zero fixes unique decision, hence globally efficient",
+        "accepted": true
+      },
+      {
+        "objective": 3,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative vertex distance; zero fixes unique decision, hence globally efficient",
+        "accepted": true
+      },
+      {
+        "objective": 4,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative vertex distance; zero fixes unique decision, hence globally efficient",
+        "accepted": true
+      },
+      {
+        "objective": 5,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative vertex distance; zero fixes unique decision, hence globally efficient",
+        "accepted": true
+      },
+      {
+        "objective": 6,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative vertex distance; zero fixes unique decision, hence globally efficient",
+        "accepted": true
+      },
+      {
+        "objective": 7,
+        "lower_bound": 0.0,
+        "attained": true,
+        "global_optimality": true,
+        "global_pareto_efficiency": true,
+        "family_member": true,
+        "feasible": true,
+        "proof": "nonnegative vertex distance; zero fixes unique decision, hence globally efficient",
+        "accepted": true
+      }
+    ],
+    "distinct_anchors": 8,
+    "minimum_original_distance": 0.7803612880645129,
+    "geometry": {
+      "dimension": 3,
+      "rank": 7,
+      "singular": [
+        5.44566752382907,
+        5.445667523829065,
+        1.2777340447530539,
+        1.2777340447530534,
+        0.7237781960682401,
+        0.7237781960682389,
+        0.6135895267825362,
+        1.6316168863280864e-16
+      ],
+      "energy": [
+        0.46336398093885356,
+        0.46336398093885267,
+        0.025509442017515604,
+        0.025509442017515586,
+        0.008185232454746809,
+        0.00818523245474678,
+        0.0058826891777690096,
+        0.0
+      ],
+      "entropy": 1.0089307462957202,
+      "effective_rank": 2.7426668399294805,
+      "projection": [
+        [
+          -2.7228337619145333,
+          4.858537398596597e-16,
+          -0.6388670223765271
+        ],
+        [
+          -1.9253342170934447,
+          -1.9253342170934438,
+          2.1450265841969622e-16
+        ],
+        [
+          -1.2526887330607466e-16,
+          -2.7228337619145333,
+          0.638867022376527
+        ],
+        [
+          1.9253342170934433,
+          -1.925334217093445,
+          2.7975298593574036e-16
+        ],
+        [
+          2.7228337619145333,
+          -5.077266737804404e-16,
+          -0.6388670223765267
+        ],
+        [
+          1.9253342170934444,
+          1.9253342170934433,
+          -5.805413762238845e-16
+        ],
+        [
+          8.34725712218066e-16,
+          2.7228337619145337,
+          0.638867022376527
+        ],
+        [
+          -1.9253342170934433,
+          1.925334217093445,
+          1.0806693048399791e-16
+        ]
+      ],
+      "normalized": [
+        [
+          -1.9384936320104071,
+          -0.7580213000702001,
+          0.24273482034044652,
+          0.9114186817658342,
+          1.1462292279382464,
+          0.9114186817658342,
+          0.2427348203404468,
+          -0.7580213000701999
+        ],
+        [
+          -0.7580213000702002,
+          -1.9384936320104071,
+          -0.7580213000702001,
+          0.24273482034044624,
+          0.9114186817658343,
+          1.1462292279382462,
+          0.9114186817658344,
+          0.24273482034044652
+        ],
+        [
+          0.24273482034044647,
+          -0.7580213000702001,
+          -1.938493632010407,
+          -0.7580213000702004,
+          0.24273482034044636,
+          0.9114186817658342,
+          1.146229227938246,
+          0.9114186817658345
+        ],
+        [
+          0.9114186817658341,
+          0.2427348203404462,
+          -0.7580213000702005,
+          -1.938493632010407,
+          -0.7580213000702,
+          0.24273482034044627,
+          0.9114186817658344,
+          1.1462292279382462
+        ],
+        [
+          1.146229227938246,
+          0.9114186817658342,
+          0.2427348203404462,
+          -0.7580213000702001,
+          -1.938493632010407,
+          -0.7580213000702004,
+          0.24273482034044613,
+          0.9114186817658338
+        ],
+        [
+          0.9114186817658341,
+          1.146229227938246,
+          0.9114186817658341,
+          0.24273482034044624,
+          -0.7580213000702003,
+          -1.938493632010407,
+          -0.7580213000702003,
+          0.24273482034044652
+        ],
+        [
+          0.2427348203404468,
+          0.9114186817658345,
+          1.1462292279382462,
+          0.9114186817658345,
+          0.24273482034044636,
+          -0.7580213000702002,
+          -1.9384936320104071,
+          -0.7580213000702005
+        ],
+        [
+          -0.7580213000702,
+          0.24273482034044658,
+          0.9114186817658345,
+          1.1462292279382462,
+          0.911418681765834,
+          0.2427348203404466,
+          -0.7580213000702005,
+          -1.938493632010407
+        ]
+      ],
+      "status": "VALID",
+      "reason": "d<m-1: unchanged minimum-overlap simplicial selector",
+      "decomposed": true,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "n_groups": 2,
+      "overlaps": [
+        0.0
+      ],
+      "maximum_overlap": 0.0,
+      "minimum_edge": 2.1796945758020585
+    }
+  },
+  "normalization": {
+    "ideal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nadir": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ]
+  },
+  "selection_criteria": [
+    "maximum_minimum_original_normalized_anchor_distance",
+    "documented_deterministic_tie"
+  ],
+  "tie_policy": "certified-zero-residual-nearest-shape-center-then-lexicographic-v1",
+  "maximin_certificate": {
+    "upper_bound": 0.7803612880645129,
+    "proof": "unique individual minimizers; no alternative anchor decisions",
+    "scope": "all globally efficient individual minima"
+  },
+  "schema": 1,
+  "instance_identity": {
+    "spec": "fe443cbd974d2b73f0c7adbffe9e172ffa4c927838041cc596a80d5637e80e76",
+    "packages": {
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "pymoo": "0.6.2"
+    },
+    "kernel": "fe42d866f45544307ae5c0065339c0698ac7c8733c3494d4c6ddf6d39051fa57"
+  },
+  "normalization_record_sha256": "3b44e019d3bf569faea7d436d7c6a849f8dd1ae74dc31de9372ae8cab019dac0",
+  "selection_id": "2ce1a9318a856f82bd43c3df13abcfeb2a23321c2c36d8c1dcd6cb3700de1ed3",
+  "costs": {
+    "ledger": {
+      "limit": 4096,
+      "evaluations": 8,
+      "individual_functions": 64,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.0,
+      "ceiling": null,
+      "phases": {
+        "efficient_anchor_candidate_verification": 8
+      }
+    },
+    "cpu_seconds": 13.265625,
+    "wall_seconds": 13.501705699996819,
+    "geometry": {
+      "cpu_seconds": 13.265625,
+      "wall_seconds": 13.500980299999355
+    },
+    "optimizer_queries": 0,
+    "indicator_queries": 0,
+    "shared_allocation": "once_per_benchmark_separate_not_amortized"
+  },
+  "record_sha256": "64bbe3d78dc7ed599b7e7fa51d2ed1907df48d8f373cd8c2154d417ff8bc4f92"
+}

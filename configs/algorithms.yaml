@@ -1,22 +1,32 @@
 NSGA-II:
   population: 48
-  status: infrastructure_validation
+  status: active_preparation_only
+  enabled: true
+  conditions:
+  - Full
+  - DSC
 NSGA-III:
   population: 48
   reference_directions: energy
-  status: infrastructure_validation
+  status: active_preparation_only
+  enabled: true
+  conditions:
+  - Full
+  - DSC
 MOEA/D:
   population: 48
   decomposition: Tchebicheff
   conditions:
   - Full
-  - DSE
-  status: infrastructure_validation
+  - DSC
+  status: active_preparation_only
+  enabled: true
 NBI:
   direction: Das-Dennis quasi-normal -Phi*ones
   partitions: 1
-  status: implemented_pending_campaign_validation
+  status: implemented_preserved_inactive_adaptive_scope
+  enabled: false
 MOLA:
   enabled: false
-  status: not_implemented
+  status: implemented_preserved_inactive_adaptive_scope
   source: https://www.mathworks.com/matlabcentral/fileexchange/99689-multi-objective-lichtenberg-algorithm-mola

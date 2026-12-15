@@ -8,6 +8,7 @@ import yaml
 
 from dse.budget import Ledger
 from dse.environment import ROOT
+from dse.payoff_archive import migrate_snapshot
 from dse.payoff_candidates import HISTORICAL_POLICY, POLICY, Settings
 from dse.payoff_selection import prepare_selection
 from dse.payoff_store import freeze_selection, load_selected, restore_for_run
@@ -181,7 +182,7 @@ def test_new_configs_default_to_frozen_geometric_policy(tmp_path):
     assert normalized["payoff_policy"] == POLICY
 
 
-def test_public_snapshot_activation_retains_exact_hash_and_shared_cost(tmp_path):
+def test_pinned_archive_copy_preserves_payload_cost_and_records_new_source_identity(tmp_path):
     source = importlib.util.spec_from_file_location("payoff_import_driver", ROOT / "scripts/prepare_geometric_payoffs.py")
     module = importlib.util.module_from_spec(source)
     source.loader.exec_module(module)
@@ -189,10 +190,13 @@ def test_public_snapshot_activation_retains_exact_hash_and_shared_cost(tmp_path)
     spec = yaml.safe_load((ROOT / "configs/problems/dtlz5.yaml").read_text())
     with patch.object(module, "prepare_selection", side_effect=AssertionError("must not rerun selection")), \
             patch.object(module, "make_problem", side_effect=AssertionError("must not evaluate a model")):
-        imported = module.import_snapshot(tmp_path, "dtlz5", spec, record)
-    assert imported["record_sha256"] == record["record_sha256"]
+        with pytest.raises(ValueError, match="differ"):
+            module.import_snapshot(tmp_path, "dtlz5", spec, record)
+        imported = migrate_snapshot(tmp_path, "dtlz5", spec, record)
+    assert imported["migration_source"]["record_sha256"] == record["record_sha256"]
+    assert imported["selected"] == record["selected"]
     assert imported["costs"] == record["costs"]
-    assert load_selected(tmp_path, "dtlz5", spec)["selection_id"] == record["selection_id"]
+    assert load_selected(tmp_path, "dtlz5", spec)["selection_id"] == imported["selection_id"]
 
 
 @pytest.mark.parametrize("policy,budget", [("unknown-policy", 64), (POLICY, 0)])

@@ -1,0 +1,42 @@
+name: dtlz1
+n_objectives: 8
+n_variables: 12
+k: 5
+lower_bounds:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+upper_bounds:
+- 1.0
+- 1.0
+- 1.0
+- 1.0
+- 1.0
+- 1.0
+- 1.0
+- 1.0
+- 1.0
+- 1.0
+- 1.0
+- 1.0
+directions:
+- min
+- min
+- min
+- min
+- min
+- min
+- min
+- min
+constraints: none
+reference_file: reports/validation/adaptive_dsc/frozen_references/dtlz1
+reference_status: analytic_front_fixed_independent_sample

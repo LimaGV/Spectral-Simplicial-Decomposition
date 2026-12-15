@@ -1,12 +1,16 @@
 {
   "ready": false,
+  "date": "2026-12-15",
+  "campaign_enabled": false,
+  "policy": "adaptive-dsc-maximin-v1",
   "blockers": [
-    "fixed independent reference sets/common normalization, including MaF6 off-arc and MaF13 full embedding",
-    "NBI solver coverage, degeneracy, high-dimensional equality feasibility and comparable budget policy"
+    "DTLZ5 and WFG3 independent empirical references lack certified full coverage/nadir",
+    "confirmatory inference plan and final protocol approval remain pending"
   ],
   "not_a_blocker": [
-    "MOLA is conditional and excluded",
-    "license selection affects redistribution only",
-    "industrial data are available locally; distribution clearance affects remote reproduction only"
-  ]
+    "MOLA and NBI are preserved but inactive; their old execution blockers do not apply to this campaign",
+    "excluded DTLZ6, DTLZ7, MaF6 and turning retain their historical evidence"
+  ],
+  "preparation_validation": "eight frozen certified payoffs; nine trajectory identity tests passed",
+  "validation_report": "reports/validation/adaptive_dsc/summary.md"
 }

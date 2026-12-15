@@ -1,0 +1,14 @@
+policy: adaptive-dsc-maximin-v1
+payoff_store: reports/validation/adaptive_dsc/frozen_payoffs
+report: reports/validation/adaptive_dsc/summary.md
+selection_space: original_objectives_with_fixed_benchmark_normalization
+selection_primary: maximum_minimum_pairwise_anchor_distance
+selection_tie: certified-zero-residual-nearest-shape-center-then-lexicographic-v1
+selection_may_read_svd: false
+selection_may_read_algorithm_indicators: false
+model_query_limit_per_preparation: 4096
+geometric_dimension: unchanged_spectral_effective_rank_ceiling
+full_dimension_group: all_eight_objectives_when_d_equals_seven
+geometric_priority: [full_coverage, robust_nondegeneracy, minimum_overlap, minimum_group_count, maximum_minimum_edge]
+campaign_enabled: false
+new_performance_pilots_allowed: false
