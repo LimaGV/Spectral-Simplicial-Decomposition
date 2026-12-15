@@ -51,3 +51,5 @@ As consultas da verificação independente das saídas são registradas em `vali
 ## Fontes de API e reprodução
 
 As APIs foram conferidas via Context7: SciPy loadmat/variable_names, NumPy RandomState/serialização e interface vetorizada Problem de pymoo. O ambiente travado continua Python 3.12.15, NumPy 2.4.4, SciPy 1.17.1, pymoo 0.6.2 e moocore 0.3.2; nenhuma dependência foi acrescentada. [Instruções de reprodução](../../../docs/mola_integration.md) e [proveniência com hashes](provenance.json).
+
+A CI Ubuntu identificou dois avisos de fork em processo com threads no helper paralelo comum. A correção usa explicitamente spawn, como o driver dos pilotos já fazia. Não modifica o MOLA nem as trajetórias medidas. O teste paralelo trata DeprecationWarning como erro. A escolha segue a [documentação do Python 3.12](https://docs.python.org/3.12/library/concurrent.futures.html#concurrent.futures.ProcessPoolExecutor), conferida via Context7. [Registro de hashes antes/depois](parallel_start_method_fix.json).

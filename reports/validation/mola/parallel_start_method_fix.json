@@ -1,0 +1,18 @@
+{
+  "pilot_source_commit": "1ffbe6f6d144151b3a685e538a1264f1d85a01d3",
+  "pilot_runtime_code_sha256": "63108e05718491c2ed0f3ad31f9b78fdb90015d29126895c0cc3a8c14d3261d1",
+  "integration_runtime_code_sha256": "2e3bb0bac68aed688e09dc14a4d94bc98afa765cce225dd5dacbeef6e5aa5c02",
+  "changed_source_files": [
+    "src/dse/runner.py"
+  ],
+  "change_scope": "run_batch process start method only; explicit spawn replaces platform default fork",
+  "original_ubuntu_ci": "https://github.com/LimaGV/Spectral-Simplicial-Decomposition/actions/runs/49548078181",
+  "original_ubuntu_ci_tests": "298 passed, 24 skipped, 2 DeprecationWarnings",
+  "warning": "Python 3.12: fork of a multithreaded process can deadlock; detected by the parallel MOLA integration test",
+  "fix": "explicit multiprocessing.get_context(\"spawn\"); regression treats DeprecationWarning as an error",
+  "pilot_driver_already_used_spawn": true,
+  "pilot_driver_and_algorithm_source_unchanged": true,
+  "existing_pilot_records_preserved": true,
+  "pilot_rerun": false,
+  "local_revalidation": "full permitted suite and Ruff passed after this change"
+}

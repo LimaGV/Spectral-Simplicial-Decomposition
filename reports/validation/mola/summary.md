@@ -37,6 +37,8 @@ Usou-se o [código original dos autores](https://github.com/PEREIRAJLJ/lichtenbe
 
 Parâmetros fixados antes dos pilotos: população 48, refinamento 0,4, grade 30 e arquivo 100; mesmos valores em Full/DSE. Sementes 202612151, 202612152 e 202612153, distintas das 30 definitivas. Sem ajuste de desempenho. [Protocolo de reprodução](../../../docs/mola_integration.md).
 
+A primeira CI Ubuntu passou, mas revelou dois avisos de depreciação no teste paralelo: o helper genérico utilizava fork após carregar bibliotecas com threads. Corrigiu-se somente o contexto de criação dos processos para spawn e o teste passou a tratar esse aviso como erro. Os pilotos já utilizavam spawn explicitamente; código do algoritmo, driver, parâmetros, decisões e métricas permanecem os mesmos, sem repetir os pilotos. Os hashes originais das execuções foram preservados e distinguidos do hash da integração após a correção. [Evidência e escopo exato](parallel_start_method_fix.json).
+
 ## Custos e preservação
 
 O pico de RSS observado chegou a 296.4 MiB por processo, incluindo interpretador e bibliotecas. CPU e wall de preparação, verificação, etapa espectral/simplicial, busca, checkpoints, pós-processamento, métricas e execução completa constam no JSON. O custo de persistência é efetivamente pago e não escondido no tempo da busca. Custos históricos das payoffs são preservados, registrados uma vez por instância e não debitados nem amortizados entre execuções.

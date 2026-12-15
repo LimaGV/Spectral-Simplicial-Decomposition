@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import multiprocessing
 import os
 import traceback
 from concurrent.futures import ProcessPoolExecutor
@@ -440,7 +441,7 @@ def run_batch(jobs, workers=1):
         raise ValueError("Use one or two workers")
     if workers == 1:
         return [run(config, output) for config, output in jobs]
-    with ProcessPoolExecutor(max_workers=workers) as pool:
+    with ProcessPoolExecutor(max_workers=workers, mp_context=multiprocessing.get_context("spawn")) as pool:
         tasks = [pool.submit(run, config, output) for config, output in jobs]
         return [task.result() for task in tasks]
 

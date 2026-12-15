@@ -29,5 +29,8 @@
     "MaF6 reference remains an unapproved empirical approximation; DTLZ5/6 and WFG3 also remain approximate",
     "technical/finite-pilot approval does not guarantee global convergence or campaign scientific readiness",
     "no execution of NBI or turning; no final campaign or parameter tuning"
-  ]
+  ],
+  "integration_runtime_code_sha256": "2e3bb0bac68aed688e09dc14a4d94bc98afa765cce225dd5dacbeef6e5aa5c02",
+  "ci_integration_fix": "parallel_start_method_fix.json",
+  "ci_initial_deprecation_warnings": 2
 }

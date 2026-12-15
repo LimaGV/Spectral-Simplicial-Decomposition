@@ -2,6 +2,7 @@
 
 import importlib.util
 import json
+import warnings
 from unittest.mock import patch
 
 import numpy as np
@@ -89,7 +90,9 @@ def test_parallel_processes_preserve_independent_seeded_trajectories(tmp_path):
     for seed in (202612151, 202612152):
         path, _, _ = configuration(tmp_path, "dtlz2", "Full", seed)
         jobs.append((path, tmp_path / f"parallel-{seed}"))
-    parallel = run_batch(jobs, workers=2)
+    with warnings.catch_warnings():
+        warnings.simplefilter("error", DeprecationWarning)
+        parallel = run_batch(jobs, workers=2)
     for (path, output), result in zip(jobs, parallel, strict=True):
         direct_output = tmp_path / f"direct-{result['seed']}"
         direct = run(path, direct_output)
