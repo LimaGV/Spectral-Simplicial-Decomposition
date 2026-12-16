@@ -1,0 +1,12 @@
+{
+  "workers": 2,
+  "memory_before": {
+    "total_bytes": 16970276864,
+    "available_bytes": 5935280128
+  },
+  "blas_threads": 1,
+  "fresh_process_per_case": true,
+  "projected_worker_bytes": 1165337600,
+  "reserve_bytes": 2147483648,
+  "method": "preflight uses 5 GiB threshold; searches use observed preflight peak plus 25 percent per worker and 2 GiB reserve, with live memory backoff"
+}

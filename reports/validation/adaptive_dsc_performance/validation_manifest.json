@@ -1,0 +1,117 @@
+{
+  "status": "COMPLETE_SEARCHES",
+  "base_commit": "2fcca501427f002a0b3380ef47b5927799540202",
+  "date": "2026-12-16",
+  "expected_runs": 120,
+  "completed_runs": 120,
+  "failed_or_incomplete": [],
+  "optimization_queries": 6000000,
+  "physical_queries_completed_searches": 6000960,
+  "synchronized_igd_histories": 120,
+  "convergence_records": 600,
+  "history_hv_completed": 12,
+  "history_hv_pending": 108,
+  "performance_counts": {
+    "igd_plus": {
+      "improves": 15,
+      "worsens": 5,
+      "ties": 0,
+      "unavailable": 0
+    },
+    "hypervolume": {
+      "improves": 11,
+      "worsens": 8,
+      "ties": 1,
+      "unavailable": 0
+    }
+  },
+  "campaign_enabled": false,
+  "definitive_campaign_runs": 0,
+  "payoff_selection_queries": 0,
+  "posthoc_history_model_queries": 0,
+  "source_implementation_mola": "unchanged pinned author adapter",
+  "mola_campaign_inclusion": false,
+  "diagnostic_counts": {
+    "numerical_late_stagnation_cases": 4,
+    "all_final_points_excluded_from_hv": 12,
+    "single_point_final_archives": 0
+  },
+  "algorithm_gain_counts": {
+    "NSGA-II": {
+      "igd_plus": {
+        "improves": 5,
+        "worsens": 0,
+        "ties": 0,
+        "unavailable": 0
+      },
+      "hypervolume": {
+        "improves": 5,
+        "worsens": 0,
+        "ties": 0,
+        "unavailable": 0
+      }
+    },
+    "NSGA-III": {
+      "igd_plus": {
+        "improves": 4,
+        "worsens": 1,
+        "ties": 0,
+        "unavailable": 0
+      },
+      "hypervolume": {
+        "improves": 3,
+        "worsens": 2,
+        "ties": 0,
+        "unavailable": 0
+      }
+    },
+    "MOEA/D": {
+      "igd_plus": {
+        "improves": 2,
+        "worsens": 3,
+        "ties": 0,
+        "unavailable": 0
+      },
+      "hypervolume": {
+        "improves": 1,
+        "worsens": 4,
+        "ties": 0,
+        "unavailable": 0
+      }
+    },
+    "MOLA": {
+      "igd_plus": {
+        "improves": 4,
+        "worsens": 1,
+        "ties": 0,
+        "unavailable": 0
+      },
+      "hypervolume": {
+        "improves": 2,
+        "worsens": 2,
+        "ties": 1,
+        "unavailable": 0
+      }
+    }
+  },
+  "validation_checks": "validation_checks.json",
+  "ci_validation": "https://github.com/LimaGV/Spectral-Simplicial-Decomposition/actions/runs/49783545131",
+  "ci_source_commit": "bbf3d90f64ef34ff1dd16e3645b354dba8c96fc9",
+  "preservation": "preservation.json",
+  "validation_costs": "validation_costs.json",
+  "postprocessing_review_source_sha256": "fcd3dde8380b0907985632b6e81433df0196f656b346ccd8b2b5c38f167e02e6",
+  "source_hash_identical_across_all_searches": true,
+  "local_artifacts": {
+    "files": 2655,
+    "bytes": 3850265194,
+    "complete_optimization_histories": 120,
+    "optimization_vectors": 6000000,
+    "model_queries_by_this_indexer": 0,
+    "inventory": "local_artifacts.csv"
+  },
+  "postprocessing_tools_sha256": {
+    "analysis_tools/index_artifacts.py": "e7358bc767373faeaae9fe1062d73dedbee0664c1d12dac4e3daf959832e45ce",
+    "analysis_tools/interpret_results.py": "de39820ada636d6f889d8b21c46a450370993707a6119465d69c435aade3068e",
+    "analysis_tools/review_results.py": "fcd3dde8380b0907985632b6e81433df0196f656b346ccd8b2b5c38f167e02e6"
+  }
+}

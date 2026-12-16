@@ -1,0 +1,12 @@
+{
+  "base_commit": "2fcca501427f002a0b3380ef47b5927799540202",
+  "files": 8399,
+  "path_content_digest": "c75029cae380ea6500be5c9e7af4f2093c24181b460023fcd2e5ae4cabf92521",
+  "mutable_integration_sources": [
+    "src/dse/runner.py",
+    "src/dse/optimizers.py"
+  ],
+  "preserved": true,
+  "changed_count": 0,
+  "results_final_entries": 0
+}

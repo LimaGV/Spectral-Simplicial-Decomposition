@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-16",
+  "local_focused_tests": 12,
+  "nsgaii_pinned_trajectory_comparisons": 33,
+  "reduced_cases": 64,
+  "mola_no_decomposition_full_dsc_identical_cases": 3,
+  "mola_resume_test": "passed; identical 997-query trajectory and cumulative physical counter",
+  "full_pilots": 120,
+  "all_domains_valid": true,
+  "all_feasible": true,
+  "all_decision_response_associations_correct": true,
+  "actual_model_counter_verified_in_all_pilots": true,
+  "optimization_queries": 6000000,
+  "frozen_anchor_verification_queries": 960,
+  "additional_output_model_queries": 0,
+  "physical_model_queries": 6000960,
+  "all_searches_same_source_code_sha256": "cf28c4c05e094c9b8224eb78f791fd20420c02d6b49a61a5db9838e6a3cad50f",
+  "frozen_artifacts_by_problem": {
+    "dtlz5": {
+      "payoff_record": "ad89f4cec547366f654b4ae44b8ba8c2f4c64a94140da9bdf4781294ea5396dd",
+      "reference_record": "9f7071f55ea10c1582f73e4b5b72674b942d64ff2ec846d7889a76d1d6ac2889",
+      "identical_normalization": true,
+      "runs": 24
+    },
+    "wfg3": {
+      "payoff_record": "1ea493c069eff478207d22503d88d04f49cd35993f9e178e055e1055593fc4d3",
+      "reference_record": "7a057a73779aff87f8b548cff2c16350450bd1d6049b4860e2cd988e94101724",
+      "identical_normalization": true,
+      "runs": 24
+    },
+    "maf8": {
+      "payoff_record": "66687afce2238736270087b2f9ad0af2a9709c127c65b811ef7afd07e05871f7",
+      "reference_record": "3b44e019d3bf569faea7d436d7c6a849f8dd1ae74dc31de9372ae8cab019dac0",
+      "identical_normalization": true,
+      "runs": 24
+    },
+    "maf9": {
+      "payoff_record": "af5da01cdd7194dd1a5851b02468c2d3b6585db458e82670677c2fd60a78e960",
+      "reference_record": "6a3c5abcd91542ed18347732e6f61fe08ab5ae5054a67585e3ff8d6512037a84",
+      "identical_normalization": true,
+      "runs": 24
+    },
+    "maf13": {
+      "payoff_record": "96d5b6da32c3b57cbeea6b10dd9fde8cc1d62777e3ecefe978219149fd19030b",
+      "reference_record": "55d519069f2aedf117b769987877bab8958d9bb10db31cc855d21bd6e14d6bc4",
+      "identical_normalization": true,
+      "runs": 24
+    }
+  },
+  "historical_files_preserved": 8399,
+  "campaign_enabled": false,
+  "main_merge": false,
+  "mola_definitive_campaign_enabled": false,
+  "nbi_executed": false
+}

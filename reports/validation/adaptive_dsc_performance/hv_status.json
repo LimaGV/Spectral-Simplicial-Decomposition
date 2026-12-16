@@ -1,0 +1,117 @@
+{
+  "attempted": 21,
+  "completed": 12,
+  "total": 120,
+  "pending": 108,
+  "stage_wall_seconds": 300.27440730000035,
+  "case_wall_limit_seconds": 30.0,
+  "stage_wall_limit_seconds": 300.0,
+  "model_queries": 0,
+  "cases": [
+    {
+      "case": "dtlz5-NSGA-II-DSC-202612151",
+      "status": "pending_after_diagnostic_timeout",
+      "reused": false
+    },
+    {
+      "case": "dtlz5-NSGA-II-Full-202612151",
+      "status": "pending_after_diagnostic_timeout",
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-II-DSC-202612151",
+      "status": "pending_after_diagnostic_timeout",
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-II-Full-202612151",
+      "status": "pending_after_diagnostic_timeout",
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-II-DSC-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-II-Full-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-II-DSC-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-II-Full-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-II-DSC-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-II-Full-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "dtlz5-NSGA-III-DSC-202612151",
+      "status": "pending_after_diagnostic_timeout",
+      "reused": false
+    },
+    {
+      "case": "dtlz5-NSGA-III-Full-202612151",
+      "status": "pending_after_diagnostic_timeout",
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-III-DSC-202612151",
+      "status": "pending_after_diagnostic_timeout",
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-III-Full-202612151",
+      "status": "pending_after_diagnostic_timeout",
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-III-DSC-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-III-Full-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-III-DSC-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-III-Full-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-III-DSC-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-III-Full-202612151",
+      "status": "completed",
+      "reused": false
+    },
+    {
+      "case": "dtlz5-MOEAD-DSC-202612151",
+      "status": "pending_after_diagnostic_timeout",
+      "reused": false
+    }
+  ]
+}

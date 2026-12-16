@@ -1,0 +1,16 @@
+problem,baseline,mola_full_igd_plus,baseline_full_igd_plus,mola_full_hv,baseline_full_hv,final_archive_capacity_comparable,interpretation
+dtlz5,NSGA-II,0.2394478644751576,0.2719891820929115,0.8022097362672657,0.6703868575887143,False,descriptive; MOLA cap100 versus population48; three seeds only
+dtlz5,NSGA-III,0.2394478644751576,0.11529392637496928,0.8022097362672657,1.0751041824808851,False,descriptive; MOLA cap100 versus population48; three seeds only
+dtlz5,MOEA/D,0.2394478644751576,0.11866878060001347,0.8022097362672657,1.0066474619446837,False,descriptive; MOLA cap100 versus population48; three seeds only
+wfg3,NSGA-II,0.1173562567986538,0.07638307284970842,1.2739113871696008,1.4599847858611084,False,descriptive; MOLA cap100 versus population48; three seeds only
+wfg3,NSGA-III,0.1173562567986538,0.11051541078005613,1.2739113871696008,1.3016520644926517,False,descriptive; MOLA cap100 versus population48; three seeds only
+wfg3,MOEA/D,0.1173562567986538,0.12853307255331445,1.2739113871696008,1.2401266397221258,False,descriptive; MOLA cap100 versus population48; three seeds only
+maf8,NSGA-II,0.29906241054227367,0.11182914755784923,0.014740989770710453,0.04022443450513756,False,descriptive; MOLA cap100 versus population48; three seeds only
+maf8,NSGA-III,0.29906241054227367,0.1333464178671244,0.014740989770710453,0.04291678399862218,False,descriptive; MOLA cap100 versus population48; three seeds only
+maf8,MOEA/D,0.29906241054227367,0.08028405703049417,0.014740989770710453,0.0527497311545603,False,descriptive; MOLA cap100 versus population48; three seeds only
+maf9,NSGA-II,26.02362909464868,21.001765757833862,0.0,0.0,False,descriptive; MOLA cap100 versus population48; three seeds only
+maf9,NSGA-III,26.02362909464868,0.33771495507998905,0.0,0.027283943906429662,False,descriptive; MOLA cap100 versus population48; three seeds only
+maf9,MOEA/D,26.02362909464868,0.12188792793571447,0.0,0.06490492633206985,False,descriptive; MOLA cap100 versus population48; three seeds only
+maf13,NSGA-II,0.45448561087503014,0.3318603444414056,0.17121678881438132,0.2800071167865083,False,descriptive; MOLA cap100 versus population48; three seeds only
+maf13,NSGA-III,0.45448561087503014,0.4441686417160516,0.17121678881438132,0.021335456240611228,False,descriptive; MOLA cap100 versus population48; three seeds only
+maf13,MOEA/D,0.45448561087503014,0.2043624338967848,0.17121678881438132,0.38986083674715044,False,descriptive; MOLA cap100 versus population48; three seeds only

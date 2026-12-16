@@ -1,0 +1,13 @@
+{
+  "scope": "Validation costs separate from the 6,000,000 performance optimization queries",
+  "reduced_optimization_queries": 63808,
+  "reduced_anchor_verification_queries": 512,
+  "reduced_independent_response_validation_queries": 1024,
+  "reduced_physical_queries_including_checks": 65344,
+  "nsgaii_parity_model_queries": 15906,
+  "local_focused_test_model_queries": 6512,
+  "shared_payoff_preparation_new_model_queries": 0,
+  "reference_preparation_new_model_queries": 0,
+  "history_diagnostic_new_model_queries": 0,
+  "ci_queries": "separate remote software validation; not counted in local pilot budget"
+}
