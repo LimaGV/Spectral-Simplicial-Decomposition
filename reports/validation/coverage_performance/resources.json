@@ -1,0 +1,12 @@
+{
+  "max_workers": 2,
+  "blas_threads": 1,
+  "fresh_process_per_case": true,
+  "memory_before": {
+    "total_bytes": 16970276864,
+    "available_bytes": 4825067520
+  },
+  "worker_estimate_bytes": 1165337600,
+  "reserve_bytes": 2147483648,
+  "history_analysis_workers": 0
+}

@@ -1,0 +1,151 @@
+{
+  "completed": 24,
+  "failed": 0,
+  "total": 24,
+  "cases": [
+    {
+      "case": "maf8-NSGA-II-B-202612151",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-III-B-202612151",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOEAD-B-202612151",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOLA-B-202612151",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-II-B-202612151",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-III-B-202612151",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOEAD-B-202612151",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-II-B-202612152",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOLA-B-202612151",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-III-B-202612152",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOEAD-B-202612152",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOLA-B-202612152",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-II-B-202612152",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-III-B-202612152",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOEAD-B-202612152",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-II-B-202612153",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOLA-B-202612152",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-III-B-202612153",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOEAD-B-202612153",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOLA-B-202612153",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-II-B-202612153",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-III-B-202612153",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOEAD-B-202612153",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOLA-B-202612153",
+      "phase": "completed",
+      "failure": null,
+      "reused": false
+    }
+  ]
+}

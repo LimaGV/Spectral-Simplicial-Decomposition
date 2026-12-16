@@ -1,0 +1,8 @@
+{
+  "base_commit": "7a8855817a2609149d442260816a1a252fa597c5",
+  "files": 11160,
+  "path_content_digest": "3145e51e5976c04b17b4b27e7ab26c68041c4219ec2ca651155c1dba3aa8909a",
+  "mutable_integration_sources": [
+    "src/dse/runner.py"
+  ]
+}

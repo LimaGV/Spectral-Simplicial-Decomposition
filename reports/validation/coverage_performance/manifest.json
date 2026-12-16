@@ -1,0 +1,67 @@
+{
+  "new_searches": 24,
+  "reused_results": 48,
+  "consolidated_rows": 72,
+  "optimization_queries": 1200000,
+  "anchor_verification_queries": 192,
+  "physical_queries": 1200192,
+  "integration_model_queries": 0,
+  "failed_cases": [],
+  "history_hv_calculated": false,
+  "new_graphs": 0,
+  "baseline_commit": "64021e6cf3ef81f4cf52989da9efbf226e6ee935",
+  "baseline_csv_sha256": "746f0840e6a31722a6e5dac8da250d25d0fa9e152cd8afd637c31395c2955c72",
+  "source_commit": "b2c537993719a0b0db6873e024fd922f26ac181b",
+  "source_code_sha256": "735545474918082ae0102418b561a5e947034e590daf69746710f38eba7f3c25",
+  "design_sha256": {
+    "maf8": "aed00824973b19df24fec83e4be9e32677201e58cc2990cbfbdb6e87e47d02f9",
+    "maf9": "50468ba4f0d3989f2176f6f67f0e913d4ee3d14aa587f8246416803f4b3326d7"
+  },
+  "counts": {
+    "igd_plus": {
+      "Full": {
+        "improves": 4,
+        "worsens": 4,
+        "ties": 0,
+        "unavailable": 0
+      },
+      "A": {
+        "improves": 5,
+        "worsens": 3,
+        "ties": 0,
+        "unavailable": 0
+      }
+    },
+    "hypervolume": {
+      "Full": {
+        "improves": 3,
+        "worsens": 4,
+        "ties": 1,
+        "unavailable": 0
+      },
+      "A": {
+        "improves": 5,
+        "worsens": 2,
+        "ties": 1,
+        "unavailable": 0
+      }
+    }
+  },
+  "campaign_enabled": false,
+  "nbi_enabled": false,
+  "automatic_main_merge": false,
+  "baseline_concurrent_history_igd": true,
+  "new_concurrent_history_analysis": false,
+  "integration_tests_passed": 5,
+  "historical_files_preserved": 11160,
+  "independent_old_audits_repeated": false,
+  "history_retained_cases": 24,
+  "total_initialization_optimization_vectors": 6912,
+  "all_domains_feasible": true,
+  "all_budget_and_paid_response_checks_passed": true,
+  "new_output_model_queries": 0,
+  "checkpoint_restart_attempts": 0,
+  "current_campaign_enabled": false,
+  "definitive_campaign_runs": 0,
+  "ci_scope": "Only the five indispensable local binding integrations; previous broad CI audits not repeated"
+}
