@@ -1,0 +1,415 @@
+{
+  "problem": "maf9",
+  "policy": "A",
+  "identity": "7be40ca95cdc24c8ff5be912c7c8159e4027d08b1953c0ae5530442290450016",
+  "status": "completed",
+  "kernels": {
+    "coverage_geometry.py": "2304de9c30acc2da58193ec12f47022c3d6a3a5ba515b234e5756d94c319dd93",
+    "coverage_selection.py": "a97ef55ce583d26582516e3831fa338a4c5674cc53d2eebb8902b7a6ded7fbd8",
+    "coverage_decision.py": "7bc212a0f112e7ac44d1ca3bdec356d9f22162d9a41680af8d2776ff8ff20319"
+  },
+  "frozen_record": "reports/validation/adaptive_dsc/frozen_payoffs/portable-v1/maf9/selected-af5da01cdd7194dd1a5851b02468c2d3b6585db458e82670677c2fd60a78e960.json",
+  "payoff_record": "af5da01cdd7194dd1a5851b02468c2d3b6585db458e82670677c2fd60a78e960",
+  "projection_sha256": "6233d14984b6e754516f610ac81b06909c1c6bfcde2e22d0bfcb3e3e500fa457",
+  "dimension": 2,
+  "objective_count": 8,
+  "groups": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      5,
+      6,
+      7
+    ]
+  ],
+  "n_groups": 3,
+  "objectives_per_group": [
+    3,
+    3,
+    3
+  ],
+  "participation": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "optimization_budget_by_group": [
+    16667,
+    16667,
+    16666
+  ],
+  "candidate_count": 56,
+  "admissible_count": 56,
+  "degenerate_count": 0,
+  "minimum_edge": 2.1647844005847876,
+  "sum_minimum_edges": 6.494353201754363,
+  "minimum_edge_singular_value": 0.7383676451300584,
+  "hull_volume": 22.627416997969522,
+  "individual_volumes": [
+    1.6568542494923801,
+    5.656854249492381,
+    1.6568542494923808
+  ],
+  "sum_individual_volumes": 8.970562748477143,
+  "union_volume": 8.97056274847714,
+  "coverage": 0.3964466094067262,
+  "uncovered_volume": 13.656854249492374,
+  "uncovered_cell_indices": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    55,
+    56,
+    57,
+    58,
+    59,
+    61,
+    62,
+    64,
+    66,
+    68,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "covered_cell_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    54,
+    60,
+    63,
+    65,
+    67,
+    69
+  ],
+  "overlap_cell_indices": [],
+  "maximum_overlap": 0.0,
+  "mean_overlap": 0.0,
+  "pair_overlaps": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "volumetric_redundancy": 1.7763568394002505e-15,
+  "geometry_status": "NUMERICALLY_VERIFIED_DISJOINT_CELLS",
+  "certification": "HISTORICAL_MINIMUM_OVERLAP_REPLAYED",
+  "coverage_lower_bound": 0.3964466094067262,
+  "coverage_upper_bound": 1.0,
+  "coverage_gap": null,
+  "interruption_reason": null,
+  "lexicographic_stages": [],
+  "arrangement": {
+    "method": "all-facet hyperplane arrangement; convex disjoint cells",
+    "dimension": 2,
+    "cells": 80,
+    "internal_planes": 20,
+    "plane_tolerance": 1e-10,
+    "vertex_tolerance": 1e-11,
+    "volume_relative_tolerance": 1e-08,
+    "maximum_split_residual": 1.5700924586837752e-16,
+    "simplex_reconstruction_residual": 2.355138688025663e-16,
+    "maximum_relative_simplex_error": 8.881784197001254e-16,
+    "hull_conservation_residual": 6.280369834735101e-16,
+    "uniform_internal_scale": 5.656854249492381,
+    "coordinate_perturbations": false,
+    "wall_seconds": 0.29831410000042524
+  },
+  "pairwise_independent_checks": [
+    {
+      "groups": [
+        0,
+        1
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        0,
+        2
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        1,
+        2
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    }
+  ],
+  "times": {
+    "selection": {
+      "wall_seconds": 2.2584987999998702,
+      "cpu_seconds": 2.234375,
+      "peak_rss_bytes": 101384192
+    },
+    "coverage_arrangement": {
+      "wall_seconds": 0.2992799000003288,
+      "cpu_seconds": 0.296875,
+      "peak_rss_bytes": 102035456
+    }
+  },
+  "model_queries": 0,
+  "optimization_runs": 0,
+  "campaign_enabled": false,
+  "default_operational_policy": "A",
+  "coordinate_perturbations": false,
+  "decision_space": {
+    "coverage": 0.0,
+    "groups": [
+      {
+        "group": [
+          0,
+          1,
+          2
+        ],
+        "covers_entire_original_polygon": false,
+        "original_polygon_area_fraction": 0.0,
+        "maximum_cyclic_label_gap": 6,
+        "inward_normals": [
+          [
+            -0.9238795325112866,
+            -0.38268343236508967
+          ],
+          [
+            -0.9238795325112866,
+            0.38268343236508967
+          ],
+          [
+            -0.3826834323650898,
+            0.9238795325112867
+          ]
+        ],
+        "line_constants": [
+          0.9238795325112866,
+          0.9238795325112866,
+          0.9238795325112867
+        ],
+        "positive_weights": null,
+        "descent_direction": [
+          1.0,
+          -1.0
+        ],
+        "directional_derivatives": [
+          -0.5411961001461969,
+          -1.3065629648763764,
+          -1.3065629648763766
+        ],
+        "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+        "boundary_characterization": "not claimed; zero two-dimensional measure",
+        "exterior_local_ps": "not characterized"
+      },
+      {
+        "group": [
+          0,
+          3,
+          4
+        ],
+        "covers_entire_original_polygon": false,
+        "original_polygon_area_fraction": 0.0,
+        "maximum_cyclic_label_gap": 4,
+        "inward_normals": [
+          [
+            -0.9238795325112866,
+            -0.38268343236508967
+          ],
+          [
+            0.38268343236508967,
+            0.9238795325112866
+          ],
+          [
+            0.9238795325112867,
+            0.3826834323650899
+          ]
+        ],
+        "line_constants": [
+          0.9238795325112866,
+          0.9238795325112866,
+          0.9238795325112867
+        ],
+        "positive_weights": null,
+        "descent_direction": [
+          0.414213562373095,
+          -1.0
+        ],
+        "directional_derivatives": [
+          1.6866936526121674e-17,
+          -0.7653668647301795,
+          -1.9292459804529113e-16
+        ],
+        "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+        "boundary_characterization": "not claimed; zero two-dimensional measure",
+        "exterior_local_ps": "not characterized"
+      },
+      {
+        "group": [
+          5,
+          6,
+          7
+        ],
+        "covers_entire_original_polygon": false,
+        "original_polygon_area_fraction": 0.0,
+        "maximum_cyclic_label_gap": 6,
+        "inward_normals": [
+          [
+            0.9238795325112868,
+            -0.38268343236508956
+          ],
+          [
+            0.3826834323650899,
+            -0.9238795325112867
+          ],
+          [
+            -0.3826834323650896,
+            -0.9238795325112868
+          ]
+        ],
+        "line_constants": [
+          0.9238795325112868,
+          0.9238795325112867,
+          0.9238795325112867
+        ],
+        "positive_weights": null,
+        "descent_direction": [
+          -1.0,
+          1.0
+        ],
+        "directional_derivatives": [
+          -1.3065629648763764,
+          -1.3065629648763766,
+          -0.5411961001461972
+        ],
+        "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+        "boundary_characterization": "not claimed; zero two-dimensional measure",
+        "exterior_local_ps": "not characterized"
+      }
+    ],
+    "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+    "local_ps_is_anchor_hull": false,
+    "scope": "area of union of global local-Pareto sets intersected with original P",
+    "full_feasible_domain_ps_characterized": false
+  },
+  "balanced_triple_diagnostic": {
+    "coverage": 1.0,
+    "groups": [
+      {
+        "group": [
+          0,
+          3,
+          5
+        ],
+        "covers_entire_original_polygon": true,
+        "original_polygon_area_fraction": 1.0,
+        "maximum_cyclic_label_gap": 3,
+        "inward_normals": [
+          [
+            -0.9238795325112866,
+            -0.38268343236508967
+          ],
+          [
+            0.38268343236508967,
+            0.9238795325112866
+          ],
+          [
+            0.9238795325112868,
+            -0.38268343236508956
+          ]
+        ],
+        "line_constants": [
+          0.9238795325112866,
+          0.9238795325112866,
+          0.9238795325112868
+        ],
+        "positive_weights": [
+          0.4142135623730952,
+          0.29289321881345237,
+          0.2928932188134524
+        ],
+        "descent_direction": null,
+        "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+        "boundary_characterization": "not claimed; zero two-dimensional measure",
+        "exterior_local_ps": "not characterized"
+      }
+    ],
+    "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+    "local_ps_is_anchor_hull": false,
+    "scope": "area of union of global local-Pareto sets intersected with original P",
+    "full_feasible_domain_ps_characterized": false
+  },
+  "cpu_seconds": 2.546875,
+  "wall_seconds": 2.5666782000007515,
+  "peak_rss_bytes": 103964672,
+  "resource_scope": "fresh process per benchmark/policy; CPU/wall inside task; RSS includes interpreter/imports; diagnostics and phase costs separated"
+}

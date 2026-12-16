@@ -1,0 +1,14 @@
+{
+  "source_commit": "5e9e69ad9f06045da8980e4d620bcc274ab6da8b",
+  "files": {
+    "src/dse/coverage_geometry.py": "2304de9c30acc2da58193ec12f47022c3d6a3a5ba515b234e5756d94c319dd93",
+    "src/dse/coverage_selection.py": "a97ef55ce583d26582516e3831fa338a4c5674cc53d2eebb8902b7a6ded7fbd8",
+    "src/dse/coverage_decision.py": "7bc212a0f112e7ac44d1ca3bdec356d9f22162d9a41680af8d2776ff8ff20319",
+    "scripts/validate_maximum_geometric_coverage.py": "9bf455752c320f208dc8dee7d0ba80c36df904709758c2b99cc34d555e28bed7",
+    "scripts/report_maximum_geometric_coverage.py": "03369fa5661356c9d180385612622acfcc1aa9441a5d7301395be7d03e483013",
+    "configs/maximum_geometric_coverage.yaml": "7b5e5b8bbb898ee03f6c0af983a81429ca1fd99a20c3a094bc0b8d2abcc50956",
+    "uv.lock": "5633ec81fedaa7844c4e7b77d4c98724f0d1301453472e7939edc3232c709f27"
+  },
+  "complete_project_code_sha256": "ca888d38aaf40f9818fe63f023a358d4a5e5cc83d3b5179cfb2f4f44aa6d1a3e",
+  "base_commit": "64021e6cf3ef81f4cf52989da9efbf226e6ee935"
+}

@@ -1,0 +1,1329 @@
+{
+  "problem": "maf9",
+  "policy": "B",
+  "identity": "5bd3fb2688848b3b493812946a869fbe8dc529c50cd4b8757d3cb17f74c7955c",
+  "status": "completed",
+  "kernels": {
+    "coverage_geometry.py": "2304de9c30acc2da58193ec12f47022c3d6a3a5ba515b234e5756d94c319dd93",
+    "coverage_selection.py": "a97ef55ce583d26582516e3831fa338a4c5674cc53d2eebb8902b7a6ded7fbd8",
+    "coverage_decision.py": "7bc212a0f112e7ac44d1ca3bdec356d9f22162d9a41680af8d2776ff8ff20319"
+  },
+  "frozen_record": "reports/validation/adaptive_dsc/frozen_payoffs/portable-v1/maf9/selected-af5da01cdd7194dd1a5851b02468c2d3b6585db458e82670677c2fd60a78e960.json",
+  "payoff_record": "af5da01cdd7194dd1a5851b02468c2d3b6585db458e82670677c2fd60a78e960",
+  "projection_sha256": "6233d14984b6e754516f610ac81b06909c1c6bfcde2e22d0bfcb3e3e500fa457",
+  "dimension": 2,
+  "objective_count": 8,
+  "groups": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      4,
+      6
+    ],
+    [
+      0,
+      6,
+      7
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      4,
+      5,
+      6
+    ]
+  ],
+  "n_groups": 6,
+  "objectives_per_group": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "participation": [
+    4,
+    1,
+    3,
+    1,
+    4,
+    1,
+    3,
+    1
+  ],
+  "optimization_budget_by_group": [
+    8334,
+    8334,
+    8333,
+    8333,
+    8333,
+    8333
+  ],
+  "candidate_count": 56,
+  "admissible_count": 56,
+  "degenerate_count": 0,
+  "minimum_edge": 2.1647844005847876,
+  "sum_minimum_edges": 16.65913760233915,
+  "minimum_edge_singular_value": 0.7383676451300576,
+  "hull_volume": 22.627416997969522,
+  "individual_volumes": [
+    1.6568542494923801,
+    7.999999999999999,
+    8.0,
+    1.6568542494923817,
+    1.6568542494923808,
+    1.6568542494923795
+  ],
+  "sum_individual_volumes": 22.627416997969522,
+  "union_volume": 22.62741699796951,
+  "coverage": 0.9999999999999996,
+  "uncovered_volume": 0.0,
+  "uncovered_cell_indices": [],
+  "covered_cell_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "overlap_cell_indices": [],
+  "maximum_overlap": 0.0,
+  "mean_overlap": 0.0,
+  "pair_overlaps": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "volumetric_redundancy": 1.0658141036401503e-14,
+  "geometry_status": "NUMERICALLY_VERIFIED_DISJOINT_CELLS",
+  "certification": "OPTIMAL_DISCRETE_WITH_NUMERICAL_GEOMETRY",
+  "coverage_lower_bound": 0.9999999999999996,
+  "coverage_upper_bound": 1.0,
+  "coverage_gap": 4.440892098500626e-16,
+  "interruption_reason": null,
+  "lexicographic_stages": [
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.013148800000635674
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.012911300000268966
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.014450099999521626
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.01529590000063763
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.015303800000765477
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.014909499999703257
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 6.0,
+      "dual_bound": 6.0,
+      "gap": 0.0,
+      "wall_seconds": 0.01619109999955981
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0020279999989725184
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": -16.65913760234,
+      "dual_bound": -16.65913760234,
+      "gap": 0.0,
+      "wall_seconds": 0.016463399999338435
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.005233100000623381
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002444100000502658
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0021735999998782063
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0023884999991423683
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0021682000005966984
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002325699999346398
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0030857000001560664
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0027590000008785864
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0022028000003047055
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002151900000171736
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002159500001653214
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002156700000341516
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002096600001095794
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0026477999999769963
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.003964499999710824
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0025989000005210983
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0026978999994753394
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0023968999994394835
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002212600000348175
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002147700000932673
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0024670000002515735
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0020576000006258255
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0024038999999902444
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0020941000002494548
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0022117000007710885
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002056000001175562
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002057200001218007
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0020956999996997183
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0021268000000418397
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0022755999998480547
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0021214000007603317
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0021613999997498468
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0021952000006422168
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002210100001320825
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0021527999997488223
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002227599999969243
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0024843999999575317
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0020297000010032207
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0021083999999973457
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0020492000003287103
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002009299998462666
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002272199999424629
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0023235000007844064
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0020218000008753734
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0019993000005342765
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0023046000005706446
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002103000000715838
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002168099999835249
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002808299999742303
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0019933999992645113
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0030714999993506353
+    },
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.002463700000589597
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.002275500000905595
+    }
+  ],
+  "arrangement": {
+    "method": "all-facet hyperplane arrangement; convex disjoint cells",
+    "dimension": 2,
+    "cells": 80,
+    "internal_planes": 20,
+    "plane_tolerance": 1e-10,
+    "vertex_tolerance": 1e-11,
+    "volume_relative_tolerance": 1e-08,
+    "maximum_split_residual": 1.5700924586837752e-16,
+    "simplex_reconstruction_residual": 2.355138688025663e-16,
+    "maximum_relative_simplex_error": 8.881784197001254e-16,
+    "hull_conservation_residual": 6.280369834735101e-16,
+    "uniform_internal_scale": 5.656854249492381,
+    "coordinate_perturbations": false,
+    "wall_seconds": 0.29690520000076503
+  },
+  "pairwise_independent_checks": [
+    {
+      "groups": [
+        0,
+        1
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        0,
+        2
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        0,
+        3
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        0,
+        4
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        0,
+        5
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        1,
+        2
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        1,
+        3
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        1,
+        4
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        1,
+        5
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        2,
+        3
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        2,
+        4
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        2,
+        5
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        3,
+        4
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        3,
+        5
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    },
+    {
+      "groups": [
+        4,
+        5
+      ],
+      "existing_overlap": 0.0,
+      "atom_overlap": 0.0
+    }
+  ],
+  "times": {
+    "coverage_arrangement": {
+      "wall_seconds": 0.29771939999955066,
+      "cpu_seconds": 0.296875,
+      "peak_rss_bytes": 99000320
+    },
+    "selection": {
+      "wall_seconds": 0.3385331999998016,
+      "cpu_seconds": 0.421875,
+      "peak_rss_bytes": 106680320
+    }
+  },
+  "model_queries": 0,
+  "optimization_runs": 0,
+  "campaign_enabled": false,
+  "default_operational_policy": "A",
+  "coordinate_perturbations": false,
+  "coverage_group_frontier": [
+    {
+      "max_groups": 1,
+      "coverage": null,
+      "coverage_upper_bound": null,
+      "gap": null,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "wall_seconds": 0.0029531999989558244,
+      "groups": null
+    },
+    {
+      "max_groups": 2,
+      "coverage": null,
+      "coverage_upper_bound": null,
+      "gap": null,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "wall_seconds": 0.0071975999999267515,
+      "groups": null
+    },
+    {
+      "max_groups": 3,
+      "coverage": 0.7400387770978714,
+      "coverage_upper_bound": 0.7400387770978735,
+      "gap": 2.1094237467877974e-15,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "wall_seconds": 0.36489739999888116,
+      "groups": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          5,
+          7
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "max_groups": 4,
+      "coverage": 0.8409902576697318,
+      "coverage_upper_bound": 0.8409902576697761,
+      "gap": 4.4297898682543746e-14,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "wall_seconds": 0.8202612999994017,
+      "groups": [
+        [
+          0,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          4,
+          5,
+          7
+        ]
+      ]
+    },
+    {
+      "max_groups": 5,
+      "coverage": 0.9142135623730947,
+      "coverage_upper_bound": 0.9142135623731471,
+      "gap": 5.240252676230739e-14,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "wall_seconds": 0.9684296000014001,
+      "groups": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          7
+        ]
+      ]
+    },
+    {
+      "max_groups": 6,
+      "coverage": 0.9999999999999996,
+      "coverage_upper_bound": 0.9999999999999997,
+      "gap": 1.1102230246251565e-16,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "wall_seconds": 0.006793799999286421,
+      "groups": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    }
+  ],
+  "frontier_cost": {
+    "wall_seconds": 2.171437300001344,
+    "cpu_seconds": 2.390625
+  },
+  "decision_space": {
+    "coverage": 0.0,
+    "groups": [
+      {
+        "group": [
+          0,
+          1,
+          2
+        ],
+        "covers_entire_original_polygon": false,
+        "original_polygon_area_fraction": 0.0,
+        "maximum_cyclic_label_gap": 6,
+        "inward_normals": [
+          [
+            -0.9238795325112866,
+            -0.38268343236508967
+          ],
+          [
+            -0.9238795325112866,
+            0.38268343236508967
+          ],
+          [
+            -0.3826834323650898,
+            0.9238795325112867
+          ]
+        ],
+        "line_constants": [
+          0.9238795325112866,
+          0.9238795325112866,
+          0.9238795325112867
+        ],
+        "positive_weights": null,
+        "descent_direction": [
+          1.0,
+          -1.0
+        ],
+        "directional_derivatives": [
+          -0.5411961001461969,
+          -1.3065629648763764,
+          -1.3065629648763766
+        ],
+        "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+        "boundary_characterization": "not claimed; zero two-dimensional measure",
+        "exterior_local_ps": "not characterized"
+      },
+      {
+        "group": [
+          0,
+          2,
+          4
+        ],
+        "covers_entire_original_polygon": false,
+        "original_polygon_area_fraction": 0.0,
+        "maximum_cyclic_label_gap": 4,
+        "inward_normals": [
+          [
+            -0.9238795325112866,
+            -0.38268343236508967
+          ],
+          [
+            -0.3826834323650898,
+            0.9238795325112867
+          ],
+          [
+            0.9238795325112867,
+            0.3826834323650899
+          ]
+        ],
+        "line_constants": [
+          0.9238795325112866,
+          0.9238795325112867,
+          0.9238795325112867
+        ],
+        "positive_weights": null,
+        "descent_direction": [
+          0.4142135623730952,
+          -1.0
+        ],
+        "directional_derivatives": [
+          -1.8827552926866958e-16,
+          -1.082392200292394,
+          1.2217867749500144e-17
+        ],
+        "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+        "boundary_characterization": "not claimed; zero two-dimensional measure",
+        "exterior_local_ps": "not characterized"
+      },
+      {
+        "group": [
+          0,
+          4,
+          6
+        ],
+        "covers_entire_original_polygon": false,
+        "original_polygon_area_fraction": 0.0,
+        "maximum_cyclic_label_gap": 4,
+        "inward_normals": [
+          [
+            -0.9238795325112866,
+            -0.38268343236508967
+          ],
+          [
+            0.9238795325112867,
+            0.3826834323650899
+          ],
+          [
+            0.3826834323650899,
+            -0.9238795325112867
+          ]
+        ],
+        "line_constants": [
+          0.9238795325112866,
+          0.9238795325112867,
+          0.9238795325112867
+        ],
+        "positive_weights": null,
+        "descent_direction": [
+          -0.414213562373095,
+          1.0
+        ],
+        "directional_derivatives": [
+          -1.6866936526121674e-17,
+          1.9292459804529113e-16,
+          -1.082392200292394
+        ],
+        "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+        "boundary_characterization": "not claimed; zero two-dimensional measure",
+        "exterior_local_ps": "not characterized"
+      },
+      {
+        "group": [
+          0,
+          6,
+          7
+        ],
+        "covers_entire_original_polygon": false,
+        "original_polygon_area_fraction": 0.0,
+        "maximum_cyclic_label_gap": 6,
+        "inward_normals": [
+          [
+            -0.9238795325112866,
+            -0.38268343236508967
+          ],
+          [
+            0.3826834323650899,
+            -0.9238795325112867
+          ],
+          [
+            -0.3826834323650896,
+            -0.9238795325112868
+          ]
+        ],
+        "line_constants": [
+          0.9238795325112866,
+          0.9238795325112867,
+          0.9238795325112867
+        ],
+        "positive_weights": null,
+        "descent_direction": [
+          1.0,
+          1.0
+        ],
+        "directional_derivatives": [
+          -1.3065629648763764,
+          -0.5411961001461969,
+          -1.3065629648763766
+        ],
+        "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+        "boundary_characterization": "not claimed; zero two-dimensional measure",
+        "exterior_local_ps": "not characterized"
+      },
+      {
+        "group": [
+          2,
+          3,
+          4
+        ],
+        "covers_entire_original_polygon": false,
+        "original_polygon_area_fraction": 0.0,
+        "maximum_cyclic_label_gap": 6,
+        "inward_normals": [
+          [
+            -0.3826834323650898,
+            0.9238795325112867
+          ],
+          [
+            0.38268343236508967,
+            0.9238795325112866
+          ],
+          [
+            0.9238795325112867,
+            0.3826834323650899
+          ]
+        ],
+        "line_constants": [
+          0.9238795325112867,
+          0.9238795325112866,
+          0.9238795325112867
+        ],
+        "positive_weights": null,
+        "descent_direction": [
+          -1.0,
+          -1.0
+        ],
+        "directional_derivatives": [
+          -0.5411961001461969,
+          -1.3065629648763764,
+          -1.3065629648763766
+        ],
+        "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+        "boundary_characterization": "not claimed; zero two-dimensional measure",
+        "exterior_local_ps": "not characterized"
+      },
+      {
+        "group": [
+          4,
+          5,
+          6
+        ],
+        "covers_entire_original_polygon": false,
+        "original_polygon_area_fraction": 0.0,
+        "maximum_cyclic_label_gap": 6,
+        "inward_normals": [
+          [
+            0.9238795325112867,
+            0.3826834323650899
+          ],
+          [
+            0.9238795325112868,
+            -0.38268343236508956
+          ],
+          [
+            0.3826834323650899,
+            -0.9238795325112867
+          ]
+        ],
+        "line_constants": [
+          0.9238795325112867,
+          0.9238795325112868,
+          0.9238795325112867
+        ],
+        "positive_weights": null,
+        "descent_direction": [
+          -1.0,
+          1.0
+        ],
+        "directional_derivatives": [
+          -0.5411961001461969,
+          -1.3065629648763764,
+          -1.3065629648763766
+        ],
+        "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+        "boundary_characterization": "not claimed; zero two-dimensional measure",
+        "exterior_local_ps": "not characterized"
+      }
+    ],
+    "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+    "local_ps_is_anchor_hull": false,
+    "scope": "area of union of global local-Pareto sets intersected with original P",
+    "full_feasible_domain_ps_characterized": false
+  },
+  "balanced_triple_diagnostic": {
+    "coverage": 1.0,
+    "groups": [
+      {
+        "group": [
+          0,
+          3,
+          5
+        ],
+        "covers_entire_original_polygon": true,
+        "original_polygon_area_fraction": 1.0,
+        "maximum_cyclic_label_gap": 3,
+        "inward_normals": [
+          [
+            -0.9238795325112866,
+            -0.38268343236508967
+          ],
+          [
+            0.38268343236508967,
+            0.9238795325112866
+          ],
+          [
+            0.9238795325112868,
+            -0.38268343236508956
+          ]
+        ],
+        "line_constants": [
+          0.9238795325112866,
+          0.9238795325112866,
+          0.9238795325112868
+        ],
+        "positive_weights": [
+          0.4142135623730952,
+          0.29289321881345237,
+          0.2928932188134524
+        ],
+        "descent_direction": null,
+        "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+        "boundary_characterization": "not claimed; zero two-dimensional measure",
+        "exterior_local_ps": "not characterized"
+      }
+    ],
+    "certification": "ANALYTIC_ORIGINAL_POLYGON_INTERIOR_AREA",
+    "local_ps_is_anchor_hull": false,
+    "scope": "area of union of global local-Pareto sets intersected with original P",
+    "full_feasible_domain_ps_characterized": false
+  },
+  "cpu_seconds": 3.171875,
+  "wall_seconds": 2.8390956000002916,
+  "peak_rss_bytes": 122691584,
+  "resource_scope": "fresh process per benchmark/policy; CPU/wall inside task; RSS includes interpreter/imports; diagnostics and phase costs separated"
+}

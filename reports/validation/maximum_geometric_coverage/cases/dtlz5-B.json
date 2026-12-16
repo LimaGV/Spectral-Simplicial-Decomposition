@@ -1,0 +1,528 @@
+{
+  "problem": "dtlz5",
+  "policy": "B",
+  "identity": "a349d90cbd15c76be6a824656c786d7729da4a987fbfdd7cf19793c30f467ecb",
+  "status": "completed",
+  "kernels": {
+    "coverage_geometry.py": "2304de9c30acc2da58193ec12f47022c3d6a3a5ba515b234e5756d94c319dd93",
+    "coverage_selection.py": "a97ef55ce583d26582516e3831fa338a4c5674cc53d2eebb8902b7a6ded7fbd8",
+    "coverage_decision.py": "7bc212a0f112e7ac44d1ca3bdec356d9f22162d9a41680af8d2776ff8ff20319"
+  },
+  "frozen_record": "reports/validation/adaptive_dsc/frozen_payoffs/portable-v1/dtlz5/selected-ad89f4cec547366f654b4ae44b8ba8c2f4c64a94140da9bdf4781294ea5396dd.json",
+  "payoff_record": "ad89f4cec547366f654b4ae44b8ba8c2f4c64a94140da9bdf4781294ea5396dd",
+  "projection_sha256": "ef369b67af608673a8825b181d80a06dd2f386911e2291f8bccef6a511c4ae21",
+  "dimension": 1,
+  "objective_count": 8,
+  "groups": [
+    [
+      0,
+      7
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "n_groups": 7,
+  "objectives_per_group": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "participation": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    7
+  ],
+  "optimization_budget_by_group": [
+    7143,
+    7143,
+    7143,
+    7143,
+    7143,
+    7143,
+    7142
+  ],
+  "candidate_count": 28,
+  "admissible_count": 7,
+  "degenerate_count": 21,
+  "minimum_edge": 8.55235974119758,
+  "sum_minimum_edges": 59.866518188383054,
+  "minimum_edge_singular_value": 8.55235974119758,
+  "hull_volume": 8.55235974119758,
+  "individual_volumes": [
+    8.55235974119758,
+    8.55235974119758,
+    8.55235974119758,
+    8.55235974119758,
+    8.55235974119758,
+    8.55235974119758,
+    8.55235974119758
+  ],
+  "sum_individual_volumes": 59.866518188383054,
+  "union_volume": 8.55235974119758,
+  "coverage": 1.0,
+  "uncovered_volume": 0.0,
+  "uncovered_cell_indices": [],
+  "covered_cell_indices": [
+    0
+  ],
+  "overlap_cell_indices": [
+    0
+  ],
+  "maximum_overlap": 1.0,
+  "mean_overlap": 1.0,
+  "pair_overlaps": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "volumetric_redundancy": 51.31415844718548,
+  "geometry_status": "NUMERICALLY_VERIFIED_DISJOINT_CELLS",
+  "certification": "OPTIMAL_DISCRETE_WITH_NUMERICAL_GEOMETRY",
+  "coverage_lower_bound": 1.0,
+  "coverage_upper_bound": 1.0,
+  "coverage_gap": 0.0,
+  "interruption_reason": null,
+  "lexicographic_stages": [
+    {
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "objective": null,
+      "dual_bound": null,
+      "gap": null,
+      "wall_seconds": 0.0018139000003429828
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 7.0,
+      "dual_bound": 7.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0013151000002835644
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": -59.866518188385996,
+      "dual_bound": -59.86651818838601,
+      "gap": 0.0,
+      "wall_seconds": 0.0009442999999009771
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0010089000006701099
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0009779000010894379
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0010320000001229346
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0009724999999889405
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0009337999999843305
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0008180999993783189
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.00079840000034892
+    }
+  ],
+  "arrangement": {
+    "method": "all-facet hyperplane arrangement; convex disjoint cells",
+    "dimension": 1,
+    "cells": 1,
+    "internal_planes": 0,
+    "plane_tolerance": 1e-10,
+    "vertex_tolerance": 1e-11,
+    "volume_relative_tolerance": 1e-08,
+    "maximum_split_residual": 0.0,
+    "simplex_reconstruction_residual": 0.0,
+    "maximum_relative_simplex_error": 0.0,
+    "hull_conservation_residual": 0.0,
+    "uniform_internal_scale": 8.55235974119758,
+    "coordinate_perturbations": false,
+    "wall_seconds": 0.000568899999052519
+  },
+  "pairwise_independent_checks": [
+    {
+      "groups": [
+        0,
+        1
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        0,
+        2
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        0,
+        3
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        0,
+        4
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        0,
+        5
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        0,
+        6
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        1,
+        2
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        1,
+        3
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        1,
+        4
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        1,
+        5
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        1,
+        6
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        2,
+        3
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        2,
+        4
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        2,
+        5
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        2,
+        6
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        3,
+        4
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        3,
+        5
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        3,
+        6
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        4,
+        5
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        4,
+        6
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        5,
+        6
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    }
+  ],
+  "times": {
+    "coverage_arrangement": {
+      "wall_seconds": 0.0010012000002461718,
+      "cpu_seconds": 0.0,
+      "peak_rss_bytes": 98189312
+    },
+    "selection": {
+      "wall_seconds": 0.011967500000537257,
+      "cpu_seconds": 0.015625,
+      "peak_rss_bytes": 100265984
+    }
+  },
+  "model_queries": 0,
+  "optimization_runs": 0,
+  "campaign_enabled": false,
+  "default_operational_policy": "A",
+  "coordinate_perturbations": false,
+  "coverage_group_frontier": [
+    {
+      "max_groups": 1,
+      "coverage": null,
+      "coverage_upper_bound": null,
+      "gap": null,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "wall_seconds": 0.0007530000002589077,
+      "groups": null
+    },
+    {
+      "max_groups": 2,
+      "coverage": null,
+      "coverage_upper_bound": null,
+      "gap": null,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "wall_seconds": 0.0007316999999602558,
+      "groups": null
+    },
+    {
+      "max_groups": 3,
+      "coverage": null,
+      "coverage_upper_bound": null,
+      "gap": null,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "wall_seconds": 0.0012188000000605825,
+      "groups": null
+    },
+    {
+      "max_groups": 4,
+      "coverage": null,
+      "coverage_upper_bound": null,
+      "gap": null,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "wall_seconds": 0.0008670000006532064,
+      "groups": null
+    },
+    {
+      "max_groups": 5,
+      "coverage": null,
+      "coverage_upper_bound": null,
+      "gap": null,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "wall_seconds": 0.0011443000003055204,
+      "groups": null
+    },
+    {
+      "max_groups": 6,
+      "coverage": null,
+      "coverage_upper_bound": null,
+      "gap": null,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "wall_seconds": 0.0008500000003550667,
+      "groups": null
+    },
+    {
+      "max_groups": 7,
+      "coverage": 1.0,
+      "coverage_upper_bound": 1.0,
+      "gap": 0.0,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "wall_seconds": 0.0010975999994116137,
+      "groups": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    }
+  ],
+  "frontier_cost": {
+    "wall_seconds": 0.0072921999999380205,
+    "cpu_seconds": 0.015625
+  },
+  "cpu_seconds": 0.03125,
+  "wall_seconds": 0.02405170000020007,
+  "peak_rss_bytes": 100450304,
+  "resource_scope": "fresh process per benchmark/policy; CPU/wall inside task; RSS includes interpreter/imports; diagnostics and phase costs separated"
+}

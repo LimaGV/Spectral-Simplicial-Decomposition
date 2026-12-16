@@ -1,0 +1,36 @@
+problem,max_groups,coverage,coverage_upper_bound,gap,status,message,wall_seconds,groups
+dtlz1,1,1.0,1.0,0.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0009664000008342555,"[[0, 1, 2, 3, 4, 5, 6, 7]]"
+dtlz2,1,1.0,1.0,0.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0011592000009841286,"[[0, 1, 2, 3, 4, 5, 6, 7]]"
+dtlz5,1,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0007530000002589077,
+dtlz5,2,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0007316999999602558,
+dtlz5,3,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0012188000000605825,
+dtlz5,4,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0008670000006532064,
+dtlz5,5,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0011443000003055204,
+dtlz5,6,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0008500000003550667,
+dtlz5,7,1.0,1.0,0.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0010975999994116137,"[[0, 7], [1, 7], [2, 7], [3, 7], [4, 7], [5, 7], [6, 7]]"
+wfg3,1,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0008312999998452142,
+wfg3,2,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.000875100000484963,
+wfg3,3,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0008345999995071907,
+wfg3,4,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0008030999997572508,
+wfg3,5,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0007656999987375457,
+wfg3,6,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.000743799999327166,
+wfg3,7,1.0,1.0,0.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0010366000005888054,"[[0, 7], [1, 7], [2, 7], [3, 7], [4, 7], [5, 7], [6, 7]]"
+wfg4,1,1.0,1.0,0.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0011056999992433703,"[[0, 1, 2, 3, 4, 5, 6, 7]]"
+maf8,1,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.006214999999428983,
+maf8,2,0.47557379483361556,0.4755737948359677,2.3521184999708566e-12,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.8190862999999808,"[[0, 2, 4, 7], [1, 3, 5, 6]]"
+maf8,3,0.7803300858899084,0.7803300858899083,0.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.5731264999994892,"[[0, 1, 5, 7], [0, 2, 3, 6], [0, 3, 4, 6]]"
+maf8,4,0.8687184335382268,0.8687184335382266,0.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1.6171665999991092,"[[0, 1, 4, 7], [1, 2, 4, 7], [1, 3, 4, 5], [2, 4, 6, 7]]"
+maf8,5,0.9571067811865448,0.9571067811865445,0.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1.8666102999995928,"[[0, 1, 4, 7], [1, 2, 3, 6], [1, 3, 4, 6], [1, 4, 6, 7], [4, 5, 6, 7]]"
+maf8,6,0.9999999999999962,0.9999999999999963,1.1102230246251565e-16,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.012430300001142314,"[[0, 1, 4, 7], [1, 2, 3, 6], [1, 3, 4, 7], [1, 3, 5, 6], [1, 5, 6, 7], [3, 4, 5, 7]]"
+maf9,1,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0029531999989558244,
+maf9,2,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0071975999999267515,
+maf9,3,0.7400387770978714,0.7400387770978735,2.1094237467877974e-15,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.36489739999888116,"[[0, 2, 3], [1, 5, 7], [2, 4, 6]]"
+maf9,4,0.8409902576697318,0.8409902576697761,4.4297898682543746e-14,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.8202612999994017,"[[0, 2, 6], [1, 3, 7], [3, 4, 7], [4, 5, 7]]"
+maf9,5,0.9142135623730947,0.9142135623731471,5.240252676230739e-14,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.9684296000014001,"[[0, 1, 3], [0, 3, 4], [0, 4, 6], [1, 2, 3], [4, 5, 7]]"
+maf9,6,0.9999999999999996,0.9999999999999997,1.1102230246251565e-16,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.006793799999286421,"[[0, 1, 4], [0, 4, 6], [0, 6, 7], [1, 2, 3], [1, 3, 4], [4, 5, 6]]"
+maf13,1,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0008525000012014061,
+maf13,2,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.000925199999983306,
+maf13,3,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0008311999990837649,
+maf13,4,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0007998000000952743,
+maf13,5,,,,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),0.0009307000000262633,
+maf13,6,1.0,1.0,0.0,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0009848999998212093,"[[0, 1, 2], [1, 2, 3], [1, 2, 4], [1, 2, 5], [1, 2, 6], [1, 2, 7]]"

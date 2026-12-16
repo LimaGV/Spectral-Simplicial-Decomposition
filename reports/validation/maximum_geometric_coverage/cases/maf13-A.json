@@ -1,0 +1,287 @@
+{
+  "problem": "maf13",
+  "policy": "A",
+  "identity": "d2c9eea99363b9feb08da1d0f748535948f8fd1e631eb505070ddddeaf6c9f50",
+  "status": "completed",
+  "kernels": {
+    "coverage_geometry.py": "2304de9c30acc2da58193ec12f47022c3d6a3a5ba515b234e5756d94c319dd93",
+    "coverage_selection.py": "a97ef55ce583d26582516e3831fa338a4c5674cc53d2eebb8902b7a6ded7fbd8",
+    "coverage_decision.py": "7bc212a0f112e7ac44d1ca3bdec356d9f22162d9a41680af8d2776ff8ff20319"
+  },
+  "frozen_record": "reports/validation/adaptive_dsc/frozen_payoffs/portable-v1/maf13/selected-96d5b6da32c3b57cbeea6b10dd9fde8cc1d62777e3ecefe978219149fd19030b.json",
+  "payoff_record": "96d5b6da32c3b57cbeea6b10dd9fde8cc1d62777e3ecefe978219149fd19030b",
+  "projection_sha256": "ef94419fcb7b73c3a20cf50a44c3f5505ea9c057051b04d24bd31314fd549cbf",
+  "dimension": 2,
+  "objective_count": 8,
+  "groups": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      2,
+      5
+    ],
+    [
+      1,
+      2,
+      6
+    ],
+    [
+      1,
+      2,
+      7
+    ]
+  ],
+  "n_groups": 6,
+  "objectives_per_group": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "participation": [
+    1,
+    6,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "optimization_budget_by_group": [
+    8334,
+    8334,
+    8333,
+    8333,
+    8333,
+    8333
+  ],
+  "candidate_count": 56,
+  "admissible_count": 6,
+  "degenerate_count": 50,
+  "minimum_edge": 4.27617987059879,
+  "sum_minimum_edges": 25.65707922359274,
+  "minimum_edge_singular_value": 3.0237157840738176,
+  "hull_volume": 12.929952570268293,
+  "individual_volumes": [
+    12.929952570268293,
+    12.929952570268293,
+    12.929952570268293,
+    12.929952570268293,
+    12.929952570268293,
+    12.929952570268293
+  ],
+  "sum_individual_volumes": 77.57971542160976,
+  "union_volume": 12.929952570268293,
+  "coverage": 1.0,
+  "uncovered_volume": 0.0,
+  "uncovered_cell_indices": [],
+  "covered_cell_indices": [
+    0
+  ],
+  "overlap_cell_indices": [
+    0
+  ],
+  "maximum_overlap": 1.0,
+  "mean_overlap": 1.0,
+  "pair_overlaps": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "volumetric_redundancy": 64.64976285134146,
+  "geometry_status": "NUMERICALLY_VERIFIED_DISJOINT_CELLS",
+  "certification": "HISTORICAL_MINIMUM_OVERLAP_REPLAYED",
+  "coverage_lower_bound": 1.0,
+  "coverage_upper_bound": 1.0,
+  "coverage_gap": null,
+  "interruption_reason": null,
+  "lexicographic_stages": [],
+  "arrangement": {
+    "method": "all-facet hyperplane arrangement; convex disjoint cells",
+    "dimension": 2,
+    "cells": 1,
+    "internal_planes": 0,
+    "plane_tolerance": 1e-10,
+    "vertex_tolerance": 1e-11,
+    "volume_relative_tolerance": 1e-08,
+    "maximum_split_residual": 0.0,
+    "simplex_reconstruction_residual": 0.0,
+    "maximum_relative_simplex_error": 0.0,
+    "hull_conservation_residual": 0.0,
+    "uniform_internal_scale": 6.4142698058981855,
+    "coordinate_perturbations": false,
+    "wall_seconds": 0.005717699999877368
+  },
+  "pairwise_independent_checks": [
+    {
+      "groups": [
+        0,
+        1
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        0,
+        2
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        0,
+        3
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        0,
+        4
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        0,
+        5
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        1,
+        2
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        1,
+        3
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        1,
+        4
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        1,
+        5
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        2,
+        3
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        2,
+        4
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        2,
+        5
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        3,
+        4
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        3,
+        5
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    },
+    {
+      "groups": [
+        4,
+        5
+      ],
+      "existing_overlap": 1.0,
+      "atom_overlap": 1.0
+    }
+  ],
+  "times": {
+    "selection": {
+      "wall_seconds": 0.0029697000009036856,
+      "cpu_seconds": 0.0,
+      "peak_rss_bytes": 98283520
+    },
+    "coverage_arrangement": {
+      "wall_seconds": 0.006283000000621541,
+      "cpu_seconds": 0.0,
+      "peak_rss_bytes": 98762752
+    }
+  },
+  "model_queries": 0,
+  "optimization_runs": 0,
+  "campaign_enabled": false,
+  "default_operational_policy": "A",
+  "coordinate_perturbations": false,
+  "cpu_seconds": 0.0,
+  "wall_seconds": 0.011366400000042631,
+  "peak_rss_bytes": 98779136,
+  "resource_scope": "fresh process per benchmark/policy; CPU/wall inside task; RSS includes interpreter/imports; diagnostics and phase costs separated"
+}

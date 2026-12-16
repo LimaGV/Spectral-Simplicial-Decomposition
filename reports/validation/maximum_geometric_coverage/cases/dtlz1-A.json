@@ -1,0 +1,113 @@
+{
+  "problem": "dtlz1",
+  "policy": "A",
+  "identity": "9fc58f5157c8febd26d30061b1a4fe8d759aea99775ee877349d2bedb7052cbd",
+  "status": "completed",
+  "kernels": {
+    "coverage_geometry.py": "2304de9c30acc2da58193ec12f47022c3d6a3a5ba515b234e5756d94c319dd93",
+    "coverage_selection.py": "a97ef55ce583d26582516e3831fa338a4c5674cc53d2eebb8902b7a6ded7fbd8",
+    "coverage_decision.py": "7bc212a0f112e7ac44d1ca3bdec356d9f22162d9a41680af8d2776ff8ff20319"
+  },
+  "frozen_record": "reports/validation/adaptive_dsc/frozen_payoffs/portable-v1/dtlz1/selected-4246b9a80ba8f0fd7e59faa11230756dfb7cc80e9bf6fdde862c3616a58b615f.json",
+  "payoff_record": "4246b9a80ba8f0fd7e59faa11230756dfb7cc80e9bf6fdde862c3616a58b615f",
+  "projection_sha256": "c6b371e8653c94f570753b14212002cdefa3acf1765baf1d7bc57f0fe9b7675a",
+  "dimension": 7,
+  "objective_count": 8,
+  "groups": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  ],
+  "n_groups": 1,
+  "objectives_per_group": [
+    8
+  ],
+  "participation": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "optimization_budget_by_group": [
+    50000
+  ],
+  "candidate_count": 1,
+  "admissible_count": 1,
+  "degenerate_count": 0,
+  "minimum_edge": 4.2761798705987895,
+  "sum_minimum_edges": 4.2761798705987895,
+  "minimum_edge_singular_value": 3.023715784073817,
+  "hull_volume": 1.2968842796962476,
+  "individual_volumes": [
+    1.2968842796962483
+  ],
+  "sum_individual_volumes": 1.2968842796962483,
+  "union_volume": 1.2968842796962476,
+  "coverage": 1.0,
+  "uncovered_volume": 0.0,
+  "uncovered_cell_indices": [],
+  "covered_cell_indices": [
+    0
+  ],
+  "overlap_cell_indices": [],
+  "maximum_overlap": 0.0,
+  "mean_overlap": 0.0,
+  "pair_overlaps": [],
+  "volumetric_redundancy": 6.661338147750939e-16,
+  "geometry_status": "NUMERICALLY_VERIFIED_DISJOINT_CELLS",
+  "certification": "HISTORICAL_MINIMUM_OVERLAP_REPLAYED",
+  "coverage_lower_bound": 1.0,
+  "coverage_upper_bound": 1.0,
+  "coverage_gap": null,
+  "interruption_reason": null,
+  "lexicographic_stages": [],
+  "arrangement": {
+    "method": "all-facet hyperplane arrangement; convex disjoint cells",
+    "dimension": 7,
+    "cells": 1,
+    "internal_planes": 0,
+    "plane_tolerance": 1e-10,
+    "vertex_tolerance": 1e-11,
+    "volume_relative_tolerance": 1e-08,
+    "maximum_split_residual": 0.0,
+    "simplex_reconstruction_residual": 5.464378949326947e-16,
+    "maximum_relative_simplex_error": 5.464378949326944e-16,
+    "hull_conservation_residual": 0.0,
+    "uniform_internal_scale": 4.27617987059879,
+    "coordinate_perturbations": false,
+    "wall_seconds": 0.003342099998917547
+  },
+  "pairwise_independent_checks": [],
+  "times": {
+    "selection": {
+      "wall_seconds": 4.399998942972161e-06,
+      "cpu_seconds": 0.0,
+      "peak_rss_bytes": 97841152
+    },
+    "coverage_arrangement": {
+      "wall_seconds": 0.003708599999299622,
+      "cpu_seconds": 0.0,
+      "peak_rss_bytes": 98598912
+    }
+  },
+  "model_queries": 0,
+  "optimization_runs": 0,
+  "campaign_enabled": false,
+  "default_operational_policy": "A",
+  "coordinate_perturbations": false,
+  "cpu_seconds": 0.0,
+  "wall_seconds": 0.005619600000500213,
+  "peak_rss_bytes": 98607104,
+  "resource_scope": "fresh process per benchmark/policy; CPU/wall inside task; RSS includes interpreter/imports; diagnostics and phase costs separated"
+}

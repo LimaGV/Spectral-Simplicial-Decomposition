@@ -1,0 +1,165 @@
+{
+  "problem": "wfg4",
+  "policy": "B",
+  "identity": "d48e6dc834468a041b3f2ae5ac28254a14acd3fbe06688b0a79851c4c596f8ed",
+  "status": "completed",
+  "kernels": {
+    "coverage_geometry.py": "2304de9c30acc2da58193ec12f47022c3d6a3a5ba515b234e5756d94c319dd93",
+    "coverage_selection.py": "a97ef55ce583d26582516e3831fa338a4c5674cc53d2eebb8902b7a6ded7fbd8",
+    "coverage_decision.py": "7bc212a0f112e7ac44d1ca3bdec356d9f22162d9a41680af8d2776ff8ff20319"
+  },
+  "frozen_record": "reports/validation/adaptive_dsc/frozen_payoffs/portable-v1/wfg4/selected-c69a6ea6038b4dcf65c0abab7dcb64b2f8f6a1cf65947b8a0f52195be0513ce8.json",
+  "payoff_record": "c69a6ea6038b4dcf65c0abab7dcb64b2f8f6a1cf65947b8a0f52195be0513ce8",
+  "projection_sha256": "7bd2c522bb10fae4319edf9f41e80fe502179c4cb6bb72ea0213f427c986c56d",
+  "dimension": 7,
+  "objective_count": 8,
+  "groups": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  ],
+  "n_groups": 1,
+  "objectives_per_group": [
+    8
+  ],
+  "participation": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "optimization_budget_by_group": [
+    50000
+  ],
+  "candidate_count": 1,
+  "admissible_count": 1,
+  "degenerate_count": 0,
+  "minimum_edge": 4.2761798705987895,
+  "sum_minimum_edges": 4.2761798705987895,
+  "minimum_edge_singular_value": 3.0237157840738167,
+  "hull_volume": 1.2968842796962479,
+  "individual_volumes": [
+    1.2968842796962479
+  ],
+  "sum_individual_volumes": 1.2968842796962479,
+  "union_volume": 1.2968842796962479,
+  "coverage": 1.0,
+  "uncovered_volume": 0.0,
+  "uncovered_cell_indices": [],
+  "covered_cell_indices": [
+    0
+  ],
+  "overlap_cell_indices": [],
+  "maximum_overlap": 0.0,
+  "mean_overlap": 0.0,
+  "pair_overlaps": [],
+  "volumetric_redundancy": 0.0,
+  "geometry_status": "NUMERICALLY_VERIFIED_DISJOINT_CELLS",
+  "certification": "OPTIMAL_DISCRETE_WITH_NUMERICAL_GEOMETRY",
+  "coverage_lower_bound": 1.0,
+  "coverage_upper_bound": 1.0,
+  "coverage_gap": 0.0,
+  "interruption_reason": null,
+  "lexicographic_stages": [
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 1.0,
+      "dual_bound": 1.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0018307999998796731
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": -4.276179870599,
+      "dual_bound": -4.276179870599,
+      "gap": 0.0,
+      "wall_seconds": 0.0011469000000943197
+    },
+    {
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "objective": 0.0,
+      "dual_bound": 0.0,
+      "gap": 0.0,
+      "wall_seconds": 0.0008010000001377193
+    }
+  ],
+  "arrangement": {
+    "method": "all-facet hyperplane arrangement; convex disjoint cells",
+    "dimension": 7,
+    "cells": 1,
+    "internal_planes": 0,
+    "plane_tolerance": 1e-10,
+    "vertex_tolerance": 1e-11,
+    "volume_relative_tolerance": 1e-08,
+    "maximum_split_residual": 0.0,
+    "simplex_reconstruction_residual": 1.3660947373317385e-16,
+    "maximum_relative_simplex_error": 1.3660947373317383e-16,
+    "hull_conservation_residual": 0.0,
+    "uniform_internal_scale": 4.276179870598791,
+    "coordinate_perturbations": false,
+    "wall_seconds": 0.0028496999984781723
+  },
+  "pairwise_independent_checks": [],
+  "times": {
+    "coverage_arrangement": {
+      "wall_seconds": 0.003153599998768186,
+      "cpu_seconds": 0.0,
+      "peak_rss_bytes": 98648064
+    },
+    "selection": {
+      "wall_seconds": 0.004332900000008522,
+      "cpu_seconds": 0.0,
+      "peak_rss_bytes": 100577280
+    }
+  },
+  "model_queries": 0,
+  "optimization_runs": 0,
+  "campaign_enabled": false,
+  "default_operational_policy": "A",
+  "coordinate_perturbations": false,
+  "coverage_group_frontier": [
+    {
+      "max_groups": 1,
+      "coverage": 1.0,
+      "coverage_upper_bound": 1.0,
+      "gap": 0.0,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "wall_seconds": 0.0011056999992433703,
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ]
+    }
+  ],
+  "frontier_cost": {
+    "wall_seconds": 0.0011814000008598669,
+    "cpu_seconds": 0.0
+  },
+  "cpu_seconds": 0.0,
+  "wall_seconds": 0.011637999999948079,
+  "peak_rss_bytes": 100757504,
+  "resource_scope": "fresh process per benchmark/policy; CPU/wall inside task; RSS includes interpreter/imports; diagnostics and phase costs separated"
+}

@@ -86,8 +86,16 @@ $env:DSE_VALIDATE_WITHOUT_NBI='1'
 .\.venv\Scripts\python.exe scripts/report_maximum_geometric_coverage.py
 ```
 
-Casos concluídos são reutilizados somente quando os hashes dos três módulos geométricos e da payoff congelada coincidem. A CI Windows/Ubuntu executa os testes novos, regressões geométricas anteriores e as 16 comparações em diretório temporário separado, sem obter ou executar MOLA/NBI. Recursos são medidos em processo novo por benchmark/política; CPU/wall começam dentro da tarefa, RSS inclui interpretador/imports. Custos de arranjo, seleção, diagnóstico da fronteira e conferências são separados; não são tempos de busca multiobjetivo.
+Casos concluídos são reutilizados somente quando os hashes dos três módulos geométricos e da payoff congelada coincidem. A CI Windows/Ubuntu executa os testes novos, regressões geométricas anteriores e as 16 comparações em diretório temporário separado, sem obter ou executar MOLA/NBI. Recursos são medidos em processo novo por benchmark/política; CPU/wall começam dentro da tarefa, RSS inclui interpretador/imports. Custos de arranjo, seleção e diagnóstico da fronteira são separados. Conferências e I/O também entram no total da tarefa; não são tempos de busca multiobjetivo.
 
 Fontes de formulação: [Cheng et al. 2017](https://doi.org/10.1007/s40747-017-0039-7), [MaF8 original](https://github.com/BIMK/PlatEMO/blob/master/PlatEMO/Problems/Multi-objective%20optimization/MaF/MaF8.m), [MaF9 original](https://github.com/BIMK/PlatEMO/blob/master/PlatEMO/Problems/Multi-objective%20optimization/MaF/MaF9.m); o projeto mantém seus snapshots e certificações anteriores. Os cálculos usam [ConvexHull](https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.spatial.ConvexHull.html) e [milp](https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.milp.html) das dependências já fixadas; não se adicionou biblioteca.
 
 [Relatório quantitativo](../reports/validation/maximum_geometric_coverage/summary.md). A recomendação permanece investigação geométrica adicional; esta etapa não sustenta promoção operacional ou alegação de ganho em IGD+/HV.
+
+## Verificação final desta revisão
+
+94 testes locais e os mesmos 94 testes nas duas plataformas de CI passaram, além das 16 comparações por plataforma. Houve 148 conferências de pares pelo motor de interseção anterior. A proteção por hashes conservou 11.108 arquivos históricos. [Custos e diagnósticos completos](../reports/validation/maximum_geometric_coverage/details.md).
+
+Os testes de escala comparam entradas admissíveis nas duas escalas. O predicado legado contém uma componente absoluta e pode mudar a admissibilidade em escalas extremas; isso foi preservado e constitui uma limitação. A validação dos volumes exige reconstrução positiva e erro relativo por simplexo, impedindo que uma região fina, mas admissível, desapareça silenciosamente como cobertura zero.
+
+Quando há apenas um grupo, não existem pares; sobreposições máxima e média são registradas como zero por convenção de ausência de pares. Essa convenção é distinta de uma geometria inconclusiva, que nunca é convertida em zero.

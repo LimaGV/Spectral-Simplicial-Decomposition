@@ -1,0 +1,24 @@
+{
+  "source_commit": "5e9e69ad9f06045da8980e4d620bcc274ab6da8b",
+  "run_id": 49801085152,
+  "url": "https://github.com/LimaGV/Spectral-Simplicial-Decomposition/actions/runs/49801085152",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "job_id": 153433132191,
+      "os": "windows-latest",
+      "conclusion": "success",
+      "pytest_summary": "94 passed, 1 deselected in 32.80s ======================",
+      "geometry_comparisons": 16,
+      "certified_B_cases": 8
+    },
+    {
+      "job_id": 153433132375,
+      "os": "ubuntu-latest",
+      "conclusion": "success",
+      "pytest_summary": "94 passed, 1 deselected in 17.05s =======================",
+      "geometry_comparisons": 16,
+      "certified_B_cases": 8
+    }
+  ]
+}
