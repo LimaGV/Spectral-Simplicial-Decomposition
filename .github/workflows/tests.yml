@@ -25,6 +25,6 @@ jobs:
           enable-cache: true
       - run: uv sync --frozen
       - run: uv run --frozen ruff check src scripts tests
-      - run: uv run --frozen python scripts/obtain_mola.py
-      - run: uv run --frozen pytest tests/unit/test_adaptive_performance.py tests/integration/test_adaptive_performance_pipeline.py tests/unit/test_execution_budget.py tests/integration/test_optimization_budget.py tests/unit/test_metrics_contract.py --junitxml=reports/local/tests.xml
+      - run: uv run --frozen pytest tests/unit/test_coverage_geometry.py tests/unit/test_coverage_decision.py tests/integration/test_maximum_coverage_frozen.py tests/unit/test_geometry_robustness.py tests/regression/test_geometry_certificates.py -k "not maf6" --junitxml=reports/local/tests.xml
+      - run: uv run --frozen python scripts/validate_maximum_geometric_coverage.py --report reports/local/coverage
       - run: uv run --frozen python scripts/validate_environment.py

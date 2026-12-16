@@ -1,0 +1,37 @@
+schema: 1
+scope: geometry_validation_only
+base_commit: 64021e6cf3ef81f4cf52989da9efbf226e6ee935
+campaign_enabled: false
+alternative_policy_enabled: false
+operational_policy: A
+benchmarks: [dtlz1, dtlz2, dtlz5, wfg3, wfg4, maf8, maf9, maf13]
+n_objectives: 8
+frozen_payoffs: reports/validation/adaptive_dsc/frozen_payoffs/portable-v1
+new_optimization_runs: 0
+algorithms_executed: []
+mola_enabled: false
+nbi_enabled: false
+allocation_diagnostic_budget: 50000
+constraints: [all_original_labels, exactly_d_plus_1_labels_per_group, unchanged_affine_independence]
+lexicographic_order:
+  - maximum_geometric_union_coverage
+  - minimum_maximum_pairwise_overlap
+  - minimum_group_count
+  - maximum_global_minimum_edge
+  - maximum_sum_of_group_minimum_edges
+  - deterministic_indices
+tolerances:
+  internal_uniform_frame_plane: 1.0e-10
+  internal_uniform_frame_vertex: 1.0e-11
+  relative_volume_verification: 1.0e-8
+  unchanged_overlap_zero: 1.0e-8
+  edge_rounding_decimals: 12
+  sum_floor_slack: 1.0e-9
+limits:
+  arrangement_seconds: 120
+  arrangement_cells: 20000
+  milp_seconds_per_stage: 120
+  frontier_seconds_per_cardinality: 60
+  processes: 1
+certification: discrete_lexicographic_optimality_with_numerical_geometry
+exact_rational_volume_certification: false
