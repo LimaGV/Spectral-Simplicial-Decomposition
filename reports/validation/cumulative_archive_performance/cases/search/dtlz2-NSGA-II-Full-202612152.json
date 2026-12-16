@@ -1,0 +1,300 @@
+{
+  "case": "dtlz2-NSGA-II-Full-202612152",
+  "study_identity": "95925e053d0196723dbdfe29d62984a013a03c26516843c8b59226c3d50e555f",
+  "config": {
+    "schema": 1,
+    "mode": "pilot",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "population": 48,
+    "payoff_policy": "adaptive-dsc-maximin-v1",
+    "payoff_store": "reports/validation/adaptive_dsc/frozen_payoffs/portable-v1",
+    "budget_policy": "optimization-only-v1",
+    "compute_metrics": false,
+    "checkpoint_interval_evaluations": 5000,
+    "cumulative_study": "cumulative-global-archive-pilot-v1"
+  },
+  "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-II-Full-202612152",
+  "status": "completed",
+  "failure": null,
+  "result": {
+    "identity": "b38731bc1d714eeb48b630ac1a293c580adff6281f3973be3ba82737ca34beac",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612152,
+    "mode": "pilot",
+    "budget_policy": "optimization-only-v1",
+    "budget_scope": "optimization_only",
+    "budget_total": 50000,
+    "optimization_budget": 50000,
+    "evaluations_consumed": 50000,
+    "optimization_evaluations": 50000,
+    "optimization_unused": 0,
+    "optimization_allocations": [
+      50000
+    ],
+    "optimization_by_group": [
+      {
+        "group": 0,
+        "objectives": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "returned_decisions": 48,
+        "allocated": 50000,
+        "consumed": 50000,
+        "unused": 0,
+        "solver_calls": 0,
+        "gradient_or_jacobian_callbacks": 0,
+        "jacobians": 0,
+        "cache_hits": 0,
+        "status": "allocation_completed"
+      }
+    ],
+    "counters": {
+      "limit": 50000,
+      "evaluations": 50000,
+      "individual_functions": 400000,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.28125,
+      "ceiling": null,
+      "phases": {
+        "optimization_initialization": 48,
+        "optimization": 49952
+      },
+      "evaluation_wall_seconds": 0.2970288998694741,
+      "cache_hits": 0,
+      "cached_vectors": 8,
+      "jacobians": 0,
+      "analytic_gradient_callbacks": 0,
+      "optimization_closed": true
+    },
+    "counters_scope": "optimization_only",
+    "physical_accounting": {
+      "policy": "optimization-only-v1",
+      "scopes": {
+        "preparation_specific": {
+          "limit": 9223372036854775807,
+          "evaluations": 0,
+          "individual_functions": 0,
+          "gradients": 0,
+          "solver_calls": 0,
+          "cpu_seconds": 0.0,
+          "ceiling": null,
+          "phases": {},
+          "evaluation_wall_seconds": 0.0
+        },
+        "anchor_verification": {
+          "limit": 9223372036854775807,
+          "evaluations": 8,
+          "individual_functions": 64,
+          "gradients": 0,
+          "solver_calls": 0,
+          "cpu_seconds": 0.0,
+          "ceiling": null,
+          "phases": {
+            "frozen_payoff_verification": 8
+          },
+          "evaluation_wall_seconds": 0.0003065999990212731
+        },
+        "optimization": {
+          "limit": 50000,
+          "evaluations": 50000,
+          "individual_functions": 400000,
+          "gradients": 0,
+          "solver_calls": 0,
+          "cpu_seconds": 0.28125,
+          "ceiling": null,
+          "phases": {
+            "optimization_initialization": 48,
+            "optimization": 49952
+          },
+          "evaluation_wall_seconds": 0.2970288998694741,
+          "cache_hits": 0,
+          "cached_vectors": 8,
+          "jacobians": 0,
+          "analytic_gradient_callbacks": 0,
+          "optimization_closed": true
+        },
+        "global_final_reevaluation": {
+          "limit": 9223372036854775807,
+          "evaluations": 0,
+          "individual_functions": 0,
+          "gradients": 0,
+          "solver_calls": 0,
+          "cpu_seconds": 0.0,
+          "ceiling": null,
+          "phases": {},
+          "evaluation_wall_seconds": 0.0
+        }
+      },
+      "physical_evaluations_this_run": 50008,
+      "individual_functions_this_run": 400064,
+      "solver_calls_this_run": 0,
+      "gradient_or_jacobian_callbacks_this_run": 0,
+      "jacobian_callbacks_this_run": 0,
+      "output_cache_hits": 48,
+      "shared_preparation_physical_evaluations_this_run": 0
+    },
+    "physical_evaluations_this_run": 50008,
+    "mola": null,
+    "mola_author": null,
+    "memory_peak_rss_bytes": 299474944,
+    "individual_functions_this_run": 400064,
+    "run_preparation_queries": 0,
+    "frozen_verification_queries": 8,
+    "additional_output_reevaluations": 0,
+    "additional_reevaluations": 8,
+    "n_objectives": 8,
+    "n_variables": 17,
+    "effective_rank": null,
+    "spectral_dimension": null,
+    "n_simplices": null,
+    "objective_groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "maximum_overlap": 0.0,
+    "nondominated_count": 48,
+    "solver_status": [
+      {
+        "group": 0,
+        "status": "allocation_completed"
+      }
+    ],
+    "phase_times": {
+      "preparation_specific": {
+        "cpu_seconds": 0.15625,
+        "wall_seconds": 0.2534389999927953
+      },
+      "anchor_verification": {
+        "cpu_seconds": 0.0,
+        "wall_seconds": 0.0003236999982618727
+      },
+      "spectral_simplicial": {
+        "cpu_seconds": 0.015625,
+        "wall_seconds": 0.0008791000000201166
+      },
+      "optimization": {
+        "cpu_seconds": 2.6875,
+        "wall_seconds": 2.7292676999932155
+      },
+      "postprocessing": {
+        "cpu_seconds": 0.421875,
+        "wall_seconds": 0.47201830000267364
+      },
+      "metrics": {
+        "cpu_seconds": 0.0,
+        "wall_seconds": 2.7999994927085936e-06
+      },
+      "checkpoint_io": {
+        "cpu_seconds": 6.234375,
+        "wall_seconds": 6.570335599993996
+      },
+      "orchestration_other": {
+        "wall_seconds": 0.0002640000166138634,
+        "cpu_seconds": 0.0
+      },
+      "execution_complete": {
+        "wall_seconds": 10.026530199997069,
+        "cpu_seconds": 9.515625
+      }
+    },
+    "wall_time": 10.026530199997069,
+    "cpu_time": 9.515625,
+    "preparation_time": 0.2546417999910773,
+    "preparation_cpu": 0.171875,
+    "timing_convention": "exclusive measured phases plus execution total; frozen spectral phase includes residual/dimension/simplex validation; checkpoints excluded from optimization; final result write not included",
+    "shared_preparation": {
+      "ledger": {
+        "limit": 4096,
+        "evaluations": 64,
+        "individual_functions": 512,
+        "gradients": 0,
+        "solver_calls": 0,
+        "cpu_seconds": 0.015625,
+        "ceiling": null,
+        "phases": {
+          "efficient_anchor_candidate_verification": 64
+        }
+      },
+      "cpu_seconds": 0.015625,
+      "wall_seconds": 0.009490300002653385,
+      "geometry": {
+        "cpu_seconds": 0.0,
+        "wall_seconds": 0.0003440000000409782
+      },
+      "optimizer_queries": 0,
+      "indicator_queries": 0,
+      "shared_allocation": "once_per_benchmark_separate_not_amortized"
+    },
+    "shared_preparation_queries": 64,
+    "shared_preparation_scope": "realized once per instance; historical provenance; no new physical queries and no amortization",
+    "shared_preparation_reference": "e450cf083cc38b49ab2a81e46cf6bcaa90bf63a800774ba28eb870c3ea1d86d9",
+    "standalone_application_evaluations_estimate": 50072,
+    "standalone_application_time_estimate": {
+      "cpu_seconds": 9.53125,
+      "wall_seconds": 10.036020499999722
+    },
+    "shared_preparation_timing_detail": "original artifact costs retained; historical spectral/simplicial sub-times not separately available",
+    "reused_decomposition": false,
+    "frozen_load_wall_total": 0.017290799994952977,
+    "frozen_load_cpu_total": 0.015625,
+    "payoff_policy": "adaptive-dsc-maximin-v1",
+    "selected_payoff_id": "6b141dc0240812d04d275854f54dcfc16012ceaed3c95db1f4d1979a150dbb9f",
+    "selected_payoff_record": "e450cf083cc38b49ab2a81e46cf6bcaa90bf63a800774ba28eb870c3ea1d86d9",
+    "payoff_migration_source": null,
+    "shared_migration_verification": null,
+    "reevaluation_policy": "after search only; full-vector cache first, unique physical misses outside optimization budget",
+    "metric_reference_id": null,
+    "metric_reference_record": null,
+    "metric_normalization": null,
+    "scientific_final": false,
+    "igd_plus": null,
+    "hypervolume": null,
+    "spacing": null,
+    "gain_entropy": null
+  },
+  "audit": {
+    "domain_valid": true,
+    "all_evaluations_feasible": true,
+    "decision_response_associations_correct": true,
+    "final_global_filter_correct": true,
+    "history_vectors": 50000,
+    "final_returned": 48,
+    "final_global_nd": 48,
+    "allocations": [
+      50000
+    ],
+    "optimization_queries": 50000,
+    "physical_queries": 50008,
+    "additional_output_reevaluations": 0
+  },
+  "artifact_hashes": {
+    "history.npz": "136b1d09286e0ca53ef4787d4b0cc27049e0e4c0fba00d34acfb5ac50aa983cf",
+    "solutions.npz": "d8e4870490a3d2d0f932e8df47807e2e9f064c492c11a48a717c8f06204aab57",
+    "result.json": "046c2ccb4fd78c7205a2c9f566d865cfdea8e603c4ca8aa104bf716729e90671"
+  },
+  "observed_physical_queries": 50008,
+  "recovered_completed_receipt": false,
+  "task_wall_seconds": 10.30091579999862
+}

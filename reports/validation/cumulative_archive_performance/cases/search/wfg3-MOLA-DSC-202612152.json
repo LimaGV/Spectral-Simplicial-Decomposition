@@ -1,0 +1,630 @@
+{
+  "case": "wfg3-MOLA-DSC-202612152",
+  "study_identity": "3aade4f1cd66efdaf55575db650f91c2d423b6e3bc3af930fcf53cad6a2821c8",
+  "config": {
+    "schema": 1,
+    "mode": "pilot",
+    "problem": "wfg3",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "population": 48,
+    "payoff_policy": "adaptive-dsc-maximin-v1",
+    "payoff_store": "reports/validation/adaptive_dsc/frozen_payoffs/portable-v1",
+    "budget_policy": "optimization-only-v1",
+    "compute_metrics": false,
+    "checkpoint_interval_evaluations": 5000,
+    "cumulative_study": "cumulative-global-archive-pilot-v1",
+    "coverage_design_sha256": "8e91b4b669dcc85819fc3cd8187422d6056b438752a1880284b22a6570c93c0b",
+    "mola_parameters": {
+      "refinement": 0.4,
+      "grids": 30,
+      "archive_size": 100,
+      "checkpoint_interval": 1000
+    }
+  },
+  "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOLA-DSC-202612152",
+  "status": "completed",
+  "failure": null,
+  "result": {
+    "identity": "63f12ad30791cc075602b0e3df3524cc0e6445f3aa069a28cf00ab417cd8aa2d",
+    "problem": "wfg3",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612152,
+    "mode": "pilot",
+    "budget_policy": "optimization-only-v1",
+    "budget_scope": "optimization_only",
+    "budget_total": 50000,
+    "optimization_budget": 50000,
+    "evaluations_consumed": 50000,
+    "optimization_evaluations": 50000,
+    "optimization_unused": 0,
+    "optimization_allocations": [
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7142
+    ],
+    "optimization_by_group": [
+      {
+        "group": 0,
+        "objectives": [
+          0,
+          7
+        ],
+        "returned_decisions": 18,
+        "allocated": 7143,
+        "consumed": 7143,
+        "unused": 0,
+        "solver_calls": 0,
+        "gradient_or_jacobian_callbacks": 0,
+        "jacobians": 0,
+        "cache_hits": 0,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 1,
+        "objectives": [
+          1,
+          7
+        ],
+        "returned_decisions": 69,
+        "allocated": 7143,
+        "consumed": 7143,
+        "unused": 0,
+        "solver_calls": 0,
+        "gradient_or_jacobian_callbacks": 0,
+        "jacobians": 0,
+        "cache_hits": 0,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 2,
+        "objectives": [
+          2,
+          7
+        ],
+        "returned_decisions": 39,
+        "allocated": 7143,
+        "consumed": 7143,
+        "unused": 0,
+        "solver_calls": 0,
+        "gradient_or_jacobian_callbacks": 0,
+        "jacobians": 0,
+        "cache_hits": 0,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 3,
+        "objectives": [
+          3,
+          7
+        ],
+        "returned_decisions": 95,
+        "allocated": 7143,
+        "consumed": 7143,
+        "unused": 0,
+        "solver_calls": 0,
+        "gradient_or_jacobian_callbacks": 0,
+        "jacobians": 0,
+        "cache_hits": 0,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 4,
+        "objectives": [
+          4,
+          7
+        ],
+        "returned_decisions": 94,
+        "allocated": 7143,
+        "consumed": 7143,
+        "unused": 0,
+        "solver_calls": 0,
+        "gradient_or_jacobian_callbacks": 0,
+        "jacobians": 0,
+        "cache_hits": 0,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 5,
+        "objectives": [
+          5,
+          7
+        ],
+        "returned_decisions": 98,
+        "allocated": 7143,
+        "consumed": 7143,
+        "unused": 0,
+        "solver_calls": 0,
+        "gradient_or_jacobian_callbacks": 0,
+        "jacobians": 0,
+        "cache_hits": 0,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 6,
+        "objectives": [
+          6,
+          7
+        ],
+        "returned_decisions": 100,
+        "allocated": 7142,
+        "consumed": 7142,
+        "unused": 0,
+        "solver_calls": 0,
+        "gradient_or_jacobian_callbacks": 0,
+        "jacobians": 0,
+        "cache_hits": 0,
+        "status": "allocation_completed"
+      }
+    ],
+    "counters": {
+      "limit": 50000,
+      "evaluations": 50000,
+      "individual_functions": 400000,
+      "gradients": 0,
+      "solver_calls": 0,
+      "cpu_seconds": 0.515625,
+      "ceiling": null,
+      "phases": {
+        "optimization_initialization": 336,
+        "optimization": 49664
+      },
+      "evaluation_wall_seconds": 0.5324302000444732,
+      "cache_hits": 0,
+      "cached_vectors": 2,
+      "jacobians": 0,
+      "analytic_gradient_callbacks": 0,
+      "optimization_closed": true
+    },
+    "counters_scope": "optimization_only",
+    "physical_accounting": {
+      "policy": "optimization-only-v1",
+      "scopes": {
+        "preparation_specific": {
+          "limit": 9223372036854775807,
+          "evaluations": 0,
+          "individual_functions": 0,
+          "gradients": 0,
+          "solver_calls": 0,
+          "cpu_seconds": 0.0,
+          "ceiling": null,
+          "phases": {},
+          "evaluation_wall_seconds": 0.0
+        },
+        "anchor_verification": {
+          "limit": 9223372036854775807,
+          "evaluations": 8,
+          "individual_functions": 64,
+          "gradients": 0,
+          "solver_calls": 0,
+          "cpu_seconds": 0.0,
+          "ceiling": null,
+          "phases": {
+            "frozen_payoff_verification": 8
+          },
+          "evaluation_wall_seconds": 0.0007255000018631108
+        },
+        "optimization": {
+          "limit": 50000,
+          "evaluations": 50000,
+          "individual_functions": 400000,
+          "gradients": 0,
+          "solver_calls": 0,
+          "cpu_seconds": 0.515625,
+          "ceiling": null,
+          "phases": {
+            "optimization_initialization": 336,
+            "optimization": 49664
+          },
+          "evaluation_wall_seconds": 0.5324302000444732,
+          "cache_hits": 0,
+          "cached_vectors": 2,
+          "jacobians": 0,
+          "analytic_gradient_callbacks": 0,
+          "optimization_closed": true
+        },
+        "global_final_reevaluation": {
+          "limit": 9223372036854775807,
+          "evaluations": 0,
+          "individual_functions": 0,
+          "gradients": 0,
+          "solver_calls": 0,
+          "cpu_seconds": 0.0,
+          "ceiling": null,
+          "phases": {},
+          "evaluation_wall_seconds": 0.0
+        }
+      },
+      "physical_evaluations_this_run": 50008,
+      "individual_functions_this_run": 400064,
+      "solver_calls_this_run": 0,
+      "gradient_or_jacobian_callbacks_this_run": 0,
+      "jacobian_callbacks_this_run": 0,
+      "output_cache_hits": 513,
+      "shared_preparation_physical_evaluations_this_run": 0
+    },
+    "physical_evaluations_this_run": 50008,
+    "mola": [
+      {
+        "group": 0,
+        "provenance": {
+          "repository": "https://github.com/PEREIRAJLJ/lichtenberg-algorithms",
+          "commit": "0e69b6331904b28932ad8803d77ddf020c35de18",
+          "source_sha256_lf": "82c223ae7d0df8307f3a0745656cdcdd42e474d08cd06f191ffcd2507e92aaf7",
+          "figure_sha256": "e47bee9b0a92f12aa1f669283064ae3623018878c22135342a17410dde66ed9b",
+          "patch_policy": "author-python-evaluation-adapter-v2",
+          "license": "not declared in the Python repository",
+          "redistribution": "author source and data remain local"
+        },
+        "seed": 202612152,
+        "population": 48,
+        "refinement": 0.4,
+        "grids": 30,
+        "archive_limit": 100,
+        "archive_count": 18,
+        "iterations": 148,
+        "domain_repairs": 0,
+        "integer_variables": null,
+        "checkpoint_interval_evaluations": 1000
+      },
+      {
+        "group": 1,
+        "provenance": {
+          "repository": "https://github.com/PEREIRAJLJ/lichtenberg-algorithms",
+          "commit": "0e69b6331904b28932ad8803d77ddf020c35de18",
+          "source_sha256_lf": "82c223ae7d0df8307f3a0745656cdcdd42e474d08cd06f191ffcd2507e92aaf7",
+          "figure_sha256": "e47bee9b0a92f12aa1f669283064ae3623018878c22135342a17410dde66ed9b",
+          "patch_policy": "author-python-evaluation-adapter-v2",
+          "license": "not declared in the Python repository",
+          "redistribution": "author source and data remain local"
+        },
+        "seed": 202612153,
+        "population": 48,
+        "refinement": 0.4,
+        "grids": 30,
+        "archive_limit": 100,
+        "archive_count": 69,
+        "iterations": 148,
+        "domain_repairs": 0,
+        "integer_variables": null,
+        "checkpoint_interval_evaluations": 1000
+      },
+      {
+        "group": 2,
+        "provenance": {
+          "repository": "https://github.com/PEREIRAJLJ/lichtenberg-algorithms",
+          "commit": "0e69b6331904b28932ad8803d77ddf020c35de18",
+          "source_sha256_lf": "82c223ae7d0df8307f3a0745656cdcdd42e474d08cd06f191ffcd2507e92aaf7",
+          "figure_sha256": "e47bee9b0a92f12aa1f669283064ae3623018878c22135342a17410dde66ed9b",
+          "patch_policy": "author-python-evaluation-adapter-v2",
+          "license": "not declared in the Python repository",
+          "redistribution": "author source and data remain local"
+        },
+        "seed": 202612154,
+        "population": 48,
+        "refinement": 0.4,
+        "grids": 30,
+        "archive_limit": 100,
+        "archive_count": 39,
+        "iterations": 148,
+        "domain_repairs": 0,
+        "integer_variables": null,
+        "checkpoint_interval_evaluations": 1000
+      },
+      {
+        "group": 3,
+        "provenance": {
+          "repository": "https://github.com/PEREIRAJLJ/lichtenberg-algorithms",
+          "commit": "0e69b6331904b28932ad8803d77ddf020c35de18",
+          "source_sha256_lf": "82c223ae7d0df8307f3a0745656cdcdd42e474d08cd06f191ffcd2507e92aaf7",
+          "figure_sha256": "e47bee9b0a92f12aa1f669283064ae3623018878c22135342a17410dde66ed9b",
+          "patch_policy": "author-python-evaluation-adapter-v2",
+          "license": "not declared in the Python repository",
+          "redistribution": "author source and data remain local"
+        },
+        "seed": 202612155,
+        "population": 48,
+        "refinement": 0.4,
+        "grids": 30,
+        "archive_limit": 100,
+        "archive_count": 95,
+        "iterations": 148,
+        "domain_repairs": 0,
+        "integer_variables": null,
+        "checkpoint_interval_evaluations": 1000
+      },
+      {
+        "group": 4,
+        "provenance": {
+          "repository": "https://github.com/PEREIRAJLJ/lichtenberg-algorithms",
+          "commit": "0e69b6331904b28932ad8803d77ddf020c35de18",
+          "source_sha256_lf": "82c223ae7d0df8307f3a0745656cdcdd42e474d08cd06f191ffcd2507e92aaf7",
+          "figure_sha256": "e47bee9b0a92f12aa1f669283064ae3623018878c22135342a17410dde66ed9b",
+          "patch_policy": "author-python-evaluation-adapter-v2",
+          "license": "not declared in the Python repository",
+          "redistribution": "author source and data remain local"
+        },
+        "seed": 202612156,
+        "population": 48,
+        "refinement": 0.4,
+        "grids": 30,
+        "archive_limit": 100,
+        "archive_count": 94,
+        "iterations": 148,
+        "domain_repairs": 0,
+        "integer_variables": null,
+        "checkpoint_interval_evaluations": 1000
+      },
+      {
+        "group": 5,
+        "provenance": {
+          "repository": "https://github.com/PEREIRAJLJ/lichtenberg-algorithms",
+          "commit": "0e69b6331904b28932ad8803d77ddf020c35de18",
+          "source_sha256_lf": "82c223ae7d0df8307f3a0745656cdcdd42e474d08cd06f191ffcd2507e92aaf7",
+          "figure_sha256": "e47bee9b0a92f12aa1f669283064ae3623018878c22135342a17410dde66ed9b",
+          "patch_policy": "author-python-evaluation-adapter-v2",
+          "license": "not declared in the Python repository",
+          "redistribution": "author source and data remain local"
+        },
+        "seed": 202612157,
+        "population": 48,
+        "refinement": 0.4,
+        "grids": 30,
+        "archive_limit": 100,
+        "archive_count": 98,
+        "iterations": 148,
+        "domain_repairs": 0,
+        "integer_variables": null,
+        "checkpoint_interval_evaluations": 1000
+      },
+      {
+        "group": 6,
+        "provenance": {
+          "repository": "https://github.com/PEREIRAJLJ/lichtenberg-algorithms",
+          "commit": "0e69b6331904b28932ad8803d77ddf020c35de18",
+          "source_sha256_lf": "82c223ae7d0df8307f3a0745656cdcdd42e474d08cd06f191ffcd2507e92aaf7",
+          "figure_sha256": "e47bee9b0a92f12aa1f669283064ae3623018878c22135342a17410dde66ed9b",
+          "patch_policy": "author-python-evaluation-adapter-v2",
+          "license": "not declared in the Python repository",
+          "redistribution": "author source and data remain local"
+        },
+        "seed": 202612158,
+        "population": 48,
+        "refinement": 0.4,
+        "grids": 30,
+        "archive_limit": 100,
+        "archive_count": 100,
+        "iterations": 148,
+        "domain_repairs": 0,
+        "integer_variables": null,
+        "checkpoint_interval_evaluations": 1000
+      }
+    ],
+    "mola_author": {
+      "repository": "https://github.com/PEREIRAJLJ/lichtenberg-algorithms",
+      "commit": "0e69b6331904b28932ad8803d77ddf020c35de18",
+      "source_sha256_lf": "82c223ae7d0df8307f3a0745656cdcdd42e474d08cd06f191ffcd2507e92aaf7",
+      "figure_sha256": "e47bee9b0a92f12aa1f669283064ae3623018878c22135342a17410dde66ed9b",
+      "patch_policy": "author-python-evaluation-adapter-v2",
+      "license": "not declared in the Python repository",
+      "redistribution": "author source and data remain local"
+    },
+    "memory_peak_rss_bytes": 307531776,
+    "individual_functions_this_run": 400064,
+    "run_preparation_queries": 0,
+    "frozen_verification_queries": 8,
+    "additional_output_reevaluations": 0,
+    "additional_reevaluations": 8,
+    "n_objectives": 8,
+    "n_variables": 24,
+    "effective_rank": 1.0,
+    "spectral_dimension": 1,
+    "n_simplices": 7,
+    "objective_groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "maximum_overlap": 1.0,
+    "nondominated_count": 453,
+    "solver_status": [
+      {
+        "group": 0,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 1,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 2,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 3,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 4,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 5,
+        "status": "allocation_completed"
+      },
+      {
+        "group": 6,
+        "status": "allocation_completed"
+      }
+    ],
+    "phase_times": {
+      "preparation_specific": {
+        "cpu_seconds": 0.234375,
+        "wall_seconds": 0.33762870000646217
+      },
+      "anchor_verification": {
+        "cpu_seconds": 0.0,
+        "wall_seconds": 0.000753400003304705
+      },
+      "spectral_simplicial": {
+        "cpu_seconds": 0.0,
+        "wall_seconds": 0.0012335999999777414
+      },
+      "optimization": {
+        "cpu_seconds": 24.28125,
+        "wall_seconds": 24.67213919997448
+      },
+      "postprocessing": {
+        "cpu_seconds": 0.640625,
+        "wall_seconds": 0.6330879000015557
+      },
+      "metrics": {
+        "cpu_seconds": 0.0,
+        "wall_seconds": 3.2999960239976645e-06
+      },
+      "checkpoint_io": {
+        "cpu_seconds": 8.0,
+        "wall_seconds": 8.380835399999341
+      },
+      "orchestration_other": {
+        "wall_seconds": 0.0005518000180018134,
+        "cpu_seconds": 0.0
+      },
+      "execution_complete": {
+        "wall_seconds": 34.02623329999915,
+        "cpu_seconds": 33.15625
+      }
+    },
+    "wall_time": 34.02623329999915,
+    "cpu_time": 33.15625,
+    "preparation_time": 0.3396157000097446,
+    "preparation_cpu": 0.234375,
+    "timing_convention": "exclusive measured phases plus execution total; frozen spectral phase includes residual/dimension/simplex validation; checkpoints excluded from optimization; final result write not included",
+    "shared_preparation": {
+      "ledger": {
+        "limit": 4096,
+        "evaluations": 8,
+        "individual_functions": 64,
+        "gradients": 0,
+        "solver_calls": 0,
+        "cpu_seconds": 0.0,
+        "ceiling": null,
+        "phases": {
+          "efficient_anchor_candidate_verification": 8
+        }
+      },
+      "cpu_seconds": 0.0,
+      "wall_seconds": 0.002586200000223471,
+      "geometry": {
+        "cpu_seconds": 0.0,
+        "wall_seconds": 0.0013021000013395678
+      },
+      "optimizer_queries": 0,
+      "indicator_queries": 0,
+      "shared_allocation": "once_per_benchmark_separate_not_amortized"
+    },
+    "shared_preparation_queries": 8,
+    "shared_preparation_scope": "realized once per instance; historical provenance; no new physical queries and no amortization",
+    "shared_preparation_reference": "1ea493c069eff478207d22503d88d04f49cd35993f9e178e055e1055593fc4d3",
+    "standalone_application_evaluations_estimate": 50016,
+    "standalone_application_time_estimate": {
+      "cpu_seconds": 33.15625,
+      "wall_seconds": 34.02881949999937
+    },
+    "shared_preparation_timing_detail": "original artifact costs retained; historical spectral/simplicial sub-times not separately available",
+    "reused_decomposition": true,
+    "frozen_load_wall_total": 0.01712299999780953,
+    "frozen_load_cpu_total": 0.015625,
+    "payoff_policy": "adaptive-dsc-maximin-v1",
+    "selected_payoff_id": "850a72783de6baceb126e1a05a05aa7c8fdff955ac15d2d3db742cda2c9606b7",
+    "selected_payoff_record": "1ea493c069eff478207d22503d88d04f49cd35993f9e178e055e1055593fc4d3",
+    "payoff_migration_source": null,
+    "shared_migration_verification": null,
+    "reevaluation_policy": "after search only; full-vector cache first, unique physical misses outside optimization budget",
+    "metric_reference_id": null,
+    "metric_reference_record": null,
+    "metric_normalization": null,
+    "scientific_final": false,
+    "igd_plus": null,
+    "hypervolume": null,
+    "spacing": null,
+    "gain_entropy": null,
+    "coverage_policy": "B",
+    "coverage_design_sha256": "8e91b4b669dcc85819fc3cd8187422d6056b438752a1880284b22a6570c93c0b",
+    "coverage_design_source_commit": "7a8855817a2609149d442260816a1a252fa597c5",
+    "shared_coverage_design_preparation": {
+      "coverage_arrangement": {
+        "wall_seconds": 0.0009543999985908158,
+        "cpu_seconds": 0.0,
+        "peak_rss_bytes": 98308096
+      },
+      "selection": {
+        "wall_seconds": 0.012024300000121002,
+        "cpu_seconds": 0.0,
+        "peak_rss_bytes": 100339712
+      }
+    },
+    "shared_coverage_design_preparation_queries": 0
+  },
+  "audit": {
+    "domain_valid": true,
+    "all_evaluations_feasible": true,
+    "decision_response_associations_correct": true,
+    "final_global_filter_correct": true,
+    "history_vectors": 50000,
+    "final_returned": 513,
+    "final_global_nd": 453,
+    "allocations": [
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7143,
+      7142
+    ],
+    "optimization_queries": 50000,
+    "physical_queries": 50008,
+    "additional_output_reevaluations": 0
+  },
+  "artifact_hashes": {
+    "history.npz": "0686da076b37ff6f802c464e628a25116ec1c6ad0a224200fdf722b0605f587c",
+    "solutions.npz": "3511b228b19b86731d80316d7cc2f1236950284cb169f452ac06dd9e902224fc",
+    "result.json": "39016fce228a2c98f0b1ce9b8c4a05a2c93a3ba52f5f7e348e1d1db3d3cbe6f3"
+  },
+  "observed_physical_queries": 50008,
+  "recovered_completed_receipt": false,
+  "task_wall_seconds": 34.35831870000402
+}

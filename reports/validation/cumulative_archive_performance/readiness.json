@@ -1,0 +1,9 @@
+{
+  "prepared": true,
+  "held_out_boundary_compliant": false,
+  "execute_requires_explicit_reference_dependency_acknowledgement": true,
+  "completed_production_runs": 51,
+  "search_cases_started": 51,
+  "campaign_enabled": false,
+  "automatic_main_merge": false
+}

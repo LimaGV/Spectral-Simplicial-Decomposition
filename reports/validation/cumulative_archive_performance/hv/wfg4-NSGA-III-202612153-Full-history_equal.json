@@ -1,0 +1,16 @@
+{
+  "available": true,
+  "hypervolume": 1.6562234694170486,
+  "engines": {
+    "moocore": 1.6562234694170486,
+    "WFG": 1.656223469417048
+  },
+  "independent_verified": true,
+  "status": "completed",
+  "failure": null,
+  "model_queries": 0,
+  "contributing_points": 48,
+  "wall_seconds": 0.12998220000008587,
+  "python_cpu_seconds": 0.03125,
+  "peak_rss_bytes": 109293568
+}

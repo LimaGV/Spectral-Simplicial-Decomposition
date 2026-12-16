@@ -1,0 +1,15 @@
+{
+  "exit_code": 0,
+  "command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/unit/test_history_protocols.py",
+    "tests/unit/test_cumulative_pilot.py",
+    "tests/unit/test_cumulative_resume.py"
+  ],
+  "output": "....................                                                     [100%]\n20 passed in 3.96s\n",
+  "stderr": "",
+  "new_optimizations": false
+}

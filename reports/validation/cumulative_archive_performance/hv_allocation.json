@@ -1,0 +1,7 @@
+{
+  "allocations": 1,
+  "stage_seconds": 60,
+  "case_seconds": 2,
+  "reserved": true,
+  "interrupted_allocation_not_automatically_repeated": true
+}

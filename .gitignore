@@ -64,3 +64,9 @@ reports/validation/optimization_budget/raw/
 /reports/validation/adaptive_dsc_performance/cases/
 
 /reports/validation/coverage_performance/raw/
+
+/reports/validation/history_protocol_comparison/raw/
+
+/reports/validation/cumulative_archive_performance/raw/
+
+/reports/validation/cumulative_archive_performance/*.lock

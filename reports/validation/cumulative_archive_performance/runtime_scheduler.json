@@ -1,0 +1,9 @@
+{
+  "source": "ops/resume_cumulative_archive_pilot.py",
+  "source_sha256": "bb9797020f198f4845d3d30e1e00cde4479b0e63b1eab54f24735c8d61d4679f",
+  "scientific_code_sha256": "4d051e42aa0e42be19b485895e04b1531b744b36785712a8f51549044f34d02e",
+  "scientific_code_identity_unchanged": true,
+  "workers_maximum": 1,
+  "admission": "reserve plus per-worker estimate, measured only after previous pool closes",
+  "low_memory": "wait and retry; never restart completed searches"
+}

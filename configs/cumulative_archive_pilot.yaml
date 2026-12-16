@@ -1,0 +1,52 @@
+schema: 1
+study_id: cumulative-global-archive-pilot-v1
+base_commit: 26ac8f3f926f2a350849aaaab5eecf71b53d93de
+analysis_source_commit: 903c1145ab2ddb66ec0f3f3dd06322888e0e3d64
+branch: validation/cumulative-archive-performance
+benchmarks: [dtlz1, dtlz2, dtlz5, wfg3, wfg4, maf8, maf9, maf13]
+algorithms: [NSGA-II, NSGA-III, MOEA/D, MOLA]
+conditions: [Full, DSC]
+seeds: [202612151, 202612152, 202612153]
+population: 48
+budget: 50000
+expected_runs: 192
+expected_optimization_evaluations: 9600000
+campaign_enabled: false
+nbi_enabled: false
+reuse_previous_searches: false
+reuse_compatible_completed_within_this_study: true
+payoff_policy: adaptive-dsc-maximin-v1
+payoff_store: reports/validation/adaptive_dsc/frozen_payoffs/portable-v1
+checkpoint_interval_evaluations: 5000
+mola_parameters: {refinement: 0.4, grids: 30, archive_size: 100, checkpoint_interval: 1000}
+search_compute_metrics: false
+primary_archive: all_paid_feasible_optimization_vectors_global_ND_eight_objectives
+operational_anchor_checks_in_archive: false
+local_prefilter: false
+protocols: [history_nd, history_equal]
+equal_cardinality:
+  evolved_capacity: 48
+  mola_capacity: 100
+  selection: unchanged_903c114_reference_blind_farthest_first
+  scaling: joint_observed_ND_ranges_in_the_matched_pair
+search_workers_maximum: 2
+analysis_workers_maximum: 2
+worker_memory_estimate_bytes: 1258291200
+system_memory_reserve_bytes: 2147483648
+hv_case_seconds: 2
+hv_stage_seconds: 60
+exact_hv_only: true
+reference_scale_dependency: known_in_frozen_payoff_construction
+require_explicit_reference_dependency_acknowledgement: true
+new_geometry_audits: false
+new_graphs: false
+report: reports/validation/cumulative_archive_performance
+design_sha256:
+  dtlz1: 266b4be507bc109d4f52e68a2a82c8db345897d29049da0225b30c0e48b40658
+  dtlz2: 7bab72c6a6b5a4943642e4bd116eaf2aab5922480d2b5ee1b660fc3f7200f643
+  dtlz5: d799b3f96180969b86e831b5bc20a59f0e6f1bb4a7e716886b63499242db5196
+  wfg3: 8e91b4b669dcc85819fc3cd8187422d6056b438752a1880284b22a6570c93c0b
+  wfg4: 00f05ba20a7fc0b12ec0dfdef3144124ce8c8e8bbb738da7d7ad54028b23e75c
+  maf8: aed00824973b19df24fec83e4be9e32677201e58cc2990cbfbdb6e87e47d02f9
+  maf9: 50468ba4f0d3989f2176f6f67f0e913d4ee3d14aa587f8246416803f4b3326d7
+  maf13: 7e03ff7bfe8b4d471d82fb6208376f561f81b28290026c43c577e52d6dc4c436

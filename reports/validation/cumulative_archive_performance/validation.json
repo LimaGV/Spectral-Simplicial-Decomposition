@@ -1,0 +1,21 @@
+{
+  "validated": true,
+  "searches": 192,
+  "independent_pairs": 96,
+  "protocol_archives": 384,
+  "optimization_evaluations": 9600000,
+  "physical_evaluations": 9601536,
+  "hv_verified": 245,
+  "hv_value_missing": 138,
+  "hv_pending_independent": 139,
+  "no_decomposition_identical_pairs": 36,
+  "held_out_boundary_compliant": false,
+  "campaign_enabled": false,
+  "confirmatory_statistical_inference": false,
+  "limitations": [
+    "Known frozen payoff reference-scale dependency; explicit execution exception required",
+    "DTLZ5/WFG3 use frozen empirical references, not complete-front certificates",
+    "Three seeds: descriptive comparisons only; HV pending values/status remain explicit",
+    "Cardinality and entropy gains are descriptive, not standalone performance rankings"
+  ]
+}

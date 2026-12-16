@@ -1,0 +1,5 @@
+{
+  "failure": "MemoryError: Memory headroom lost; resume later",
+  "searches_restarted_automatically": false,
+  "checkpoints_preserved": true
+}

@@ -1,0 +1,63 @@
+{
+  "study_id": "cumulative-global-archive-pilot-v1",
+  "base_commit": "26ac8f3f926f2a350849aaaab5eecf71b53d93de",
+  "branch": "validation/cumulative-archive-performance",
+  "code_sha256": "4d051e42aa0e42be19b485895e04b1531b744b36785712a8f51549044f34d02e",
+  "settings_sha256": "5771c74e73d9f823f1b6ce291bb45e077a1e4286e5d87b0dd1b130efcb6ed633",
+  "archive_contract": "- Main archive: for Full and DSC pool every paid feasible evaluation across all generations/groups, preserving all eight original objectives. Deduplicate and filter global nondominance; no local prefilter. Keep natural final archives separate. Held-out references and their scales must not influence construction, search or solution selection; report leakage if found.",
+  "designs": {
+    "dtlz1": "266b4be507bc109d4f52e68a2a82c8db345897d29049da0225b30c0e48b40658",
+    "dtlz2": "7bab72c6a6b5a4943642e4bd116eaf2aab5922480d2b5ee1b660fc3f7200f643",
+    "dtlz5": "d799b3f96180969b86e831b5bc20a59f0e6f1bb4a7e716886b63499242db5196",
+    "wfg3": "8e91b4b669dcc85819fc3cd8187422d6056b438752a1880284b22a6570c93c0b",
+    "wfg4": "00f05ba20a7fc0b12ec0dfdef3144124ce8c8e8bbb738da7d7ad54028b23e75c",
+    "maf8": "aed00824973b19df24fec83e4be9e32677201e58cc2990cbfbdb6e87e47d02f9",
+    "maf9": "50468ba4f0d3989f2176f6f67f0e913d4ee3d14aa587f8246416803f4b3326d7",
+    "maf13": "7e03ff7bfe8b4d471d82fb6208376f561f81b28290026c43c577e52d6dc4c436"
+  },
+  "frozen_inputs": {
+    "dtlz1": {
+      "payoff_record": "4246b9a80ba8f0fd7e59faa11230756dfb7cc80e9bf6fdde862c3616a58b615f",
+      "payoff_file_sha256": "a16bb09a06b7db080a779823ca139dfd397b961288a887a3b0ea310fedd92730",
+      "normalization_reference_record": "e0551374e84ede21a3f4f0db3506c90ea30c100ffe312a056c76fd7df873d55a"
+    },
+    "dtlz2": {
+      "payoff_record": "e450cf083cc38b49ab2a81e46cf6bcaa90bf63a800774ba28eb870c3ea1d86d9",
+      "payoff_file_sha256": "324a8b029ce4d15fb29bc9446144805711fbe61fb38030f5b8efd04c8ad265ff",
+      "normalization_reference_record": "e7d444bf4fa3705035c1a18c1fae7a955bfc3f4b2885da50aae57f7ecba6bfda"
+    },
+    "dtlz5": {
+      "payoff_record": "ad89f4cec547366f654b4ae44b8ba8c2f4c64a94140da9bdf4781294ea5396dd",
+      "payoff_file_sha256": "0c4b58c678213cf697fd46510cbe04bae4c966621741e980d1c34728af3c505e",
+      "normalization_reference_record": "9f7071f55ea10c1582f73e4b5b72674b942d64ff2ec846d7889a76d1d6ac2889"
+    },
+    "wfg3": {
+      "payoff_record": "1ea493c069eff478207d22503d88d04f49cd35993f9e178e055e1055593fc4d3",
+      "payoff_file_sha256": "52c69d92f0caf9a56e4d1e661dac63cf25626f4c4d570e0be98ebb53bcb76ccf",
+      "normalization_reference_record": "7a057a73779aff87f8b548cff2c16350450bd1d6049b4860e2cd988e94101724"
+    },
+    "wfg4": {
+      "payoff_record": "c69a6ea6038b4dcf65c0abab7dcb64b2f8f6a1cf65947b8a0f52195be0513ce8",
+      "payoff_file_sha256": "afafa07588a80acdfd26ee6fca251df4ccc6cf4c626994b7911d916086c2b112",
+      "normalization_reference_record": "92c306027ae170dcbe4e95a2f11f21dcf5e3dab7f947f0949ce6123008c0a093"
+    },
+    "maf8": {
+      "payoff_record": "66687afce2238736270087b2f9ad0af2a9709c127c65b811ef7afd07e05871f7",
+      "payoff_file_sha256": "50fa3615c032c2519aa41a7fa65ea52ba5ab405e4ff82b9bf0050ad2448a4b5e",
+      "normalization_reference_record": "3b44e019d3bf569faea7d436d7c6a849f8dd1ae74dc31de9372ae8cab019dac0"
+    },
+    "maf9": {
+      "payoff_record": "af5da01cdd7194dd1a5851b02468c2d3b6585db458e82670677c2fd60a78e960",
+      "payoff_file_sha256": "e18d5615327b792f2817fc546de1932da33733840b4d357d56fc482095bd5361",
+      "normalization_reference_record": "6a3c5abcd91542ed18347732e6f61fe08ab5ae5054a67585e3ff8d6512037a84"
+    },
+    "maf13": {
+      "payoff_record": "96d5b6da32c3b57cbeea6b10dd9fde8cc1d62777e3ecefe978219149fd19030b",
+      "payoff_file_sha256": "70fb9091e359737b35ed3a9f216015a11ac8ac03489a9b35942da065cc307fa7",
+      "normalization_reference_record": "55d519069f2aedf117b769987877bab8958d9bb10db31cc855d21bd6e14d6bc4"
+    }
+  },
+  "expected_runs": 192,
+  "expected_optimization_evaluations": 9600000,
+  "previous_search_results_reused": false
+}

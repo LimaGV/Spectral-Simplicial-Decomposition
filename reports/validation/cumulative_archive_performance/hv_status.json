@@ -1,0 +1,11 @@
+{
+  "attempted": 261,
+  "total_protocol_archives": 384,
+  "independent_verified": 245,
+  "time_limited": 16,
+  "failures": 0,
+  "stage_wall_seconds": 61.34724489999644,
+  "stage_limit_seconds": 60,
+  "case_limit_seconds": 2,
+  "model_queries": 0
+}

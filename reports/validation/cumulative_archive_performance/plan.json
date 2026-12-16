@@ -1,0 +1,5258 @@
+[
+  {
+    "case": "dtlz1-NSGA-II-Full-202612151",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-II-Full-202612151"
+  },
+  {
+    "case": "dtlz1-NSGA-II-DSC-202612151",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-II-DSC-202612151"
+  },
+  {
+    "case": "dtlz1-NSGA-III-Full-202612151",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-III-Full-202612151"
+  },
+  {
+    "case": "dtlz1-NSGA-III-DSC-202612151",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-III-DSC-202612151"
+  },
+  {
+    "case": "dtlz1-MOEAD-Full-202612151",
+    "problem": "dtlz1",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOEAD-Full-202612151"
+  },
+  {
+    "case": "dtlz1-MOEAD-DSC-202612151",
+    "problem": "dtlz1",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOEAD-DSC-202612151"
+  },
+  {
+    "case": "dtlz1-MOLA-Full-202612151",
+    "problem": "dtlz1",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOLA-Full-202612151"
+  },
+  {
+    "case": "dtlz1-MOLA-DSC-202612151",
+    "problem": "dtlz1",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOLA-DSC-202612151"
+  },
+  {
+    "case": "dtlz2-NSGA-II-Full-202612151",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-II-Full-202612151"
+  },
+  {
+    "case": "dtlz2-NSGA-II-DSC-202612151",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-II-DSC-202612151"
+  },
+  {
+    "case": "dtlz2-NSGA-III-Full-202612151",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-III-Full-202612151"
+  },
+  {
+    "case": "dtlz2-NSGA-III-DSC-202612151",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-III-DSC-202612151"
+  },
+  {
+    "case": "dtlz2-MOEAD-Full-202612151",
+    "problem": "dtlz2",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOEAD-Full-202612151"
+  },
+  {
+    "case": "dtlz2-MOEAD-DSC-202612151",
+    "problem": "dtlz2",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOEAD-DSC-202612151"
+  },
+  {
+    "case": "dtlz2-MOLA-Full-202612151",
+    "problem": "dtlz2",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOLA-Full-202612151"
+  },
+  {
+    "case": "dtlz2-MOLA-DSC-202612151",
+    "problem": "dtlz2",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOLA-DSC-202612151"
+  },
+  {
+    "case": "dtlz5-NSGA-II-Full-202612151",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-II-Full-202612151"
+  },
+  {
+    "case": "dtlz5-NSGA-II-DSC-202612151",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-II-DSC-202612151"
+  },
+  {
+    "case": "dtlz5-NSGA-III-Full-202612151",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-III-Full-202612151"
+  },
+  {
+    "case": "dtlz5-NSGA-III-DSC-202612151",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-III-DSC-202612151"
+  },
+  {
+    "case": "dtlz5-MOEAD-Full-202612151",
+    "problem": "dtlz5",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOEAD-Full-202612151"
+  },
+  {
+    "case": "dtlz5-MOEAD-DSC-202612151",
+    "problem": "dtlz5",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOEAD-DSC-202612151"
+  },
+  {
+    "case": "dtlz5-MOLA-Full-202612151",
+    "problem": "dtlz5",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOLA-Full-202612151"
+  },
+  {
+    "case": "dtlz5-MOLA-DSC-202612151",
+    "problem": "dtlz5",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOLA-DSC-202612151"
+  },
+  {
+    "case": "wfg3-NSGA-II-Full-202612151",
+    "problem": "wfg3",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-II-Full-202612151"
+  },
+  {
+    "case": "wfg3-NSGA-II-DSC-202612151",
+    "problem": "wfg3",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-II-DSC-202612151"
+  },
+  {
+    "case": "wfg3-NSGA-III-Full-202612151",
+    "problem": "wfg3",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-III-Full-202612151"
+  },
+  {
+    "case": "wfg3-NSGA-III-DSC-202612151",
+    "problem": "wfg3",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-III-DSC-202612151"
+  },
+  {
+    "case": "wfg3-MOEAD-Full-202612151",
+    "problem": "wfg3",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOEAD-Full-202612151"
+  },
+  {
+    "case": "wfg3-MOEAD-DSC-202612151",
+    "problem": "wfg3",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOEAD-DSC-202612151"
+  },
+  {
+    "case": "wfg3-MOLA-Full-202612151",
+    "problem": "wfg3",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOLA-Full-202612151"
+  },
+  {
+    "case": "wfg3-MOLA-DSC-202612151",
+    "problem": "wfg3",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOLA-DSC-202612151"
+  },
+  {
+    "case": "wfg4-NSGA-II-Full-202612151",
+    "problem": "wfg4",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-II-Full-202612151"
+  },
+  {
+    "case": "wfg4-NSGA-II-DSC-202612151",
+    "problem": "wfg4",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-II-DSC-202612151"
+  },
+  {
+    "case": "wfg4-NSGA-III-Full-202612151",
+    "problem": "wfg4",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-III-Full-202612151"
+  },
+  {
+    "case": "wfg4-NSGA-III-DSC-202612151",
+    "problem": "wfg4",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-III-DSC-202612151"
+  },
+  {
+    "case": "wfg4-MOEAD-Full-202612151",
+    "problem": "wfg4",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOEAD-Full-202612151"
+  },
+  {
+    "case": "wfg4-MOEAD-DSC-202612151",
+    "problem": "wfg4",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOEAD-DSC-202612151"
+  },
+  {
+    "case": "wfg4-MOLA-Full-202612151",
+    "problem": "wfg4",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOLA-Full-202612151"
+  },
+  {
+    "case": "wfg4-MOLA-DSC-202612151",
+    "problem": "wfg4",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOLA-DSC-202612151"
+  },
+  {
+    "case": "maf8-NSGA-II-Full-202612151",
+    "problem": "maf8",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-II-Full-202612151"
+  },
+  {
+    "case": "maf8-NSGA-II-DSC-202612151",
+    "problem": "maf8",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-II-DSC-202612151"
+  },
+  {
+    "case": "maf8-NSGA-III-Full-202612151",
+    "problem": "maf8",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-III-Full-202612151"
+  },
+  {
+    "case": "maf8-NSGA-III-DSC-202612151",
+    "problem": "maf8",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-III-DSC-202612151"
+  },
+  {
+    "case": "maf8-MOEAD-Full-202612151",
+    "problem": "maf8",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOEAD-Full-202612151"
+  },
+  {
+    "case": "maf8-MOEAD-DSC-202612151",
+    "problem": "maf8",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOEAD-DSC-202612151"
+  },
+  {
+    "case": "maf8-MOLA-Full-202612151",
+    "problem": "maf8",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOLA-Full-202612151"
+  },
+  {
+    "case": "maf8-MOLA-DSC-202612151",
+    "problem": "maf8",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOLA-DSC-202612151"
+  },
+  {
+    "case": "maf9-NSGA-II-Full-202612151",
+    "problem": "maf9",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-II-Full-202612151"
+  },
+  {
+    "case": "maf9-NSGA-II-DSC-202612151",
+    "problem": "maf9",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-II-DSC-202612151"
+  },
+  {
+    "case": "maf9-NSGA-III-Full-202612151",
+    "problem": "maf9",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-III-Full-202612151"
+  },
+  {
+    "case": "maf9-NSGA-III-DSC-202612151",
+    "problem": "maf9",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-III-DSC-202612151"
+  },
+  {
+    "case": "maf9-MOEAD-Full-202612151",
+    "problem": "maf9",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOEAD-Full-202612151"
+  },
+  {
+    "case": "maf9-MOEAD-DSC-202612151",
+    "problem": "maf9",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOEAD-DSC-202612151"
+  },
+  {
+    "case": "maf9-MOLA-Full-202612151",
+    "problem": "maf9",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOLA-Full-202612151"
+  },
+  {
+    "case": "maf9-MOLA-DSC-202612151",
+    "problem": "maf9",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOLA-DSC-202612151"
+  },
+  {
+    "case": "maf13-NSGA-II-Full-202612151",
+    "problem": "maf13",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-II-Full-202612151"
+  },
+  {
+    "case": "maf13-NSGA-II-DSC-202612151",
+    "problem": "maf13",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-II-DSC-202612151"
+  },
+  {
+    "case": "maf13-NSGA-III-Full-202612151",
+    "problem": "maf13",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-III-Full-202612151"
+  },
+  {
+    "case": "maf13-NSGA-III-DSC-202612151",
+    "problem": "maf13",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-III-DSC-202612151"
+  },
+  {
+    "case": "maf13-MOEAD-Full-202612151",
+    "problem": "maf13",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOEAD-Full-202612151"
+  },
+  {
+    "case": "maf13-MOEAD-DSC-202612151",
+    "problem": "maf13",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOEAD-DSC-202612151"
+  },
+  {
+    "case": "maf13-MOLA-Full-202612151",
+    "problem": "maf13",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOLA-Full-202612151"
+  },
+  {
+    "case": "maf13-MOLA-DSC-202612151",
+    "problem": "maf13",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612151,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOLA-DSC-202612151"
+  },
+  {
+    "case": "dtlz1-NSGA-II-Full-202612152",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-II-Full-202612152"
+  },
+  {
+    "case": "dtlz1-NSGA-II-DSC-202612152",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-II-DSC-202612152"
+  },
+  {
+    "case": "dtlz1-NSGA-III-Full-202612152",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-III-Full-202612152"
+  },
+  {
+    "case": "dtlz1-NSGA-III-DSC-202612152",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-III-DSC-202612152"
+  },
+  {
+    "case": "dtlz1-MOEAD-Full-202612152",
+    "problem": "dtlz1",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOEAD-Full-202612152"
+  },
+  {
+    "case": "dtlz1-MOEAD-DSC-202612152",
+    "problem": "dtlz1",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOEAD-DSC-202612152"
+  },
+  {
+    "case": "dtlz1-MOLA-Full-202612152",
+    "problem": "dtlz1",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOLA-Full-202612152"
+  },
+  {
+    "case": "dtlz1-MOLA-DSC-202612152",
+    "problem": "dtlz1",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOLA-DSC-202612152"
+  },
+  {
+    "case": "dtlz2-NSGA-II-Full-202612152",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-II-Full-202612152"
+  },
+  {
+    "case": "dtlz2-NSGA-II-DSC-202612152",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-II-DSC-202612152"
+  },
+  {
+    "case": "dtlz2-NSGA-III-Full-202612152",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-III-Full-202612152"
+  },
+  {
+    "case": "dtlz2-NSGA-III-DSC-202612152",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-III-DSC-202612152"
+  },
+  {
+    "case": "dtlz2-MOEAD-Full-202612152",
+    "problem": "dtlz2",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOEAD-Full-202612152"
+  },
+  {
+    "case": "dtlz2-MOEAD-DSC-202612152",
+    "problem": "dtlz2",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOEAD-DSC-202612152"
+  },
+  {
+    "case": "dtlz2-MOLA-Full-202612152",
+    "problem": "dtlz2",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOLA-Full-202612152"
+  },
+  {
+    "case": "dtlz2-MOLA-DSC-202612152",
+    "problem": "dtlz2",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOLA-DSC-202612152"
+  },
+  {
+    "case": "dtlz5-NSGA-II-Full-202612152",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-II-Full-202612152"
+  },
+  {
+    "case": "dtlz5-NSGA-II-DSC-202612152",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-II-DSC-202612152"
+  },
+  {
+    "case": "dtlz5-NSGA-III-Full-202612152",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-III-Full-202612152"
+  },
+  {
+    "case": "dtlz5-NSGA-III-DSC-202612152",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-III-DSC-202612152"
+  },
+  {
+    "case": "dtlz5-MOEAD-Full-202612152",
+    "problem": "dtlz5",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOEAD-Full-202612152"
+  },
+  {
+    "case": "dtlz5-MOEAD-DSC-202612152",
+    "problem": "dtlz5",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOEAD-DSC-202612152"
+  },
+  {
+    "case": "dtlz5-MOLA-Full-202612152",
+    "problem": "dtlz5",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOLA-Full-202612152"
+  },
+  {
+    "case": "dtlz5-MOLA-DSC-202612152",
+    "problem": "dtlz5",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOLA-DSC-202612152"
+  },
+  {
+    "case": "wfg3-NSGA-II-Full-202612152",
+    "problem": "wfg3",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-II-Full-202612152"
+  },
+  {
+    "case": "wfg3-NSGA-II-DSC-202612152",
+    "problem": "wfg3",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-II-DSC-202612152"
+  },
+  {
+    "case": "wfg3-NSGA-III-Full-202612152",
+    "problem": "wfg3",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-III-Full-202612152"
+  },
+  {
+    "case": "wfg3-NSGA-III-DSC-202612152",
+    "problem": "wfg3",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-III-DSC-202612152"
+  },
+  {
+    "case": "wfg3-MOEAD-Full-202612152",
+    "problem": "wfg3",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOEAD-Full-202612152"
+  },
+  {
+    "case": "wfg3-MOEAD-DSC-202612152",
+    "problem": "wfg3",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOEAD-DSC-202612152"
+  },
+  {
+    "case": "wfg3-MOLA-Full-202612152",
+    "problem": "wfg3",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOLA-Full-202612152"
+  },
+  {
+    "case": "wfg3-MOLA-DSC-202612152",
+    "problem": "wfg3",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOLA-DSC-202612152"
+  },
+  {
+    "case": "wfg4-NSGA-II-Full-202612152",
+    "problem": "wfg4",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-II-Full-202612152"
+  },
+  {
+    "case": "wfg4-NSGA-II-DSC-202612152",
+    "problem": "wfg4",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-II-DSC-202612152"
+  },
+  {
+    "case": "wfg4-NSGA-III-Full-202612152",
+    "problem": "wfg4",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-III-Full-202612152"
+  },
+  {
+    "case": "wfg4-NSGA-III-DSC-202612152",
+    "problem": "wfg4",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-III-DSC-202612152"
+  },
+  {
+    "case": "wfg4-MOEAD-Full-202612152",
+    "problem": "wfg4",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOEAD-Full-202612152"
+  },
+  {
+    "case": "wfg4-MOEAD-DSC-202612152",
+    "problem": "wfg4",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOEAD-DSC-202612152"
+  },
+  {
+    "case": "wfg4-MOLA-Full-202612152",
+    "problem": "wfg4",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOLA-Full-202612152"
+  },
+  {
+    "case": "wfg4-MOLA-DSC-202612152",
+    "problem": "wfg4",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOLA-DSC-202612152"
+  },
+  {
+    "case": "maf8-NSGA-II-Full-202612152",
+    "problem": "maf8",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-II-Full-202612152"
+  },
+  {
+    "case": "maf8-NSGA-II-DSC-202612152",
+    "problem": "maf8",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-II-DSC-202612152"
+  },
+  {
+    "case": "maf8-NSGA-III-Full-202612152",
+    "problem": "maf8",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-III-Full-202612152"
+  },
+  {
+    "case": "maf8-NSGA-III-DSC-202612152",
+    "problem": "maf8",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-III-DSC-202612152"
+  },
+  {
+    "case": "maf8-MOEAD-Full-202612152",
+    "problem": "maf8",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOEAD-Full-202612152"
+  },
+  {
+    "case": "maf8-MOEAD-DSC-202612152",
+    "problem": "maf8",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOEAD-DSC-202612152"
+  },
+  {
+    "case": "maf8-MOLA-Full-202612152",
+    "problem": "maf8",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOLA-Full-202612152"
+  },
+  {
+    "case": "maf8-MOLA-DSC-202612152",
+    "problem": "maf8",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOLA-DSC-202612152"
+  },
+  {
+    "case": "maf9-NSGA-II-Full-202612152",
+    "problem": "maf9",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-II-Full-202612152"
+  },
+  {
+    "case": "maf9-NSGA-II-DSC-202612152",
+    "problem": "maf9",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-II-DSC-202612152"
+  },
+  {
+    "case": "maf9-NSGA-III-Full-202612152",
+    "problem": "maf9",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-III-Full-202612152"
+  },
+  {
+    "case": "maf9-NSGA-III-DSC-202612152",
+    "problem": "maf9",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-III-DSC-202612152"
+  },
+  {
+    "case": "maf9-MOEAD-Full-202612152",
+    "problem": "maf9",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOEAD-Full-202612152"
+  },
+  {
+    "case": "maf9-MOEAD-DSC-202612152",
+    "problem": "maf9",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOEAD-DSC-202612152"
+  },
+  {
+    "case": "maf9-MOLA-Full-202612152",
+    "problem": "maf9",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOLA-Full-202612152"
+  },
+  {
+    "case": "maf9-MOLA-DSC-202612152",
+    "problem": "maf9",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOLA-DSC-202612152"
+  },
+  {
+    "case": "maf13-NSGA-II-Full-202612152",
+    "problem": "maf13",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-II-Full-202612152"
+  },
+  {
+    "case": "maf13-NSGA-II-DSC-202612152",
+    "problem": "maf13",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-II-DSC-202612152"
+  },
+  {
+    "case": "maf13-NSGA-III-Full-202612152",
+    "problem": "maf13",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-III-Full-202612152"
+  },
+  {
+    "case": "maf13-NSGA-III-DSC-202612152",
+    "problem": "maf13",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-III-DSC-202612152"
+  },
+  {
+    "case": "maf13-MOEAD-Full-202612152",
+    "problem": "maf13",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOEAD-Full-202612152"
+  },
+  {
+    "case": "maf13-MOEAD-DSC-202612152",
+    "problem": "maf13",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOEAD-DSC-202612152"
+  },
+  {
+    "case": "maf13-MOLA-Full-202612152",
+    "problem": "maf13",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOLA-Full-202612152"
+  },
+  {
+    "case": "maf13-MOLA-DSC-202612152",
+    "problem": "maf13",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612152,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOLA-DSC-202612152"
+  },
+  {
+    "case": "dtlz1-NSGA-II-Full-202612153",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-II-Full-202612153"
+  },
+  {
+    "case": "dtlz1-NSGA-II-DSC-202612153",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-II-DSC-202612153"
+  },
+  {
+    "case": "dtlz1-NSGA-III-Full-202612153",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-III-Full-202612153"
+  },
+  {
+    "case": "dtlz1-NSGA-III-DSC-202612153",
+    "problem": "dtlz1",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-NSGA-III-DSC-202612153"
+  },
+  {
+    "case": "dtlz1-MOEAD-Full-202612153",
+    "problem": "dtlz1",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOEAD-Full-202612153"
+  },
+  {
+    "case": "dtlz1-MOEAD-DSC-202612153",
+    "problem": "dtlz1",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOEAD-DSC-202612153"
+  },
+  {
+    "case": "dtlz1-MOLA-Full-202612153",
+    "problem": "dtlz1",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOLA-Full-202612153"
+  },
+  {
+    "case": "dtlz1-MOLA-DSC-202612153",
+    "problem": "dtlz1",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz1-MOLA-DSC-202612153"
+  },
+  {
+    "case": "dtlz2-NSGA-II-Full-202612153",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-II-Full-202612153"
+  },
+  {
+    "case": "dtlz2-NSGA-II-DSC-202612153",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-II-DSC-202612153"
+  },
+  {
+    "case": "dtlz2-NSGA-III-Full-202612153",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-III-Full-202612153"
+  },
+  {
+    "case": "dtlz2-NSGA-III-DSC-202612153",
+    "problem": "dtlz2",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-NSGA-III-DSC-202612153"
+  },
+  {
+    "case": "dtlz2-MOEAD-Full-202612153",
+    "problem": "dtlz2",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOEAD-Full-202612153"
+  },
+  {
+    "case": "dtlz2-MOEAD-DSC-202612153",
+    "problem": "dtlz2",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOEAD-DSC-202612153"
+  },
+  {
+    "case": "dtlz2-MOLA-Full-202612153",
+    "problem": "dtlz2",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOLA-Full-202612153"
+  },
+  {
+    "case": "dtlz2-MOLA-DSC-202612153",
+    "problem": "dtlz2",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz2-MOLA-DSC-202612153"
+  },
+  {
+    "case": "dtlz5-NSGA-II-Full-202612153",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-II-Full-202612153"
+  },
+  {
+    "case": "dtlz5-NSGA-II-DSC-202612153",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-II-DSC-202612153"
+  },
+  {
+    "case": "dtlz5-NSGA-III-Full-202612153",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-III-Full-202612153"
+  },
+  {
+    "case": "dtlz5-NSGA-III-DSC-202612153",
+    "problem": "dtlz5",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-NSGA-III-DSC-202612153"
+  },
+  {
+    "case": "dtlz5-MOEAD-Full-202612153",
+    "problem": "dtlz5",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOEAD-Full-202612153"
+  },
+  {
+    "case": "dtlz5-MOEAD-DSC-202612153",
+    "problem": "dtlz5",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOEAD-DSC-202612153"
+  },
+  {
+    "case": "dtlz5-MOLA-Full-202612153",
+    "problem": "dtlz5",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOLA-Full-202612153"
+  },
+  {
+    "case": "dtlz5-MOLA-DSC-202612153",
+    "problem": "dtlz5",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/dtlz5-MOLA-DSC-202612153"
+  },
+  {
+    "case": "wfg3-NSGA-II-Full-202612153",
+    "problem": "wfg3",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-II-Full-202612153"
+  },
+  {
+    "case": "wfg3-NSGA-II-DSC-202612153",
+    "problem": "wfg3",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-II-DSC-202612153"
+  },
+  {
+    "case": "wfg3-NSGA-III-Full-202612153",
+    "problem": "wfg3",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-III-Full-202612153"
+  },
+  {
+    "case": "wfg3-NSGA-III-DSC-202612153",
+    "problem": "wfg3",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-NSGA-III-DSC-202612153"
+  },
+  {
+    "case": "wfg3-MOEAD-Full-202612153",
+    "problem": "wfg3",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOEAD-Full-202612153"
+  },
+  {
+    "case": "wfg3-MOEAD-DSC-202612153",
+    "problem": "wfg3",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOEAD-DSC-202612153"
+  },
+  {
+    "case": "wfg3-MOLA-Full-202612153",
+    "problem": "wfg3",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOLA-Full-202612153"
+  },
+  {
+    "case": "wfg3-MOLA-DSC-202612153",
+    "problem": "wfg3",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg3-MOLA-DSC-202612153"
+  },
+  {
+    "case": "wfg4-NSGA-II-Full-202612153",
+    "problem": "wfg4",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-II-Full-202612153"
+  },
+  {
+    "case": "wfg4-NSGA-II-DSC-202612153",
+    "problem": "wfg4",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-II-DSC-202612153"
+  },
+  {
+    "case": "wfg4-NSGA-III-Full-202612153",
+    "problem": "wfg4",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-III-Full-202612153"
+  },
+  {
+    "case": "wfg4-NSGA-III-DSC-202612153",
+    "problem": "wfg4",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-NSGA-III-DSC-202612153"
+  },
+  {
+    "case": "wfg4-MOEAD-Full-202612153",
+    "problem": "wfg4",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOEAD-Full-202612153"
+  },
+  {
+    "case": "wfg4-MOEAD-DSC-202612153",
+    "problem": "wfg4",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOEAD-DSC-202612153"
+  },
+  {
+    "case": "wfg4-MOLA-Full-202612153",
+    "problem": "wfg4",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOLA-Full-202612153"
+  },
+  {
+    "case": "wfg4-MOLA-DSC-202612153",
+    "problem": "wfg4",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/wfg4-MOLA-DSC-202612153"
+  },
+  {
+    "case": "maf8-NSGA-II-Full-202612153",
+    "problem": "maf8",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-II-Full-202612153"
+  },
+  {
+    "case": "maf8-NSGA-II-DSC-202612153",
+    "problem": "maf8",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-II-DSC-202612153"
+  },
+  {
+    "case": "maf8-NSGA-III-Full-202612153",
+    "problem": "maf8",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-III-Full-202612153"
+  },
+  {
+    "case": "maf8-NSGA-III-DSC-202612153",
+    "problem": "maf8",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-NSGA-III-DSC-202612153"
+  },
+  {
+    "case": "maf8-MOEAD-Full-202612153",
+    "problem": "maf8",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOEAD-Full-202612153"
+  },
+  {
+    "case": "maf8-MOEAD-DSC-202612153",
+    "problem": "maf8",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOEAD-DSC-202612153"
+  },
+  {
+    "case": "maf8-MOLA-Full-202612153",
+    "problem": "maf8",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOLA-Full-202612153"
+  },
+  {
+    "case": "maf8-MOLA-DSC-202612153",
+    "problem": "maf8",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf8-MOLA-DSC-202612153"
+  },
+  {
+    "case": "maf9-NSGA-II-Full-202612153",
+    "problem": "maf9",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-II-Full-202612153"
+  },
+  {
+    "case": "maf9-NSGA-II-DSC-202612153",
+    "problem": "maf9",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-II-DSC-202612153"
+  },
+  {
+    "case": "maf9-NSGA-III-Full-202612153",
+    "problem": "maf9",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-III-Full-202612153"
+  },
+  {
+    "case": "maf9-NSGA-III-DSC-202612153",
+    "problem": "maf9",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-NSGA-III-DSC-202612153"
+  },
+  {
+    "case": "maf9-MOEAD-Full-202612153",
+    "problem": "maf9",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOEAD-Full-202612153"
+  },
+  {
+    "case": "maf9-MOEAD-DSC-202612153",
+    "problem": "maf9",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOEAD-DSC-202612153"
+  },
+  {
+    "case": "maf9-MOLA-Full-202612153",
+    "problem": "maf9",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOLA-Full-202612153"
+  },
+  {
+    "case": "maf9-MOLA-DSC-202612153",
+    "problem": "maf9",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf9-MOLA-DSC-202612153"
+  },
+  {
+    "case": "maf13-NSGA-II-Full-202612153",
+    "problem": "maf13",
+    "algorithm": "NSGA-II",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-II-Full-202612153"
+  },
+  {
+    "case": "maf13-NSGA-II-DSC-202612153",
+    "problem": "maf13",
+    "algorithm": "NSGA-II",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-II-DSC-202612153"
+  },
+  {
+    "case": "maf13-NSGA-III-Full-202612153",
+    "problem": "maf13",
+    "algorithm": "NSGA-III",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-III-Full-202612153"
+  },
+  {
+    "case": "maf13-NSGA-III-DSC-202612153",
+    "problem": "maf13",
+    "algorithm": "NSGA-III",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-NSGA-III-DSC-202612153"
+  },
+  {
+    "case": "maf13-MOEAD-Full-202612153",
+    "problem": "maf13",
+    "algorithm": "MOEA/D",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOEAD-Full-202612153"
+  },
+  {
+    "case": "maf13-MOEAD-DSC-202612153",
+    "problem": "maf13",
+    "algorithm": "MOEA/D",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOEAD-DSC-202612153"
+  },
+  {
+    "case": "maf13-MOLA-Full-202612153",
+    "problem": "maf13",
+    "algorithm": "MOLA",
+    "condition": "Full",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOLA-Full-202612153"
+  },
+  {
+    "case": "maf13-MOLA-DSC-202612153",
+    "problem": "maf13",
+    "algorithm": "MOLA",
+    "condition": "DSC",
+    "seed": 202612153,
+    "budget": 50000,
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ]
+    ],
+    "output": "reports/validation/cumulative_archive_performance/raw/search/maf13-MOLA-DSC-202612153"
+  }
+]

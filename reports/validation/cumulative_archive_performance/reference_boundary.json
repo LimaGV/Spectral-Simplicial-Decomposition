@@ -1,0 +1,20 @@
+{
+  "held_out_boundary_compliant": false,
+  "violation": "Frozen payoff maximin uses nadir-ideal from the metric-reference registry",
+  "source": [
+    "scripts/prepare_adaptive_dsc.py:320",
+    "src/dse/adaptive_dsc.py:60",
+    "src/dse/adaptive_dsc.py:199",
+    "src/dse/adaptive_dsc.py:407"
+  ],
+  "empirical_scale_cases": [
+    "dtlz5",
+    "wfg3"
+  ],
+  "full_reference_front_used_to_rank_B_families": false,
+  "reference_inputs_passed_to_optimizers": false,
+  "reference_used_by_diversity_selector": false,
+  "counterfactual_effect_on_selected_payoffs": "not tested or claimed",
+  "geometry_or_payoff_regeneration": false,
+  "required_acknowledgement": "--acknowledge-reference-scale-dependency"
+}

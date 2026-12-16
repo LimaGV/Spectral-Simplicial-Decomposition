@@ -1,0 +1,1166 @@
+{
+  "completed": 192,
+  "total": 192,
+  "workers_maximum": 1,
+  "reused": 51,
+  "cases": [
+    {
+      "case": "dtlz1-NSGA-II-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz1-NSGA-II-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz1-NSGA-III-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz1-NSGA-III-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz1-MOEAD-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz1-MOEAD-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz1-MOLA-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz1-MOLA-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz2-NSGA-II-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz2-NSGA-II-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz2-NSGA-III-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz2-NSGA-III-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz2-MOEAD-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz2-MOEAD-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz2-MOLA-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz2-MOLA-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz5-NSGA-II-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz5-NSGA-II-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz5-NSGA-III-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz5-NSGA-III-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz5-MOEAD-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz5-MOEAD-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz5-MOLA-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "dtlz5-MOLA-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg3-NSGA-II-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg3-NSGA-II-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg3-NSGA-III-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg3-NSGA-III-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg3-MOEAD-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg3-MOEAD-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg3-MOLA-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg3-MOLA-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg4-NSGA-II-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg4-NSGA-II-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg4-NSGA-III-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg4-NSGA-III-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg4-MOEAD-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg4-MOEAD-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg4-MOLA-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "wfg4-MOLA-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf8-NSGA-II-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf8-NSGA-II-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf8-NSGA-III-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf8-NSGA-III-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf8-MOEAD-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf8-MOEAD-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf8-MOLA-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf8-MOLA-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf9-NSGA-II-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf9-NSGA-II-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf9-NSGA-III-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": true
+    },
+    {
+      "case": "maf9-NSGA-III-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOEAD-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOEAD-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOLA-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOLA-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-II-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-II-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-III-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-III-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOEAD-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOEAD-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOLA-Full-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOLA-DSC-202612151",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-NSGA-II-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-NSGA-II-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-NSGA-III-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-NSGA-III-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-MOEAD-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-MOEAD-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-MOLA-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-MOLA-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-II-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-II-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-III-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-III-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOEAD-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOEAD-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOLA-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOLA-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-NSGA-II-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-NSGA-II-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-NSGA-III-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-NSGA-III-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-MOEAD-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-MOEAD-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-MOLA-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-MOLA-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-II-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-II-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-III-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-III-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-MOEAD-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-MOEAD-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-MOLA-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-MOLA-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-NSGA-II-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-NSGA-II-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-NSGA-III-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-NSGA-III-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-MOEAD-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-MOEAD-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-MOLA-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-MOLA-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-II-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-II-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-III-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-III-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOEAD-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOEAD-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOLA-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOLA-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-II-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-II-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-III-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-III-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOEAD-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOEAD-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOLA-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOLA-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-II-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-II-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-III-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-III-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOEAD-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOEAD-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOLA-Full-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOLA-DSC-202612152",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-NSGA-II-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-NSGA-II-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-NSGA-III-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-NSGA-III-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-MOEAD-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-MOEAD-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-MOLA-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz1-MOLA-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-II-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-II-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-III-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-NSGA-III-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOEAD-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOEAD-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOLA-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz2-MOLA-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-NSGA-II-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-NSGA-II-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-NSGA-III-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-NSGA-III-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-MOEAD-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-MOEAD-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-MOLA-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "dtlz5-MOLA-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-II-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-II-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-III-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-NSGA-III-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-MOEAD-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-MOEAD-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-MOLA-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg3-MOLA-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-NSGA-II-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-NSGA-II-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-NSGA-III-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-NSGA-III-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-MOEAD-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-MOEAD-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-MOLA-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "wfg4-MOLA-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-II-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-II-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-III-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-NSGA-III-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOEAD-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOEAD-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOLA-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf8-MOLA-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-II-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-II-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-III-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-NSGA-III-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOEAD-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOEAD-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOLA-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf9-MOLA-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-II-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-II-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-III-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-NSGA-III-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOEAD-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOEAD-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOLA-Full-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "case": "maf13-MOLA-DSC-202612153",
+      "status": "completed",
+      "failure": null,
+      "reused": false
+    }
+  ],
+  "failures": [],
+  "state": "completed",
+  "initial_memory": {
+    "total_bytes": 16970276864,
+    "available_bytes": 5070303232
+  }
+}
