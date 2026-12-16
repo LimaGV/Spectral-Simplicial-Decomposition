@@ -1,0 +1,29 @@
+{
+  "pairs": [
+    {
+      "problem": "dtlz1",
+      "algorithm": "MOLA",
+      "population": 48,
+      "budget": 997,
+      "seed": 202612151,
+      "arrays_identical": true
+    },
+    {
+      "problem": "dtlz2",
+      "algorithm": "MOLA",
+      "population": 48,
+      "budget": 997,
+      "seed": 202612151,
+      "arrays_identical": true
+    },
+    {
+      "problem": "wfg4",
+      "algorithm": "MOLA",
+      "population": 48,
+      "budget": 997,
+      "seed": 202612151,
+      "arrays_identical": true
+    }
+  ],
+  "performance_claim": false
+}

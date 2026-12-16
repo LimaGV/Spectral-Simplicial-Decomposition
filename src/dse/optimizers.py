@@ -51,7 +51,8 @@ class SelectedProblem(Problem):
 def make_optimizer(name, problem, subset, ledger, population, seed):
     if population < 4:
         raise ValueError("Population must be at least four")
-    dirs = get_reference_directions("energy", len(subset), population, seed=seed, n_max_iter=50)
+    dirs = (get_reference_directions("energy", len(subset), population, seed=seed, n_max_iter=50)
+            if name in {"NSGA-III", "MOEA/D"} else None)
     operators = dict(crossover=SBX(prob=.9, eta=20),
                      mutation=PM(prob=1., prob_var=1 / problem.n_var, eta=20),
                      repair=OriginalDomainRepair())

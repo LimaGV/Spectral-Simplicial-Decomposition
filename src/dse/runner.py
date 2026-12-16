@@ -64,8 +64,14 @@ def read_config(path, overrides=None):
         config.setdefault("payoff_store", DEFAULT_STORE)
     if config["payoff_policy"] == ADAPTIVE_POLICY:
         config.setdefault("payoff_store", ADAPTIVE_STORE)
-        if config["algorithm"] not in ADAPTIVE_ALGORITHMS or config["condition"] not in {"Full", "DSC"}:
+        allowed = (*ADAPTIVE_ALGORITHMS, "MOLA") if config["mode"] == "pilot" else ADAPTIVE_ALGORITHMS
+        if config["algorithm"] not in allowed or config["condition"] not in {"Full", "DSC"}:
             raise ValueError("Adaptive DSC allows only the three active algorithms and Full/DSC")
+        if config["algorithm"] == "MOLA":
+            fixed = {"refinement": .4, "grids": 30, "archive_size": 100, "checkpoint_interval": 1000}
+            config.setdefault("mola_parameters", fixed.copy())
+            if config.get("population") != 48 or config["mola_parameters"] != fixed:
+                raise ValueError("Adaptive MOLA pilot requires fixed validated parameters and population 48")
     elif config["condition"] == "DSC":
         raise ValueError("DSC requires the adaptive payoff policy")
     active = yaml.safe_load((ROOT / "configs/benchmarks.yaml").read_text())["instances"]

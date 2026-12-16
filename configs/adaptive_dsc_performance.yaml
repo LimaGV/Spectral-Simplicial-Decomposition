@@ -1,0 +1,23 @@
+schema: 1
+base_commit: 2fcca501427f002a0b3380ef47b5927799540202
+campaign_enabled: false
+preflight_instances: [dtlz1, dtlz2, dtlz5, wfg3, wfg4, maf8, maf9, maf13]
+pilot_instances: [dtlz5, wfg3, maf8, maf9, maf13]
+algorithms: [NSGA-II, NSGA-III, MOEA/D, MOLA]
+conditions: [Full, DSC]
+seeds: [202612151, 202612152, 202612153]
+population: 48
+reduced_budget: 997
+pilot_budget: 50000
+checkpoint_interval_evaluations: 5000
+mola_parameters: {refinement: 0.4, grids: 30, archive_size: 100, checkpoint_interval: 1000}
+milestones: [1000, 5000, 10000, 25000, 50000]
+workers_maximum: 2
+analysis_workers: 1
+history_hv_case_wall_limit_seconds: 30
+history_hv_stage_wall_limit_seconds: 300
+payoff_policy: adaptive-dsc-maximin-v1
+payoff_store: reports/validation/adaptive_dsc/frozen_payoffs/portable-v1
+report: reports/validation/adaptive_dsc_performance
+definitive_campaign_runs: 0
+tuning: prohibited

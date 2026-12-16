@@ -1,0 +1,10 @@
+{
+  "workers": 1,
+  "memory_before": {
+    "total_bytes": 16970276864,
+    "available_bytes": 4969017344
+  },
+  "blas_threads": 1,
+  "fresh_process_per_case": true,
+  "method": "two workers only with at least 5 GiB available; otherwise one"
+}

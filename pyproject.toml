@@ -26,7 +26,8 @@ packages = ["src/dse"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-ra --strict-markers"
-markers = ["local_data: requires recovered industrial data kept outside Git"]
+markers = ["local_data: requires recovered industrial data kept outside Git",
+           "adaptive_mola_pilot: scoped MOLA integration tests; legacy MOLA audits remain excluded"]
 
 [tool.ruff]
 line-length = 100
