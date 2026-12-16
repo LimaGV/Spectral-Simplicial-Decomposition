@@ -1,0 +1,20 @@
+schema: 1
+base_commit: 7a8855817a2609149d442260816a1a252fa597c5
+baseline_commit: 64021e6cf3ef81f4cf52989da9efbf226e6ee935
+campaign_enabled: false
+problems: [maf8, maf9]
+algorithms: [NSGA-II, NSGA-III, MOEA/D, MOLA]
+seeds: [202612151, 202612152, 202612153]
+population: 48
+budget: 50000
+new_searches: 24
+workers_maximum: 2
+checkpoint_interval_evaluations: 5000
+mola_parameters: {refinement: 0.4, grids: 30, archive_size: 100, checkpoint_interval: 1000}
+payoff_policy: adaptive-dsc-maximin-v1
+payoff_store: reports/validation/adaptive_dsc/frozen_payoffs/portable-v1
+coverage_design: B
+new_graphs: false
+history_hypervolume: false
+nbi_enabled: false
+report: reports/validation/coverage_performance

@@ -27,6 +27,7 @@ from .payoff_candidates import HISTORICAL_POLICY, POLICY
 from .payoff_store import DEFAULT_STORE, load_selected, restore_for_run
 from .problems import NAMES, anchor_decisions, make_problem
 from .spectral import decompose
+from .coverage_pilot import validate_configuration as validate_coverage_configuration, load_design as load_coverage_design, bind as bind_coverage_design
 
 
 def read_config(path, overrides=None):
@@ -78,6 +79,7 @@ def read_config(path, overrides=None):
     if config["problem"] not in active:
         raise ValueError("Problem is temporarily inactive in the current study")
     config.setdefault("metric_reference_store", DEFAULT_REFERENCE_STORE)
+    validate_coverage_configuration(config)
     return config, spec
 
 
@@ -124,6 +126,7 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
         metric_reference, reference_path = load_reference(config["problem"], spec, config["metric_reference_store"])
     import hashlib
     reference_sha = hashlib.sha256(reference_path.read_bytes()).hexdigest() if reference_path else None
+    coverage_design_record = load_coverage_design(config, frozen)
     mola_origin = mola_provenance(config.get("mola_source", DEFAULT_SOURCE)) if config["algorithm"] == "MOLA" else None
     identity = fingerprint({"mola_author": mola_origin, "config": config, "spec": spec, "code": code_hash(),
         "packages": provenance["all_packages"], "python": provenance["python"],
@@ -227,6 +230,8 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
                     spectral_wall, spectral_cpu = restored[0] - model_end[0], restored[1] - model_end[1]
                     if config["condition"] in {"DSE", "DSC"}:
                         spectrum, points, groups, fractions = frozen_spectrum, frozen_points, frozen_groups, frozen_fractions
+                        if coverage_design_record is not None:
+                            groups, fractions = bind_coverage_design(coverage_design_record, frozen, points)
                 else:
                     ax, payoff, diagnostics = anchor_decisions(config["problem"], problem, accounting.preparation)
                 if config["condition"] in {"DSE", "DSC"} and frozen is None:
@@ -430,6 +435,11 @@ def run(config_path, output, *, resume=False, allow_campaign=False, stop_after=N
             "metric_reference_record": metric_reference["record_sha256"] if metric_reference else None,
             "metric_normalization": {k: metric_reference[k] for k in ("ideal", "nadir", "hv_reference_normalized")} if metric_reference else None,
             "scientific_final": config["mode"] == "campaign", **metrics}
+        if coverage_design_record is not None:
+            result.update(coverage_policy="B", coverage_design_sha256=config["coverage_design_sha256"],
+                          coverage_design_source_commit="7a8855817a2609149d442260816a1a252fa597c5",
+                          shared_coverage_design_preparation=coverage_design_record["times"],
+                          shared_coverage_design_preparation_queries=0)
         atomic_json(output / "result.json", result)
         return result
     except BaseException as exc:
