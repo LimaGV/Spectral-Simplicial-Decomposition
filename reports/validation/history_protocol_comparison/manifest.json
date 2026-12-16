@@ -1,0 +1,93 @@
+{
+  "base_commit": "26ac8f3f926f2a350849aaaab5eecf71b53d93de",
+  "valid_previous_runs": 96,
+  "newer_coverage_runs": 24,
+  "total_source_runs": 120,
+  "consolidated_protocol_rows": 360,
+  "new_optimizations": 0,
+  "model_queries": 0,
+  "obsolete_A_maf8_maf9_runs_included": 0,
+  "new_graphs": 0,
+  "counts": {
+    "conventional": {
+      "igd_plus": {
+        "improves": 15,
+        "worsens": 5,
+        "ties": 0,
+        "unavailable": 0
+      },
+      "hypervolume": {
+        "improves": 12,
+        "worsens": 7,
+        "ties": 1,
+        "unavailable": 0
+      }
+    },
+    "history_nd": {
+      "igd_plus": {
+        "improves": 8,
+        "worsens": 12,
+        "ties": 0,
+        "unavailable": 0
+      },
+      "hypervolume": {
+        "improves": 2,
+        "worsens": 2,
+        "ties": 1,
+        "unavailable": 15
+      }
+    },
+    "history_equal": {
+      "igd_plus": {
+        "improves": 13,
+        "worsens": 7,
+        "ties": 0,
+        "unavailable": 0
+      },
+      "hypervolume": {
+        "improves": 11,
+        "worsens": 8,
+        "ties": 1,
+        "unavailable": 0
+      }
+    }
+  },
+  "coverage": {
+    "conventional": {
+      "igd_complete": 120,
+      "hv_available": 120,
+      "hv_independent_verified": 120
+    },
+    "history_nd": {
+      "igd_complete": 120,
+      "hv_available": 44,
+      "hv_independent_verified": 39
+    },
+    "history_equal": {
+      "igd_complete": 120,
+      "hv_available": 120,
+      "hv_independent_verified": 120
+    }
+  },
+  "verification_divergences": [],
+  "comparative_divergences": 32,
+  "maximum_igd_independent_absolute_difference": 1.3855583347321954e-13,
+  "total_history_vectors": 6000000,
+  "equal_cardinality_pairs": 60,
+  "equal_cardinality_range": [
+    3,
+    100
+  ],
+  "hv_stage_limits": "2s per archive, 60s total; missing independent checks and missing HV remain explicit",
+  "campaign_enabled": false,
+  "automatic_main_merge": false,
+  "changed_igd_cohorts": 10,
+  "local_tests_passed": 7,
+  "preservation": "preservation.json",
+  "source_sha256": {
+    "src/dse/history_protocols.py": "87d66073104b3e5793fd5fd962234aabfd27d49ea00327056ee91e4e50724226",
+    "scripts/compare_history_protocols.py": "6ef93a6dcc8c97337b480367a87f933b8759580e8460abf1ea7a13fffa11b0d9",
+    "scripts/java/HistoryOracle.java": "53a63608f8890cc7ceaf1ce2db781fa5324275de871de52d5ca2f47a128d31c1",
+    "configs/history_protocol_comparison.yaml": "947331be3e0d66930d0f47adeffe03cdd867f7de76b04f832caa619fc96e6a9d"
+  }
+}

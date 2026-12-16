@@ -1,0 +1,16 @@
+{
+  "available": true,
+  "hypervolume": 0.05985512832767005,
+  "engines": {
+    "WFG": 0.05985512832767005
+  },
+  "independent_verified": false,
+  "status": "pending_after_time_limit",
+  "failure": null,
+  "model_queries": 0,
+  "contributing_points": 2067,
+  "wall_seconds": 2.1744693000000552,
+  "python_cpu_seconds": 0.046875,
+  "interrupted_cpu_seconds": null,
+  "limit_seconds": 2.0
+}

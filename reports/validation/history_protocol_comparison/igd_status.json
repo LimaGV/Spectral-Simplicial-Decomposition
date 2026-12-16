@@ -1,0 +1,307 @@
+{
+  "completed": 60,
+  "total_pairs": 60,
+  "failures": [],
+  "cases": [
+    {
+      "pair": "dtlz5-NSGA-II-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "dtlz5-NSGA-II-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "dtlz5-NSGA-III-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "dtlz5-NSGA-II-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "dtlz5-NSGA-III-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "dtlz5-NSGA-III-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "dtlz5-MOEAD-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "dtlz5-MOEAD-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "dtlz5-MOLA-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "dtlz5-MOEAD-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "dtlz5-MOLA-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "dtlz5-MOLA-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-NSGA-II-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-NSGA-II-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-NSGA-II-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-NSGA-III-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-NSGA-III-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-MOEAD-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-NSGA-III-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-MOEAD-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-MOEAD-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-MOLA-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-MOLA-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-NSGA-II-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-NSGA-II-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "wfg3-MOLA-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-NSGA-II-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-NSGA-III-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-NSGA-III-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-NSGA-III-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-MOEAD-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-MOEAD-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-MOEAD-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-MOLA-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-MOLA-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf8-MOLA-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-NSGA-II-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-NSGA-II-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-NSGA-II-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-NSGA-III-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-NSGA-III-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-NSGA-III-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-MOEAD-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-MOEAD-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-MOEAD-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-MOLA-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-MOLA-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf9-MOLA-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-NSGA-II-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-NSGA-II-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-NSGA-II-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-NSGA-III-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-NSGA-III-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-NSGA-III-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-MOEAD-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-MOEAD-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-MOEAD-202612153",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-MOLA-202612151",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-MOLA-202612152",
+      "failure": null,
+      "reused": false
+    },
+    {
+      "pair": "maf13-MOLA-202612153",
+      "failure": null,
+      "reused": false
+    }
+  ]
+}

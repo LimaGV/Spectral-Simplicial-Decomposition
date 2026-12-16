@@ -1,0 +1,32 @@
+schema: 1
+base_commit: 26ac8f3f926f2a350849aaaab5eecf71b53d93de
+benchmarks: [dtlz5, wfg3, maf8, maf9, maf13]
+algorithms: [NSGA-II, NSGA-III, MOEA/D, MOLA]
+seeds: [202612151, 202612152, 202612153]
+valid_previous_runs: 96
+coverage_B_runs: 24
+new_optimizations: 0
+campaign_enabled: false
+protocols: [conventional, history_nd, history_equal]
+equal_cardinality:
+  evolved_capacity: 48
+  mola_capacity: 100
+  cap_by: minimum_distinct_ND_count_in_Full_DSC_pair
+  scaling: joint_observed_ND_coordinate_ranges
+  initial_point: farthest_from_joint_observed_box_centre
+  next_point: farthest_from_selected_set
+  tie: objective_lexicographic_with_1e-12_score_tolerance
+  reference_front_used: false
+metric_normalization: unchanged_frozen_benchmark_ideal_nadir_no_clipping
+feasibility_tolerance: 1.0e-8
+indicator_check_atol: 1.0e-10
+indicator_check_rtol: 1.0e-9
+analysis_workers: 2
+hypervolume:
+  exact_only: true
+  independent_engines: [moocore, MOEAFramework-WFG]
+  case_wall_seconds: 2
+  stage_wall_seconds: 60
+  workers: 1
+  incomplete_values: null
+new_graphs: false

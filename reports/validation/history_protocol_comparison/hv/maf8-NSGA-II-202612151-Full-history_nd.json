@@ -1,0 +1,12 @@
+{
+  "available": false,
+  "hypervolume": null,
+  "engines": {},
+  "independent_verified": false,
+  "status": "pending_after_time_limit",
+  "failure": null,
+  "model_queries": 0,
+  "wall_seconds": 2.1831998999987263,
+  "interrupted_cpu_seconds": null,
+  "limit_seconds": 2.0
+}
